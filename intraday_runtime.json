@@ -1,70 +1,55 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-11-30",
-  "updated_at": "2026-11-30 11:22:33",
-  "source": "必盈(实时)+必盈(实时)",
+  "updated_at": "2026-11-30 11:30:05",
+  "source": "unknown",
   "latest": {
-    "time": "11:22:33",
-    "ts_bj": "2026-11-30 11:22:33",
+    "time": "11:30:05",
+    "ts_bj": "2026-11-30 11:30:05",
     "date": "2026-11-30",
     "source": "intraday_live",
-    "provider": "必盈(实时)+必盈(实时)",
-    "data_quality": "valid",
+    "provider": "unknown",
+    "data_quality": "partial",
     "pool_status": {
-      "ztgc": "valid",
-      "zbgc": "valid",
+      "ztgc": "failed",
+      "zbgc": "failed",
       "dtgc": "valid_empty"
     },
-    "pool_errors": {},
-    "zt": 132,
+    "pool_errors": {
+      "ztgc": "HTTP Error 429: Too Many Requests",
+      "zbgc": "HTTP Error 429: Too Many Requests"
+    },
+    "zt": null,
     "dt": 0,
-    "zab": 17,
-    "zb": 11.4,
-    "fb": 88.6,
-    "jj": 66.7,
-    "lianban": 88,
-    "max_lb": 5,
-    "amount": "14120.9亿",
+    "zab": null,
+    "zb": null,
+    "fb": null,
+    "jj": null,
+    "lianban": null,
+    "max_lb": null,
+    "amount": "",
     "bf": 0,
-    "heat": 80,
-    "risk": 14,
-    "headline": "走强",
-    "concepts": [
-      {
-        "name": "汽车零部",
-        "lead": "模塑科技",
-        "chg_pct": null
-      },
-      {
-        "name": "通用设备",
-        "lead": "宁波东力",
-        "chg_pct": null
-      },
-      {
-        "name": "IT服务Ⅱ",
-        "lead": "常山北明",
-        "chg_pct": null
-      },
-      {
-        "name": "软件开发",
-        "lead": "拓维信息",
-        "chg_pct": null
-      },
-      {
-        "name": "计算机设",
-        "lead": "证通电子",
-        "chg_pct": null
-      }
-    ],
+    "heat": null,
+    "risk": null,
+    "headline": "数据部分可用",
+    "concepts": [],
     "alerts": [
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
+      },
+      {
+        "level": "warn",
+        "text": "盘中三池响应不完整，保留最近有效数据"
+      },
+      {
+        "level": "warn",
+        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
-    "shift_score": 83,
-    "shift_label": "走强",
-    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    "shift_score": null,
+    "shift_label": "数据部分可用",
+    "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
   },
   "snapshots": [
     {
@@ -129,61 +114,88 @@
       "shift_score": 83,
       "shift_label": "走强",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
-    }
-  ],
-  "indices": [
-    {
-      "name": "上证指数",
-      "code": "000001.SH",
-      "val": 3644.272,
-      "chg": 1.047695444347917,
-      "cje": 661111922400.0,
-      "t": "2026-11-30 11:22:18"
     },
     {
-      "name": "深证成指",
-      "code": "399001.SZ",
-      "val": 11015.23,
-      "chg": 1.8606495882797998,
-      "cje": 749827885700.0,
-      "t": "2026-11-30 11:22:33"
-    },
-    {
-      "name": "创业板指",
-      "code": "399006.SZ",
-      "val": 2492.868,
-      "chg": 2.001011471527404,
-      "cje": 396402880000.0,
-      "t": "2026-11-30 11:22:33"
-    }
-  ],
-  "asOf": {
-    "indices": "11:22:33"
-  },
-  "health": {
-    "status": "valid",
-    "last_valid_at": "2026-11-30 11:22:33",
-    "rejected_reason": "",
-    "source": {
-      "status": "valid",
+      "time": "11:30:05",
+      "ts_bj": "2026-11-30 11:30:05",
+      "date": "2026-11-30",
+      "source": "intraday_live",
+      "provider": "unknown",
+      "data_quality": "partial",
       "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
+        "ztgc": "failed",
+        "zbgc": "failed",
         "dtgc": "valid_empty"
       },
-      "pool_errors": {}
+      "pool_errors": {
+        "ztgc": "HTTP Error 429: Too Many Requests",
+        "zbgc": "HTTP Error 429: Too Many Requests"
+      },
+      "zt": null,
+      "dt": 0,
+      "zab": null,
+      "zb": null,
+      "fb": null,
+      "jj": null,
+      "lianban": null,
+      "max_lb": null,
+      "amount": "",
+      "bf": 0,
+      "heat": null,
+      "risk": null,
+      "headline": "数据部分可用",
+      "concepts": [],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "盘中三池响应不完整，保留最近有效数据"
+        },
+        {
+          "level": "warn",
+          "text": "板块数据获取失败或为空（稍后重试）"
+        }
+      ],
+      "shift_score": null,
+      "shift_label": "数据部分可用",
+      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
+    }
+  ],
+  "indices": [],
+  "asOf": {
+    "indices": ""
+  },
+  "health": {
+    "status": "degraded",
+    "last_valid_at": "2026-11-30 11:30:05",
+    "rejected_reason": "",
+    "source": {
+      "status": "partial",
+      "pool_status": {
+        "ztgc": "failed",
+        "zbgc": "failed",
+        "dtgc": "valid_empty"
+      },
+      "pool_errors": {
+        "ztgc": "HTTP Error 429: Too Many Requests",
+        "zbgc": "HTTP Error 429: Too Many Requests"
+      }
     },
-    "indices_status": "valid",
+    "indices_status": "unavailable",
     "coverage": {
       "ok": false,
       "status": "degraded",
       "message": "intraday_coverage_incomplete",
       "date": "2026-11-30",
       "expected_count": 26,
-      "due_count": 12,
-      "observed_count": 1,
+      "due_count": 13,
+      "observed_count": 2,
       "observed_slots": [
-        "11:20"
+        "11:20",
+        "11:30"
       ],
       "missing_slots": [
         "09:30",
@@ -201,52 +213,34 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 1,
+      "morning_coverage": 2,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 132,
+      "zt": null,
       "dt": 0,
-      "zab": 17,
-      "zab_rate": 11.4,
-      "lianban": 88,
-      "max_lianban": 5,
-      "amount": "14120.9亿"
+      "zab": null,
+      "zab_rate": null,
+      "lianban": null,
+      "max_lianban": null,
+      "amount": ""
     },
     "alerts": [
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
+      },
+      {
+        "level": "warn",
+        "text": "盘中三池响应不完整，保留最近有效数据"
+      },
+      {
+        "level": "warn",
+        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
-    "concepts": [
-      {
-        "name": "汽车零部",
-        "lead": "模塑科技",
-        "chg_pct": null
-      },
-      {
-        "name": "通用设备",
-        "lead": "宁波东力",
-        "chg_pct": null
-      },
-      {
-        "name": "IT服务Ⅱ",
-        "lead": "常山北明",
-        "chg_pct": null
-      },
-      {
-        "name": "软件开发",
-        "lead": "拓维信息",
-        "chg_pct": null
-      },
-      {
-        "name": "计算机设",
-        "lead": "证通电子",
-        "chg_pct": null
-      }
-    ]
+    "concepts": []
   }
 }

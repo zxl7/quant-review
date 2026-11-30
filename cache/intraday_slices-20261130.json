@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-11-30",
-  "count": 1,
+  "count": 2,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -68,85 +68,121 @@
       "shift_score": 83,
       "shift_label": "走强",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    },
+    {
+      "time": "11:30:05",
+      "ts_bj": "2026-11-30 11:30:05",
+      "date": "2026-11-30",
+      "source": "intraday_live",
+      "provider": "unknown",
+      "data_quality": "partial",
+      "pool_status": {
+        "ztgc": "failed",
+        "zbgc": "failed",
+        "dtgc": "valid_empty"
+      },
+      "pool_errors": {
+        "ztgc": "HTTP Error 429: Too Many Requests",
+        "zbgc": "HTTP Error 429: Too Many Requests"
+      },
+      "zt": null,
+      "dt": 0,
+      "zab": null,
+      "zb": null,
+      "fb": null,
+      "jj": null,
+      "lianban": null,
+      "max_lb": null,
+      "amount": "",
+      "bf": 0,
+      "heat": null,
+      "risk": null,
+      "headline": "数据部分可用",
+      "concepts": [],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "盘中三池响应不完整，保留最近有效数据"
+        },
+        {
+          "level": "warn",
+          "text": "板块数据获取失败或为空（稍后重试）"
+        }
+      ],
+      "shift_score": null,
+      "shift_label": "数据部分可用",
+      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
     }
   ],
   "latest": {
-    "time": "11:22:33",
-    "ts_bj": "2026-11-30 11:22:33",
+    "time": "11:30:05",
+    "ts_bj": "2026-11-30 11:30:05",
     "date": "2026-11-30",
     "source": "intraday_live",
-    "provider": "必盈(实时)+必盈(实时)",
-    "data_quality": "valid",
+    "provider": "unknown",
+    "data_quality": "partial",
     "pool_status": {
-      "ztgc": "valid",
-      "zbgc": "valid",
+      "ztgc": "failed",
+      "zbgc": "failed",
       "dtgc": "valid_empty"
     },
-    "pool_errors": {},
-    "zt": 132,
+    "pool_errors": {
+      "ztgc": "HTTP Error 429: Too Many Requests",
+      "zbgc": "HTTP Error 429: Too Many Requests"
+    },
+    "zt": null,
     "dt": 0,
-    "zab": 17,
-    "zb": 11.4,
-    "fb": 88.6,
-    "jj": 66.7,
-    "lianban": 88,
-    "max_lb": 5,
-    "amount": "14120.9亿",
+    "zab": null,
+    "zb": null,
+    "fb": null,
+    "jj": null,
+    "lianban": null,
+    "max_lb": null,
+    "amount": "",
     "bf": 0,
-    "heat": 80,
-    "risk": 14,
-    "headline": "走强",
-    "concepts": [
-      {
-        "name": "汽车零部",
-        "lead": "模塑科技",
-        "chg_pct": null
-      },
-      {
-        "name": "通用设备",
-        "lead": "宁波东力",
-        "chg_pct": null
-      },
-      {
-        "name": "IT服务Ⅱ",
-        "lead": "常山北明",
-        "chg_pct": null
-      },
-      {
-        "name": "软件开发",
-        "lead": "拓维信息",
-        "chg_pct": null
-      },
-      {
-        "name": "计算机设",
-        "lead": "证通电子",
-        "chg_pct": null
-      }
-    ],
+    "heat": null,
+    "risk": null,
+    "headline": "数据部分可用",
+    "concepts": [],
     "alerts": [
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
+      },
+      {
+        "level": "warn",
+        "text": "盘中三池响应不完整，保留最近有效数据"
+      },
+      {
+        "level": "warn",
+        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
-    "shift_score": 83,
-    "shift_label": "走强",
-    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    "shift_score": null,
+    "shift_label": "数据部分可用",
+    "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
   },
-  "updated_at": "2026-11-30 11:22:33",
-  "snapshot_sig": "2026-11-30|2026-11-30 11:22:33|1",
+  "updated_at": "2026-11-30 11:30:05",
+  "snapshot_sig": "2026-11-30|2026-11-30 11:30:05|2",
   "health": {
-    "status": "valid",
-    "last_valid_at": "2026-11-30 11:22:33",
+    "status": "degraded",
+    "last_valid_at": "2026-11-30 11:30:05",
     "rejected_reason": "",
     "source": {
-      "status": "valid",
+      "status": "partial",
       "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
+        "ztgc": "failed",
+        "zbgc": "failed",
         "dtgc": "valid_empty"
       },
-      "pool_errors": {}
+      "pool_errors": {
+        "ztgc": "HTTP Error 429: Too Many Requests",
+        "zbgc": "HTTP Error 429: Too Many Requests"
+      }
     }
   }
 }
