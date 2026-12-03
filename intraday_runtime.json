@@ -1,61 +1,76 @@
 {
   "schema": "intraday_runtime_v1",
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30 11:30:05",
-  "source": "unknown",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03 13:01:17",
+  "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "11:30:05",
-    "ts_bj": "2026-11-30 11:30:05",
-    "date": "2026-11-30",
+    "time": "13:01:17",
+    "ts_bj": "2026-12-03 13:01:17",
+    "date": "2026-12-03",
     "source": "intraday_live",
-    "provider": "unknown",
-    "data_quality": "partial",
+    "provider": "必盈(实时)+必盈(实时)",
+    "data_quality": "valid",
     "pool_status": {
-      "ztgc": "failed",
-      "zbgc": "failed",
+      "ztgc": "valid",
+      "zbgc": "valid",
       "dtgc": "valid_empty"
     },
-    "pool_errors": {
-      "ztgc": "HTTP Error 429: Too Many Requests",
-      "zbgc": "HTTP Error 429: Too Many Requests"
-    },
-    "zt": null,
+    "pool_errors": {},
+    "zt": 75,
     "dt": 0,
-    "zab": null,
-    "zb": null,
-    "fb": null,
-    "jj": null,
-    "lianban": null,
-    "max_lb": null,
-    "amount": "",
+    "zab": 13,
+    "zb": 14.8,
+    "fb": 85.2,
+    "jj": 17.3,
+    "lianban": 13,
+    "max_lb": 6,
+    "amount": "10543.1亿",
     "bf": 0,
-    "heat": null,
-    "risk": null,
-    "headline": "数据部分可用",
-    "concepts": [],
+    "heat": 65,
+    "risk": 14,
+    "headline": "走强",
+    "concepts": [
+      {
+        "name": "化学制品",
+        "lead": "多氟多",
+        "chg_pct": null
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "lead": "常山北明",
+        "chg_pct": null
+      },
+      {
+        "name": "通用设备",
+        "lead": "先锋电子",
+        "chg_pct": null
+      },
+      {
+        "name": "化学原料",
+        "lead": "金牛化工",
+        "chg_pct": null
+      },
+      {
+        "name": "农化制品",
+        "lead": "红太阳",
+        "chg_pct": null
+      }
+    ],
     "alerts": [
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
-      },
-      {
-        "level": "warn",
-        "text": "盘中三池响应不完整，保留最近有效数据"
-      },
-      {
-        "level": "warn",
-        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
-    "shift_score": null,
-    "shift_label": "数据部分可用",
-    "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
+    "shift_score": 74,
+    "shift_label": "走强",
+    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
   },
   "snapshots": [
     {
-      "time": "11:22:33",
-      "ts_bj": "2026-11-30 11:22:33",
-      "date": "2026-11-30",
+      "time": "13:01:17",
+      "ts_bj": "2026-12-03 13:01:17",
+      "date": "2026-12-03",
       "source": "intraday_live",
       "provider": "必盈(实时)+必盈(实时)",
       "data_quality": "valid",
@@ -65,28 +80,23 @@
         "dtgc": "valid_empty"
       },
       "pool_errors": {},
-      "zt": 132,
+      "zt": 75,
       "dt": 0,
-      "zab": 17,
-      "zb": 11.4,
-      "fb": 88.6,
-      "jj": 66.7,
-      "lianban": 88,
-      "max_lb": 5,
-      "amount": "14120.9亿",
+      "zab": 13,
+      "zb": 14.8,
+      "fb": 85.2,
+      "jj": 17.3,
+      "lianban": 13,
+      "max_lb": 6,
+      "amount": "10543.1亿",
       "bf": 0,
-      "heat": 80,
+      "heat": 65,
       "risk": 14,
       "headline": "走强",
       "concepts": [
         {
-          "name": "汽车零部",
-          "lead": "模塑科技",
-          "chg_pct": null
-        },
-        {
-          "name": "通用设备",
-          "lead": "宁波东力",
+          "name": "化学制品",
+          "lead": "多氟多",
           "chg_pct": null
         },
         {
@@ -95,13 +105,18 @@
           "chg_pct": null
         },
         {
-          "name": "软件开发",
-          "lead": "拓维信息",
+          "name": "通用设备",
+          "lead": "先锋电子",
           "chg_pct": null
         },
         {
-          "name": "计算机设",
-          "lead": "证通电子",
+          "name": "化学原料",
+          "lead": "金牛化工",
+          "chg_pct": null
+        },
+        {
+          "name": "农化制品",
+          "lead": "红太阳",
           "chg_pct": null
         }
       ],
@@ -111,91 +126,64 @@
           "text": "盘中模式：强制实时拉取"
         }
       ],
-      "shift_score": 83,
+      "shift_score": 74,
       "shift_label": "走强",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
-    },
-    {
-      "time": "11:30:05",
-      "ts_bj": "2026-11-30 11:30:05",
-      "date": "2026-11-30",
-      "source": "intraday_live",
-      "provider": "unknown",
-      "data_quality": "partial",
-      "pool_status": {
-        "ztgc": "failed",
-        "zbgc": "failed",
-        "dtgc": "valid_empty"
-      },
-      "pool_errors": {
-        "ztgc": "HTTP Error 429: Too Many Requests",
-        "zbgc": "HTTP Error 429: Too Many Requests"
-      },
-      "zt": null,
-      "dt": 0,
-      "zab": null,
-      "zb": null,
-      "fb": null,
-      "jj": null,
-      "lianban": null,
-      "max_lb": null,
-      "amount": "",
-      "bf": 0,
-      "heat": null,
-      "risk": null,
-      "headline": "数据部分可用",
-      "concepts": [],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "盘中三池响应不完整，保留最近有效数据"
-        },
-        {
-          "level": "warn",
-          "text": "板块数据获取失败或为空（稍后重试）"
-        }
-      ],
-      "shift_score": null,
-      "shift_label": "数据部分可用",
-      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
     }
   ],
-  "indices": [],
+  "indices": [
+    {
+      "name": "上证指数",
+      "code": "000001.SH",
+      "val": 3668.578,
+      "chg": 0.02243879430332357,
+      "cje": 467446397400.0,
+      "t": "2026-12-03 13:01:12"
+    },
+    {
+      "name": "深证成指",
+      "code": "399001.SZ",
+      "val": 11127.686,
+      "chg": 0.5898521066882787,
+      "cje": 586862871200.0,
+      "t": "2026-12-03 13:01:12"
+    },
+    {
+      "name": "创业板指",
+      "code": "399006.SZ",
+      "val": 2494.071,
+      "chg": 0.39330998671656925,
+      "cje": 274983535800.0,
+      "t": "2026-12-03 13:01:12"
+    }
+  ],
   "asOf": {
-    "indices": ""
+    "indices": "13:01:12"
   },
   "health": {
-    "status": "degraded",
-    "last_valid_at": "2026-11-30 11:30:05",
+    "status": "valid",
+    "last_valid_at": "2026-12-03 13:01:17",
     "rejected_reason": "",
     "source": {
-      "status": "partial",
+      "status": "valid",
       "pool_status": {
-        "ztgc": "failed",
-        "zbgc": "failed",
+        "ztgc": "valid",
+        "zbgc": "valid",
         "dtgc": "valid_empty"
       },
-      "pool_errors": {
-        "ztgc": "HTTP Error 429: Too Many Requests",
-        "zbgc": "HTTP Error 429: Too Many Requests"
-      }
+      "pool_errors": {}
     },
-    "indices_status": "unavailable",
+    "indices_status": "valid",
     "coverage": {
       "ok": false,
       "status": "degraded",
       "message": "intraday_coverage_incomplete",
-      "date": "2026-11-30",
+      "date": "2026-12-03",
       "expected_count": 26,
-      "due_count": 13,
-      "observed_count": 2,
+      "due_count": 14,
+      "observed_count": 1,
       "observed_slots": [
-        "11:20",
-        "11:30"
+        "13:00"
       ],
       "missing_slots": [
         "09:30",
@@ -208,39 +196,59 @@
         "10:40",
         "10:50",
         "11:00",
-        "11:10"
+        "11:10",
+        "11:20",
+        "11:30"
       ],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 2,
-      "afternoon_coverage": 0
+      "morning_coverage": 0,
+      "afternoon_coverage": 1
     }
   },
   "live": {
     "market": {
-      "zt": null,
+      "zt": 75,
       "dt": 0,
-      "zab": null,
-      "zab_rate": null,
-      "lianban": null,
-      "max_lianban": null,
-      "amount": ""
+      "zab": 13,
+      "zab_rate": 14.8,
+      "lianban": 13,
+      "max_lianban": 6,
+      "amount": "10543.1亿"
     },
     "alerts": [
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
-      },
-      {
-        "level": "warn",
-        "text": "盘中三池响应不完整，保留最近有效数据"
-      },
-      {
-        "level": "warn",
-        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
-    "concepts": []
+    "concepts": [
+      {
+        "name": "化学制品",
+        "lead": "多氟多",
+        "chg_pct": null
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "lead": "常山北明",
+        "chg_pct": null
+      },
+      {
+        "name": "通用设备",
+        "lead": "先锋电子",
+        "chg_pct": null
+      },
+      {
+        "name": "化学原料",
+        "lead": "金牛化工",
+        "chg_pct": null
+      },
+      {
+        "name": "农化制品",
+        "lead": "红太阳",
+        "chg_pct": null
+      }
+    ]
   }
 }
