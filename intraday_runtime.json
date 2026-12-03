@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-03",
-  "updated_at": "2026-12-03 13:01:17",
+  "updated_at": "2026-12-03 13:10:07",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "13:01:17",
-    "ts_bj": "2026-12-03 13:01:17",
+    "time": "13:10:07",
+    "ts_bj": "2026-12-03 13:10:07",
     "date": "2026-12-03",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -13,22 +13,22 @@
     "pool_status": {
       "ztgc": "valid",
       "zbgc": "valid",
-      "dtgc": "valid_empty"
+      "dtgc": "valid"
     },
     "pool_errors": {},
     "zt": 75,
-    "dt": 0,
-    "zab": 13,
-    "zb": 14.8,
-    "fb": 85.2,
-    "jj": 17.3,
-    "lianban": 13,
+    "dt": 3,
+    "zab": 19,
+    "zb": 20.2,
+    "fb": 79.8,
+    "jj": 14.7,
+    "lianban": 11,
     "max_lb": 6,
-    "amount": "10543.1亿",
+    "amount": "11026.9亿",
     "bf": 0,
-    "heat": 65,
-    "risk": 14,
-    "headline": "走强",
+    "heat": 62,
+    "risk": 24,
+    "headline": "修复",
     "concepts": [
       {
         "name": "化学制品",
@@ -41,18 +41,18 @@
         "chg_pct": null
       },
       {
-        "name": "通用设备",
-        "lead": "先锋电子",
-        "chg_pct": null
-      },
-      {
         "name": "化学原料",
         "lead": "金牛化工",
         "chg_pct": null
       },
       {
-        "name": "农化制品",
-        "lead": "红太阳",
+        "name": "通用设备",
+        "lead": "先锋电子",
+        "chg_pct": null
+      },
+      {
+        "name": "软件开发",
+        "lead": "直真科技",
         "chg_pct": null
       }
     ],
@@ -62,9 +62,9 @@
         "text": "盘中模式：强制实时拉取"
       }
     ],
-    "shift_score": 74,
-    "shift_label": "走强",
-    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    "shift_score": 68,
+    "shift_label": "修复",
+    "note": "炸板/跌停抬升，情绪明显走弱。"
   },
   "snapshots": [
     {
@@ -129,47 +129,110 @@
       "shift_score": 74,
       "shift_label": "走强",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    },
+    {
+      "time": "13:10:07",
+      "ts_bj": "2026-12-03 13:10:07",
+      "date": "2026-12-03",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 75,
+      "dt": 3,
+      "zab": 19,
+      "zb": 20.2,
+      "fb": 79.8,
+      "jj": 14.7,
+      "lianban": 11,
+      "max_lb": 6,
+      "amount": "11026.9亿",
+      "bf": 0,
+      "heat": 62,
+      "risk": 24,
+      "headline": "修复",
+      "concepts": [
+        {
+          "name": "化学制品",
+          "lead": "多氟多",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "常山北明",
+          "chg_pct": null
+        },
+        {
+          "name": "化学原料",
+          "lead": "金牛化工",
+          "chg_pct": null
+        },
+        {
+          "name": "通用设备",
+          "lead": "先锋电子",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "直真科技",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        }
+      ],
+      "shift_score": 68,
+      "shift_label": "修复",
+      "note": "炸板/跌停抬升，情绪明显走弱。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3668.578,
-      "chg": 0.02243879430332357,
-      "cje": 467446397400.0,
-      "t": "2026-12-03 13:01:12"
+      "val": 3661.757,
+      "chg": -0.163533278531419,
+      "cje": 488404145400.0,
+      "t": "2026-12-03 13:10:06"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 11127.686,
-      "chg": 0.5898521066882787,
-      "cje": 586862871200.0,
-      "t": "2026-12-03 13:01:12"
+      "val": 11081.294,
+      "chg": 0.17048689284836033,
+      "cje": 614282104700.0,
+      "t": "2026-12-03 13:10:03"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2494.071,
-      "chg": 0.39330998671656925,
-      "cje": 274983535800.0,
-      "t": "2026-12-03 13:01:12"
+      "val": 2480.07,
+      "chg": -0.17026929114841274,
+      "cje": 288648417700.0,
+      "t": "2026-12-03 13:10:03"
     }
   ],
   "asOf": {
-    "indices": "13:01:12"
+    "indices": "13:10:03"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-03 13:01:17",
+    "last_valid_at": "2026-12-03 13:10:07",
     "rejected_reason": "",
     "source": {
       "status": "valid",
       "pool_status": {
         "ztgc": "valid",
         "zbgc": "valid",
-        "dtgc": "valid_empty"
+        "dtgc": "valid"
       },
       "pool_errors": {}
     },
@@ -180,10 +243,11 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-03",
       "expected_count": 26,
-      "due_count": 14,
-      "observed_count": 1,
+      "due_count": 15,
+      "observed_count": 2,
       "observed_slots": [
-        "13:00"
+        "13:00",
+        "13:10"
       ],
       "missing_slots": [
         "09:30",
@@ -204,18 +268,18 @@
       "out_of_session": [],
       "monotonic": true,
       "morning_coverage": 0,
-      "afternoon_coverage": 1
+      "afternoon_coverage": 2
     }
   },
   "live": {
     "market": {
       "zt": 75,
-      "dt": 0,
-      "zab": 13,
-      "zab_rate": 14.8,
-      "lianban": 13,
+      "dt": 3,
+      "zab": 19,
+      "zab_rate": 20.2,
+      "lianban": 11,
       "max_lianban": 6,
-      "amount": "10543.1亿"
+      "amount": "11026.9亿"
     },
     "alerts": [
       {
@@ -235,18 +299,18 @@
         "chg_pct": null
       },
       {
-        "name": "通用设备",
-        "lead": "先锋电子",
-        "chg_pct": null
-      },
-      {
         "name": "化学原料",
         "lead": "金牛化工",
         "chg_pct": null
       },
       {
-        "name": "农化制品",
-        "lead": "红太阳",
+        "name": "通用设备",
+        "lead": "先锋电子",
+        "chg_pct": null
+      },
+      {
+        "name": "软件开发",
+        "lead": "直真科技",
         "chg_pct": null
       }
     ]
