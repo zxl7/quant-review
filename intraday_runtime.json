@@ -1,27 +1,27 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 10:10:05",
-  "source": "必盈(实时)",
+  "updated_at": "2026-12-04 10:20:04",
+  "source": "unknown",
   "latest": {
-    "time": "10:10:05",
-    "ts_bj": "2026-12-04 10:10:05",
+    "time": "10:20:04",
+    "ts_bj": "2026-12-04 10:20:04",
     "date": "2026-12-04",
     "source": "intraday_live",
-    "provider": "必盈(实时)",
+    "provider": "unknown",
     "data_quality": "partial",
     "pool_status": {
       "ztgc": "failed",
-      "zbgc": "valid",
-      "dtgc": "failed"
+      "zbgc": "failed",
+      "dtgc": "valid"
     },
     "pool_errors": {
       "ztgc": "HTTP Error 429: Too Many Requests",
-      "dtgc": "HTTP Error 429: Too Many Requests"
+      "zbgc": "HTTP Error 429: Too Many Requests"
     },
     "zt": null,
-    "dt": null,
-    "zab": 16,
+    "dt": 3,
+    "zab": null,
     "zb": null,
     "fb": null,
     "jj": null,
@@ -32,33 +32,7 @@
     "heat": null,
     "risk": null,
     "headline": "数据部分可用",
-    "concepts": [
-      {
-        "name": "汽车零部",
-        "lead": "光洋股份",
-        "chg_pct": null
-      },
-      {
-        "name": "半导体",
-        "lead": "国芯科技",
-        "chg_pct": null
-      },
-      {
-        "name": "通信设备",
-        "lead": "大唐电信",
-        "chg_pct": null
-      },
-      {
-        "name": "软件开发",
-        "lead": "格尔软件",
-        "chg_pct": null
-      },
-      {
-        "name": "专用设备",
-        "lead": "兰石重装",
-        "chg_pct": null
-      }
-    ],
+    "concepts": [],
     "alerts": [
       {
         "level": "info",
@@ -67,6 +41,10 @@
       {
         "level": "warn",
         "text": "盘中三池响应不完整，保留最近有效数据"
+      },
+      {
+        "level": "warn",
+        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
     "shift_score": null,
@@ -393,6 +371,54 @@
       "shift_score": null,
       "shift_label": "数据部分可用",
       "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
+    },
+    {
+      "time": "10:20:04",
+      "ts_bj": "2026-12-04 10:20:04",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "unknown",
+      "data_quality": "partial",
+      "pool_status": {
+        "ztgc": "failed",
+        "zbgc": "failed",
+        "dtgc": "valid"
+      },
+      "pool_errors": {
+        "ztgc": "HTTP Error 429: Too Many Requests",
+        "zbgc": "HTTP Error 429: Too Many Requests"
+      },
+      "zt": null,
+      "dt": 3,
+      "zab": null,
+      "zb": null,
+      "fb": null,
+      "jj": null,
+      "lianban": null,
+      "max_lb": null,
+      "amount": "",
+      "bf": 0,
+      "heat": null,
+      "risk": null,
+      "headline": "数据部分可用",
+      "concepts": [],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "盘中三池响应不完整，保留最近有效数据"
+        },
+        {
+          "level": "warn",
+          "text": "板块数据获取失败或为空（稍后重试）"
+        }
+      ],
+      "shift_score": null,
+      "shift_label": "数据部分可用",
+      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
     }
   ],
   "indices": [],
@@ -401,18 +427,18 @@
   },
   "health": {
     "status": "degraded",
-    "last_valid_at": "2026-12-04 10:10:05",
+    "last_valid_at": "2026-12-04 10:20:04",
     "rejected_reason": "",
     "source": {
       "status": "partial",
       "pool_status": {
         "ztgc": "failed",
-        "zbgc": "valid",
-        "dtgc": "failed"
+        "zbgc": "failed",
+        "dtgc": "valid"
       },
       "pool_errors": {
         "ztgc": "HTTP Error 429: Too Many Requests",
-        "dtgc": "HTTP Error 429: Too Many Requests"
+        "zbgc": "HTTP Error 429: Too Many Requests"
       }
     },
     "indices_status": "unavailable",
@@ -422,28 +448,29 @@
       "message": "intraday_coverage_collecting",
       "date": "2026-12-04",
       "expected_count": 26,
-      "due_count": 5,
-      "observed_count": 5,
+      "due_count": 6,
+      "observed_count": 6,
       "observed_slots": [
         "09:30",
         "09:40",
         "09:50",
         "10:00",
-        "10:10"
+        "10:10",
+        "10:20"
       ],
       "missing_slots": [],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 5,
+      "morning_coverage": 6,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
       "zt": null,
-      "dt": null,
-      "zab": 16,
+      "dt": 3,
+      "zab": null,
       "zab_rate": null,
       "lianban": null,
       "max_lianban": null,
@@ -457,34 +484,12 @@
       {
         "level": "warn",
         "text": "盘中三池响应不完整，保留最近有效数据"
+      },
+      {
+        "level": "warn",
+        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
-    "concepts": [
-      {
-        "name": "汽车零部",
-        "lead": "光洋股份",
-        "chg_pct": null
-      },
-      {
-        "name": "半导体",
-        "lead": "国芯科技",
-        "chg_pct": null
-      },
-      {
-        "name": "通信设备",
-        "lead": "大唐电信",
-        "chg_pct": null
-      },
-      {
-        "name": "软件开发",
-        "lead": "格尔软件",
-        "chg_pct": null
-      },
-      {
-        "name": "专用设备",
-        "lead": "兰石重装",
-        "chg_pct": null
-      }
-    ]
+    "concepts": []
   }
 }
