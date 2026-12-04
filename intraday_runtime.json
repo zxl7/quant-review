@@ -1,63 +1,37 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 09:31:38",
-  "source": "必盈(实时)",
+  "updated_at": "2026-12-04 09:40:04",
+  "source": "unknown",
   "latest": {
-    "time": "09:31:38",
-    "ts_bj": "2026-12-04 09:31:38",
+    "time": "09:40:04",
+    "ts_bj": "2026-12-04 09:40:04",
     "date": "2026-12-04",
     "source": "intraday_live",
-    "provider": "必盈(实时)",
+    "provider": "unknown",
     "data_quality": "partial",
     "pool_status": {
       "ztgc": "valid",
-      "zbgc": "valid",
-      "dtgc": "failed"
+      "zbgc": "failed",
+      "dtgc": "valid"
     },
     "pool_errors": {
-      "dtgc": "HTTP Error 429: Too Many Requests"
+      "zbgc": "HTTP Error 429: Too Many Requests"
     },
-    "zt": 15,
-    "dt": null,
-    "zab": 1,
-    "zb": 6.2,
-    "fb": 93.8,
-    "jj": 73.3,
+    "zt": 16,
+    "dt": 3,
+    "zab": null,
+    "zb": null,
+    "fb": null,
+    "jj": 68.8,
     "lianban": 11,
     "max_lb": 3,
     "amount": "",
     "bf": 0,
-    "heat": 66,
+    "heat": null,
     "risk": null,
     "headline": "数据部分可用",
-    "concepts": [
-      {
-        "name": "通信设备",
-        "lead": "大唐电信",
-        "chg_pct": null
-      },
-      {
-        "name": "软件开发",
-        "lead": "格尔软件",
-        "chg_pct": null
-      },
-      {
-        "name": "化学制品",
-        "lead": "北化股份",
-        "chg_pct": null
-      },
-      {
-        "name": "计算机设",
-        "lead": "电科网安",
-        "chg_pct": null
-      },
-      {
-        "name": "IT服务Ⅱ",
-        "lead": "神州信息",
-        "chg_pct": null
-      }
-    ],
+    "concepts": [],
     "alerts": [
       {
         "level": "info",
@@ -66,6 +40,10 @@
       {
         "level": "warn",
         "text": "盘中三池响应不完整，保留最近有效数据"
+      },
+      {
+        "level": "warn",
+        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
     "shift_score": null,
@@ -141,78 +119,101 @@
       "shift_score": null,
       "shift_label": "数据部分可用",
       "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
-    }
-  ],
-  "indices": [
-    {
-      "name": "上证指数",
-      "code": "000001.SH",
-      "val": 3668.398,
-      "chg": 0.11945892231512735,
-      "cje": 46262053900.0,
-      "t": "2026-12-04 09:31:33"
     },
     {
-      "name": "深证成指",
-      "code": "399001.SZ",
-      "val": 11064.762,
-      "chg": 0.2678518675323166,
-      "cje": 56105153100.0,
-      "t": "2026-12-04 09:31:30"
-    },
-    {
-      "name": "创业板指",
-      "code": "399006.SZ",
-      "val": 2480.486,
-      "chg": 0.6484058062751732,
-      "cje": 24782352400.0,
-      "t": "2026-12-04 09:31:30"
+      "time": "09:40:04",
+      "ts_bj": "2026-12-04 09:40:04",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "unknown",
+      "data_quality": "partial",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "failed",
+        "dtgc": "valid"
+      },
+      "pool_errors": {
+        "zbgc": "HTTP Error 429: Too Many Requests"
+      },
+      "zt": 16,
+      "dt": 3,
+      "zab": null,
+      "zb": null,
+      "fb": null,
+      "jj": 68.8,
+      "lianban": 11,
+      "max_lb": 3,
+      "amount": "",
+      "bf": 0,
+      "heat": null,
+      "risk": null,
+      "headline": "数据部分可用",
+      "concepts": [],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "盘中三池响应不完整，保留最近有效数据"
+        },
+        {
+          "level": "warn",
+          "text": "板块数据获取失败或为空（稍后重试）"
+        }
+      ],
+      "shift_score": null,
+      "shift_label": "数据部分可用",
+      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
     }
   ],
+  "indices": [],
   "asOf": {
-    "indices": "09:31:30"
+    "indices": ""
   },
   "health": {
     "status": "degraded",
-    "last_valid_at": "2026-12-04 09:31:38",
+    "last_valid_at": "2026-12-04 09:40:04",
     "rejected_reason": "",
     "source": {
       "status": "partial",
       "pool_status": {
         "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "failed"
+        "zbgc": "failed",
+        "dtgc": "valid"
       },
       "pool_errors": {
-        "dtgc": "HTTP Error 429: Too Many Requests"
+        "zbgc": "HTTP Error 429: Too Many Requests"
       }
     },
-    "indices_status": "valid",
+    "indices_status": "unavailable",
     "coverage": {
       "ok": true,
       "status": "collecting",
       "message": "intraday_coverage_collecting",
       "date": "2026-12-04",
       "expected_count": 26,
-      "due_count": 1,
-      "observed_count": 1,
+      "due_count": 2,
+      "observed_count": 2,
       "observed_slots": [
-        "09:30"
+        "09:30",
+        "09:40"
       ],
       "missing_slots": [],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 1,
+      "morning_coverage": 2,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 15,
-      "dt": null,
-      "zab": 1,
-      "zab_rate": 6.2,
+      "zt": 16,
+      "dt": 3,
+      "zab": null,
+      "zab_rate": null,
       "lianban": 11,
       "max_lianban": 3,
       "amount": ""
@@ -225,34 +226,12 @@
       {
         "level": "warn",
         "text": "盘中三池响应不完整，保留最近有效数据"
+      },
+      {
+        "level": "warn",
+        "text": "板块数据获取失败或为空（稍后重试）"
       }
     ],
-    "concepts": [
-      {
-        "name": "通信设备",
-        "lead": "大唐电信",
-        "chg_pct": null
-      },
-      {
-        "name": "软件开发",
-        "lead": "格尔软件",
-        "chg_pct": null
-      },
-      {
-        "name": "化学制品",
-        "lead": "北化股份",
-        "chg_pct": null
-      },
-      {
-        "name": "计算机设",
-        "lead": "电科网安",
-        "chg_pct": null
-      },
-      {
-        "name": "IT服务Ⅱ",
-        "lead": "神州信息",
-        "chg_pct": null
-      }
-    ]
+    "concepts": []
   }
 }
