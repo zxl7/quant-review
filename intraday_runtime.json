@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 10:50:04",
+  "updated_at": "2026-12-04 11:00:06",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:50:04",
-    "ts_bj": "2026-12-04 10:50:04",
+    "time": "11:00:06",
+    "ts_bj": "2026-12-04 11:00:06",
     "date": "2026-12-04",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,23 +16,28 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 23,
-    "dt": 8,
+    "zt": 24,
+    "dt": 5,
     "zab": 33,
-    "zb": 58.9,
-    "fb": 41.1,
-    "jj": 43.5,
-    "lianban": 10,
+    "zb": 57.9,
+    "fb": 42.1,
+    "jj": 37.5,
+    "lianban": 9,
     "max_lb": 3,
-    "amount": "10157.3亿",
+    "amount": "10876.7亿",
     "bf": 0,
-    "heat": 38,
-    "risk": 59,
+    "heat": 37,
+    "risk": 54,
     "headline": "走弱",
     "concepts": [
       {
         "name": "计算机设",
         "lead": "电科网安",
+        "chg_pct": null
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "lead": "神州信息",
         "chg_pct": null
       },
       {
@@ -49,11 +54,6 @@
         "name": "软件开发",
         "lead": "格尔软件",
         "chg_pct": null
-      },
-      {
-        "name": "专用设备",
-        "lead": "兰石重装",
-        "chg_pct": null
       }
     ],
     "alerts": [
@@ -63,12 +63,12 @@
       },
       {
         "level": "danger",
-        "text": "炸板率高（58.9%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（57.9%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 39,
+    "shift_score": 41,
     "shift_label": "走弱",
-    "note": "炸板/跌停抬升，情绪明显走弱。"
+    "note": "情绪边际修复，但仍需确认持续性。"
   },
   "snapshots": [
     {
@@ -639,40 +639,107 @@
       "shift_score": 39,
       "shift_label": "走弱",
       "note": "炸板/跌停抬升，情绪明显走弱。"
+    },
+    {
+      "time": "11:00:06",
+      "ts_bj": "2026-12-04 11:00:06",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 24,
+      "dt": 5,
+      "zab": 33,
+      "zb": 57.9,
+      "fb": 42.1,
+      "jj": 37.5,
+      "lianban": 9,
+      "max_lb": 3,
+      "amount": "10876.7亿",
+      "bf": 0,
+      "heat": 37,
+      "risk": 54,
+      "headline": "走弱",
+      "concepts": [
+        {
+          "name": "计算机设",
+          "lead": "电科网安",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "神州信息",
+          "chg_pct": null
+        },
+        {
+          "name": "半导体",
+          "lead": "上海贝岭",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "大唐电信",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "格尔软件",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（57.9%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 41,
+      "shift_label": "走弱",
+      "note": "情绪边际修复，但仍需确认持续性。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3647.901,
-      "chg": -0.439953810308411,
-      "cje": 463530053200.0,
-      "t": "2026-12-04 10:49:54"
+      "val": 3637.019,
+      "chg": -0.7369499246865782,
+      "cje": 494792500000.0,
+      "t": "2026-12-04 10:59:54"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10972.46,
-      "chg": -0.5685803361677826,
-      "cje": 552202520900.0,
-      "t": "2026-12-04 10:49:51"
+      "val": 10924.0,
+      "chg": -1.0077203828764718,
+      "cje": 592881656600.0,
+      "t": "2026-12-04 10:59:54"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2446.891,
-      "chg": -0.7147477019735308,
-      "cje": 260001568700.0,
-      "t": "2026-12-04 10:49:51"
+      "val": 2435.998,
+      "chg": -1.1567429740483413,
+      "cje": 280448038100.0,
+      "t": "2026-12-04 10:59:54"
     }
   ],
   "asOf": {
-    "indices": "10:49:51"
+    "indices": "10:59:54"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-04 10:50:04",
+    "last_valid_at": "2026-12-04 11:00:06",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -690,8 +757,8 @@
       "message": "intraday_coverage_collecting",
       "date": "2026-12-04",
       "expected_count": 26,
-      "due_count": 9,
-      "observed_count": 9,
+      "due_count": 10,
+      "observed_count": 10,
       "observed_slots": [
         "09:30",
         "09:40",
@@ -701,25 +768,26 @@
         "10:20",
         "10:30",
         "10:40",
-        "10:50"
+        "10:50",
+        "11:00"
       ],
       "missing_slots": [],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 9,
+      "morning_coverage": 10,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 23,
-      "dt": 8,
+      "zt": 24,
+      "dt": 5,
       "zab": 33,
-      "zab_rate": 58.9,
-      "lianban": 10,
+      "zab_rate": 57.9,
+      "lianban": 9,
       "max_lianban": 3,
-      "amount": "10157.3亿"
+      "amount": "10876.7亿"
     },
     "alerts": [
       {
@@ -728,13 +796,18 @@
       },
       {
         "level": "danger",
-        "text": "炸板率高（58.9%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（57.9%）→ 分歧偏强，谨慎接力"
       }
     ],
     "concepts": [
       {
         "name": "计算机设",
         "lead": "电科网安",
+        "chg_pct": null
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "lead": "神州信息",
         "chg_pct": null
       },
       {
@@ -750,11 +823,6 @@
       {
         "name": "软件开发",
         "lead": "格尔软件",
-        "chg_pct": null
-      },
-      {
-        "name": "专用设备",
-        "lead": "兰石重装",
         "chg_pct": null
       }
     ]
