@@ -1,40 +1,38 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 10:00:05",
-  "source": "必盈(实时)+必盈(实时)",
+  "updated_at": "2026-12-04 10:10:05",
+  "source": "必盈(实时)",
   "latest": {
-    "time": "10:00:05",
-    "ts_bj": "2026-12-04 10:00:05",
+    "time": "10:10:05",
+    "ts_bj": "2026-12-04 10:10:05",
     "date": "2026-12-04",
     "source": "intraday_live",
-    "provider": "必盈(实时)+必盈(实时)",
-    "data_quality": "valid",
+    "provider": "必盈(实时)",
+    "data_quality": "partial",
     "pool_status": {
-      "ztgc": "valid",
+      "ztgc": "failed",
       "zbgc": "valid",
-      "dtgc": "valid"
+      "dtgc": "failed"
     },
-    "pool_errors": {},
-    "zt": 31,
-    "dt": 2,
-    "zab": 13,
-    "zb": 29.5,
-    "fb": 70.5,
-    "jj": 41.9,
-    "lianban": 13,
-    "max_lb": 3,
-    "amount": "5694.6亿",
+    "pool_errors": {
+      "ztgc": "HTTP Error 429: Too Many Requests",
+      "dtgc": "HTTP Error 429: Too Many Requests"
+    },
+    "zt": null,
+    "dt": null,
+    "zab": 16,
+    "zb": null,
+    "fb": null,
+    "jj": null,
+    "lianban": null,
+    "max_lb": null,
+    "amount": "",
     "bf": 0,
-    "heat": 51,
-    "risk": 25,
-    "headline": "修复",
+    "heat": null,
+    "risk": null,
+    "headline": "数据部分可用",
     "concepts": [
-      {
-        "name": "计算机设",
-        "lead": "三未信安",
-        "chg_pct": null
-      },
       {
         "name": "汽车零部",
         "lead": "光洋股份",
@@ -54,6 +52,11 @@
         "name": "软件开发",
         "lead": "格尔软件",
         "chg_pct": null
+      },
+      {
+        "name": "专用设备",
+        "lead": "兰石重装",
+        "chg_pct": null
       }
     ],
     "alerts": [
@@ -63,12 +66,12 @@
       },
       {
         "level": "warn",
-        "text": "炸板率偏高（29.5%）→ 注意回封质量"
+        "text": "盘中三池响应不完整，保留最近有效数据"
       }
     ],
-    "shift_score": 61,
-    "shift_label": "修复",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "shift_score": null,
+    "shift_label": "数据部分可用",
+    "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
   },
   "snapshots": [
     {
@@ -320,82 +323,131 @@
       "shift_score": 61,
       "shift_label": "修复",
       "note": "情绪整体平稳，维持当前节奏。"
-    }
-  ],
-  "indices": [
-    {
-      "name": "上证指数",
-      "code": "000001.SH",
-      "val": 3672.274,
-      "chg": 0.22524434221309597,
-      "cje": 258450500800.0,
-      "t": "2026-12-04 09:59:57"
     },
     {
-      "name": "深证成指",
-      "code": "399001.SZ",
-      "val": 11122.913,
-      "chg": 0.7948108616750604,
-      "cje": 311013975500.0,
-      "t": "2026-12-04 09:59:57"
-    },
-    {
-      "name": "创业板指",
-      "code": "399006.SZ",
-      "val": 2492.655,
-      "chg": 1.142176160252819,
-      "cje": 146227949800.0,
-      "t": "2026-12-04 09:59:57"
+      "time": "10:10:05",
+      "ts_bj": "2026-12-04 10:10:05",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "必盈(实时)",
+      "data_quality": "partial",
+      "pool_status": {
+        "ztgc": "failed",
+        "zbgc": "valid",
+        "dtgc": "failed"
+      },
+      "pool_errors": {
+        "ztgc": "HTTP Error 429: Too Many Requests",
+        "dtgc": "HTTP Error 429: Too Many Requests"
+      },
+      "zt": null,
+      "dt": null,
+      "zab": 16,
+      "zb": null,
+      "fb": null,
+      "jj": null,
+      "lianban": null,
+      "max_lb": null,
+      "amount": "",
+      "bf": 0,
+      "heat": null,
+      "risk": null,
+      "headline": "数据部分可用",
+      "concepts": [
+        {
+          "name": "汽车零部",
+          "lead": "光洋股份",
+          "chg_pct": null
+        },
+        {
+          "name": "半导体",
+          "lead": "国芯科技",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "大唐电信",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "格尔软件",
+          "chg_pct": null
+        },
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "盘中三池响应不完整，保留最近有效数据"
+        }
+      ],
+      "shift_score": null,
+      "shift_label": "数据部分可用",
+      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
     }
   ],
+  "indices": [],
   "asOf": {
-    "indices": "09:59:57"
+    "indices": ""
   },
   "health": {
-    "status": "valid",
-    "last_valid_at": "2026-12-04 10:00:05",
+    "status": "degraded",
+    "last_valid_at": "2026-12-04 10:10:05",
     "rejected_reason": "",
     "source": {
-      "status": "valid",
+      "status": "partial",
       "pool_status": {
-        "ztgc": "valid",
+        "ztgc": "failed",
         "zbgc": "valid",
-        "dtgc": "valid"
+        "dtgc": "failed"
       },
-      "pool_errors": {}
+      "pool_errors": {
+        "ztgc": "HTTP Error 429: Too Many Requests",
+        "dtgc": "HTTP Error 429: Too Many Requests"
+      }
     },
-    "indices_status": "valid",
+    "indices_status": "unavailable",
     "coverage": {
       "ok": true,
       "status": "collecting",
       "message": "intraday_coverage_collecting",
       "date": "2026-12-04",
       "expected_count": 26,
-      "due_count": 4,
-      "observed_count": 4,
+      "due_count": 5,
+      "observed_count": 5,
       "observed_slots": [
         "09:30",
         "09:40",
         "09:50",
-        "10:00"
+        "10:00",
+        "10:10"
       ],
       "missing_slots": [],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 4,
+      "morning_coverage": 5,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 31,
-      "dt": 2,
-      "zab": 13,
-      "zab_rate": 29.5,
-      "lianban": 13,
-      "max_lianban": 3,
-      "amount": "5694.6亿"
+      "zt": null,
+      "dt": null,
+      "zab": 16,
+      "zab_rate": null,
+      "lianban": null,
+      "max_lianban": null,
+      "amount": ""
     },
     "alerts": [
       {
@@ -404,15 +456,10 @@
       },
       {
         "level": "warn",
-        "text": "炸板率偏高（29.5%）→ 注意回封质量"
+        "text": "盘中三池响应不完整，保留最近有效数据"
       }
     ],
     "concepts": [
-      {
-        "name": "计算机设",
-        "lead": "三未信安",
-        "chg_pct": null
-      },
       {
         "name": "汽车零部",
         "lead": "光洋股份",
@@ -431,6 +478,11 @@
       {
         "name": "软件开发",
         "lead": "格尔软件",
+        "chg_pct": null
+      },
+      {
+        "name": "专用设备",
+        "lead": "兰石重装",
         "chg_pct": null
       }
     ]
