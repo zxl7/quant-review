@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-04",
-  "count": 14,
+  "count": 15,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -913,11 +913,82 @@
       "shift_score": 40,
       "shift_label": "走弱",
       "note": "情绪略有回落，注意午后分歧。"
+    },
+    {
+      "time": "13:30:05",
+      "ts_bj": "2026-12-04 13:30:05",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 30,
+      "dt": 16,
+      "zab": 30,
+      "zb": 50.0,
+      "fb": 50.0,
+      "jj": 33.3,
+      "lianban": 10,
+      "max_lb": 3,
+      "amount": "14937.5亿",
+      "bf": 0,
+      "heat": 40,
+      "risk": 65,
+      "headline": "走弱",
+      "concepts": [
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "神州信息",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "格尔软件",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "电科网安",
+          "chg_pct": null
+        },
+        {
+          "name": "半导体",
+          "lead": "上海贝岭",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "大唐电信",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "跌停偏多（16）→ 控制追高"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（50.0%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 38,
+      "shift_label": "走弱",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "latest": {
-    "time": "13:20:05",
-    "ts_bj": "2026-12-04 13:20:05",
+    "time": "13:30:05",
+    "ts_bj": "2026-12-04 13:30:05",
     "date": "2026-12-04",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -929,17 +1000,17 @@
     },
     "pool_errors": {},
     "zt": 30,
-    "dt": 12,
+    "dt": 16,
     "zab": 30,
     "zb": 50.0,
     "fb": 50.0,
     "jj": 33.3,
     "lianban": 10,
     "max_lb": 3,
-    "amount": "14383.2亿",
+    "amount": "14937.5亿",
     "bf": 0,
     "heat": 40,
-    "risk": 59,
+    "risk": 65,
     "headline": "走弱",
     "concepts": [
       {
@@ -975,22 +1046,22 @@
       },
       {
         "level": "warn",
-        "text": "跌停偏多（12）→ 控制追高"
+        "text": "跌停偏多（16）→ 控制追高"
       },
       {
         "level": "danger",
         "text": "炸板率高（50.0%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 40,
+    "shift_score": 38,
     "shift_label": "走弱",
     "note": "情绪略有回落，注意午后分歧。"
   },
-  "updated_at": "2026-12-04 13:20:05",
-  "snapshot_sig": "2026-12-04|2026-12-04 13:20:05|14",
+  "updated_at": "2026-12-04 13:30:05",
+  "snapshot_sig": "2026-12-04|2026-12-04 13:30:05|15",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-04 13:20:05",
+    "last_valid_at": "2026-12-04 13:30:05",
     "rejected_reason": "",
     "source": {
       "status": "valid",
