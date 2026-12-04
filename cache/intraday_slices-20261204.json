@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-04",
-  "count": 3,
+  "count": 4,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -188,11 +188,78 @@
       "shift_score": 60,
       "shift_label": "修复",
       "note": "承接增强、分歧收敛，情绪明显回暖。"
+    },
+    {
+      "time": "10:00:05",
+      "ts_bj": "2026-12-04 10:00:05",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 31,
+      "dt": 2,
+      "zab": 13,
+      "zb": 29.5,
+      "fb": 70.5,
+      "jj": 41.9,
+      "lianban": 13,
+      "max_lb": 3,
+      "amount": "5694.6亿",
+      "bf": 0,
+      "heat": 51,
+      "risk": 25,
+      "headline": "修复",
+      "concepts": [
+        {
+          "name": "计算机设",
+          "lead": "三未信安",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "光洋股份",
+          "chg_pct": null
+        },
+        {
+          "name": "半导体",
+          "lead": "国芯科技",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "大唐电信",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "格尔软件",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（29.5%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 61,
+      "shift_label": "修复",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "09:50:04",
-    "ts_bj": "2026-12-04 09:50:04",
+    "time": "10:00:05",
+    "ts_bj": "2026-12-04 10:00:05",
     "date": "2026-12-04",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -203,23 +270,33 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 23,
+    "zt": 31,
     "dt": 2,
-    "zab": 11,
-    "zb": 32.4,
-    "fb": 67.6,
-    "jj": 47.8,
-    "lianban": 11,
+    "zab": 13,
+    "zb": 29.5,
+    "fb": 70.5,
+    "jj": 41.9,
+    "lianban": 13,
     "max_lb": 3,
-    "amount": "4465.2亿",
+    "amount": "5694.6亿",
     "bf": 0,
-    "heat": 50,
-    "risk": 26,
+    "heat": 51,
+    "risk": 25,
     "headline": "修复",
     "concepts": [
       {
         "name": "计算机设",
         "lead": "三未信安",
+        "chg_pct": null
+      },
+      {
+        "name": "汽车零部",
+        "lead": "光洋股份",
+        "chg_pct": null
+      },
+      {
+        "name": "半导体",
+        "lead": "国芯科技",
         "chg_pct": null
       },
       {
@@ -231,16 +308,6 @@
         "name": "软件开发",
         "lead": "格尔软件",
         "chg_pct": null
-      },
-      {
-        "name": "IT服务Ⅱ",
-        "lead": "神州信息",
-        "chg_pct": null
-      },
-      {
-        "name": "塑料",
-        "lead": "博菲电气",
-        "chg_pct": null
       }
     ],
     "alerts": [
@@ -250,18 +317,18 @@
       },
       {
         "level": "warn",
-        "text": "炸板率偏高（32.4%）→ 注意回封质量"
+        "text": "炸板率偏高（29.5%）→ 注意回封质量"
       }
     ],
-    "shift_score": 60,
+    "shift_score": 61,
     "shift_label": "修复",
-    "note": "承接增强、分歧收敛，情绪明显回暖。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-04 09:50:04",
-  "snapshot_sig": "2026-12-04|2026-12-04 09:50:04|3",
+  "updated_at": "2026-12-04 10:00:05",
+  "snapshot_sig": "2026-12-04|2026-12-04 10:00:05|4",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-04 09:50:04",
+    "last_valid_at": "2026-12-04 10:00:05",
     "rejected_reason": "",
     "source": {
       "status": "valid",
