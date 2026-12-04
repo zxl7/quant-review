@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 10:30:04",
+  "updated_at": "2026-12-04 10:40:06",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:30:04",
-    "ts_bj": "2026-12-04 10:30:04",
+    "time": "10:40:06",
+    "ts_bj": "2026-12-04 10:40:06",
     "date": "2026-12-04",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,28 +16,28 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 32,
-    "dt": 6,
-    "zab": 23,
-    "zb": 41.8,
-    "fb": 58.2,
-    "jj": 40.6,
-    "lianban": 13,
+    "zt": 30,
+    "dt": 8,
+    "zab": 26,
+    "zb": 46.4,
+    "fb": 53.6,
+    "jj": 40.0,
+    "lianban": 12,
     "max_lb": 3,
-    "amount": "8136.8亿",
+    "amount": "9184.9亿",
     "bf": 0,
-    "heat": 46,
-    "risk": 42,
-    "headline": "分歧",
+    "heat": 43,
+    "risk": 49,
+    "headline": "走弱",
     "concepts": [
-      {
-        "name": "通信设备",
-        "lead": "大唐电信",
-        "chg_pct": null
-      },
       {
         "name": "半导体",
         "lead": "上海贝岭",
+        "chg_pct": null
+      },
+      {
+        "name": "通信设备",
+        "lead": "大唐电信",
         "chg_pct": null
       },
       {
@@ -63,12 +63,12 @@
       },
       {
         "level": "danger",
-        "text": "炸板率高（41.8%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（46.4%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 51,
-    "shift_label": "分歧",
-    "note": "承接增强、分歧收敛，情绪明显回暖。"
+    "shift_score": 46,
+    "shift_label": "走弱",
+    "note": "炸板/跌停抬升，情绪明显走弱。"
   },
   "snapshots": [
     {
@@ -505,40 +505,107 @@
       "shift_score": 51,
       "shift_label": "分歧",
       "note": "承接增强、分歧收敛，情绪明显回暖。"
+    },
+    {
+      "time": "10:40:06",
+      "ts_bj": "2026-12-04 10:40:06",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 30,
+      "dt": 8,
+      "zab": 26,
+      "zb": 46.4,
+      "fb": 53.6,
+      "jj": 40.0,
+      "lianban": 12,
+      "max_lb": 3,
+      "amount": "9184.9亿",
+      "bf": 0,
+      "heat": 43,
+      "risk": 49,
+      "headline": "走弱",
+      "concepts": [
+        {
+          "name": "半导体",
+          "lead": "上海贝岭",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "大唐电信",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "格尔软件",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "电科网安",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "神州信息",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（46.4%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 46,
+      "shift_label": "走弱",
+      "note": "炸板/跌停抬升，情绪明显走弱。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3664.962,
-      "chg": 0.025682167214647608,
-      "cje": 372527975200.0,
-      "t": "2026-12-04 10:29:54"
+      "val": 3649.005,
+      "chg": -0.4098229786346769,
+      "cje": 419961337200.0,
+      "t": "2026-12-04 10:40:06"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 11057.854,
-      "chg": 0.2052522092024727,
-      "cje": 441151329500.0,
-      "t": "2026-12-04 10:29:51"
+      "val": 10975.751,
+      "chg": -0.5387575979564992,
+      "cje": 497199408700.0,
+      "t": "2026-12-04 10:39:48"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2472.942,
-      "chg": 0.3422998361537829,
-      "cje": 206811342800.0,
-      "t": "2026-12-04 10:29:51"
+      "val": 2448.646,
+      "chg": -0.6435366763156459,
+      "cje": 233634457400.0,
+      "t": "2026-12-04 10:40:03"
     }
   ],
   "asOf": {
-    "indices": "10:29:51"
+    "indices": "10:40:03"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-04 10:30:04",
+    "last_valid_at": "2026-12-04 10:40:06",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -556,8 +623,8 @@
       "message": "intraday_coverage_collecting",
       "date": "2026-12-04",
       "expected_count": 26,
-      "due_count": 7,
-      "observed_count": 7,
+      "due_count": 8,
+      "observed_count": 8,
       "observed_slots": [
         "09:30",
         "09:40",
@@ -565,25 +632,26 @@
         "10:00",
         "10:10",
         "10:20",
-        "10:30"
+        "10:30",
+        "10:40"
       ],
       "missing_slots": [],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 7,
+      "morning_coverage": 8,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 32,
-      "dt": 6,
-      "zab": 23,
-      "zab_rate": 41.8,
-      "lianban": 13,
+      "zt": 30,
+      "dt": 8,
+      "zab": 26,
+      "zab_rate": 46.4,
+      "lianban": 12,
       "max_lianban": 3,
-      "amount": "8136.8亿"
+      "amount": "9184.9亿"
     },
     "alerts": [
       {
@@ -592,18 +660,18 @@
       },
       {
         "level": "danger",
-        "text": "炸板率高（41.8%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（46.4%）→ 分歧偏强，谨慎接力"
       }
     ],
     "concepts": [
       {
-        "name": "通信设备",
-        "lead": "大唐电信",
+        "name": "半导体",
+        "lead": "上海贝岭",
         "chg_pct": null
       },
       {
-        "name": "半导体",
-        "lead": "上海贝岭",
+        "name": "通信设备",
+        "lead": "大唐电信",
         "chg_pct": null
       },
       {
