@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-04",
-  "count": 16,
+  "count": 17,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -1055,11 +1055,82 @@
       "shift_score": 40,
       "shift_label": "走弱",
       "note": "情绪边际修复，但仍需确认持续性。"
+    },
+    {
+      "time": "13:50:06",
+      "ts_bj": "2026-12-04 13:50:06",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 30,
+      "dt": 20,
+      "zab": 32,
+      "zb": 51.6,
+      "fb": 48.4,
+      "jj": 33.3,
+      "lianban": 10,
+      "max_lb": 3,
+      "amount": "16205.4亿",
+      "bf": 0,
+      "heat": 40,
+      "risk": 73,
+      "headline": "退潮",
+      "concepts": [
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "神州信息",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "格尔软件",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "电科网安",
+          "chg_pct": null
+        },
+        {
+          "name": "半导体",
+          "lead": "上海贝岭",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "大唐电信",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（20）→ 亏钱扩散风险上升"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（51.6%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 35,
+      "shift_label": "退潮",
+      "note": "炸板/跌停抬升，情绪明显走弱。"
     }
   ],
   "latest": {
-    "time": "13:40:04",
-    "ts_bj": "2026-12-04 13:40:04",
+    "time": "13:50:06",
+    "ts_bj": "2026-12-04 13:50:06",
     "date": "2026-12-04",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -1070,19 +1141,19 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 31,
-    "dt": 14,
-    "zab": 30,
-    "zb": 49.2,
-    "fb": 50.8,
-    "jj": 32.3,
+    "zt": 30,
+    "dt": 20,
+    "zab": 32,
+    "zb": 51.6,
+    "fb": 48.4,
+    "jj": 33.3,
     "lianban": 10,
     "max_lb": 3,
-    "amount": "15637.8亿",
+    "amount": "16205.4亿",
     "bf": 0,
-    "heat": 41,
-    "risk": 62,
-    "headline": "走弱",
+    "heat": 40,
+    "risk": 73,
+    "headline": "退潮",
     "concepts": [
       {
         "name": "IT服务Ⅱ",
@@ -1116,23 +1187,23 @@
         "text": "盘中模式：强制实时拉取"
       },
       {
-        "level": "warn",
-        "text": "跌停偏多（14）→ 控制追高"
+        "level": "danger",
+        "text": "跌停偏多（20）→ 亏钱扩散风险上升"
       },
       {
         "level": "danger",
-        "text": "炸板率高（49.2%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（51.6%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 40,
-    "shift_label": "走弱",
-    "note": "情绪边际修复，但仍需确认持续性。"
+    "shift_score": 35,
+    "shift_label": "退潮",
+    "note": "炸板/跌停抬升，情绪明显走弱。"
   },
-  "updated_at": "2026-12-04 13:40:04",
-  "snapshot_sig": "2026-12-04|2026-12-04 13:40:04|16",
+  "updated_at": "2026-12-04 13:50:06",
+  "snapshot_sig": "2026-12-04|2026-12-04 13:50:06|17",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-04 13:40:04",
+    "last_valid_at": "2026-12-04 13:50:06",
     "rejected_reason": "",
     "source": {
       "status": "valid",
