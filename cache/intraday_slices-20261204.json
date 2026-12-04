@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-04",
-  "count": 6,
+  "count": 7,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -373,73 +373,156 @@
       "shift_score": null,
       "shift_label": "数据部分可用",
       "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
+    },
+    {
+      "time": "10:30:04",
+      "ts_bj": "2026-12-04 10:30:04",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 32,
+      "dt": 6,
+      "zab": 23,
+      "zb": 41.8,
+      "fb": 58.2,
+      "jj": 40.6,
+      "lianban": 13,
+      "max_lb": 3,
+      "amount": "8136.8亿",
+      "bf": 0,
+      "heat": 46,
+      "risk": 42,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "通信设备",
+          "lead": "大唐电信",
+          "chg_pct": null
+        },
+        {
+          "name": "半导体",
+          "lead": "上海贝岭",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "格尔软件",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "电科网安",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "神州信息",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（41.8%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 51,
+      "shift_label": "分歧",
+      "note": "承接增强、分歧收敛，情绪明显回暖。"
     }
   ],
   "latest": {
-    "time": "10:20:04",
-    "ts_bj": "2026-12-04 10:20:04",
+    "time": "10:30:04",
+    "ts_bj": "2026-12-04 10:30:04",
     "date": "2026-12-04",
     "source": "intraday_live",
-    "provider": "unknown",
-    "data_quality": "partial",
+    "provider": "必盈(实时)+必盈(实时)",
+    "data_quality": "valid",
     "pool_status": {
-      "ztgc": "failed",
-      "zbgc": "failed",
+      "ztgc": "valid",
+      "zbgc": "valid",
       "dtgc": "valid"
     },
-    "pool_errors": {
-      "ztgc": "HTTP Error 429: Too Many Requests",
-      "zbgc": "HTTP Error 429: Too Many Requests"
-    },
-    "zt": null,
-    "dt": 3,
-    "zab": null,
-    "zb": null,
-    "fb": null,
-    "jj": null,
-    "lianban": null,
-    "max_lb": null,
-    "amount": "",
+    "pool_errors": {},
+    "zt": 32,
+    "dt": 6,
+    "zab": 23,
+    "zb": 41.8,
+    "fb": 58.2,
+    "jj": 40.6,
+    "lianban": 13,
+    "max_lb": 3,
+    "amount": "8136.8亿",
     "bf": 0,
-    "heat": null,
-    "risk": null,
-    "headline": "数据部分可用",
-    "concepts": [],
+    "heat": 46,
+    "risk": 42,
+    "headline": "分歧",
+    "concepts": [
+      {
+        "name": "通信设备",
+        "lead": "大唐电信",
+        "chg_pct": null
+      },
+      {
+        "name": "半导体",
+        "lead": "上海贝岭",
+        "chg_pct": null
+      },
+      {
+        "name": "软件开发",
+        "lead": "格尔软件",
+        "chg_pct": null
+      },
+      {
+        "name": "计算机设",
+        "lead": "电科网安",
+        "chg_pct": null
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "lead": "神州信息",
+        "chg_pct": null
+      }
+    ],
     "alerts": [
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
       },
       {
-        "level": "warn",
-        "text": "盘中三池响应不完整，保留最近有效数据"
-      },
-      {
-        "level": "warn",
-        "text": "板块数据获取失败或为空（稍后重试）"
+        "level": "danger",
+        "text": "炸板率高（41.8%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": null,
-    "shift_label": "数据部分可用",
-    "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
+    "shift_score": 51,
+    "shift_label": "分歧",
+    "note": "承接增强、分歧收敛，情绪明显回暖。"
   },
-  "updated_at": "2026-12-04 10:20:04",
-  "snapshot_sig": "2026-12-04|2026-12-04 10:20:04|6",
+  "updated_at": "2026-12-04 10:30:04",
+  "snapshot_sig": "2026-12-04|2026-12-04 10:30:04|7",
   "health": {
-    "status": "degraded",
-    "last_valid_at": "2026-12-04 10:20:04",
+    "status": "valid",
+    "last_valid_at": "2026-12-04 10:30:04",
     "rejected_reason": "",
     "source": {
-      "status": "partial",
+      "status": "valid",
       "pool_status": {
-        "ztgc": "failed",
-        "zbgc": "failed",
+        "ztgc": "valid",
+        "zbgc": "valid",
         "dtgc": "valid"
       },
-      "pool_errors": {
-        "ztgc": "HTTP Error 429: Too Many Requests",
-        "zbgc": "HTTP Error 429: Too Many Requests"
-      }
+      "pool_errors": {}
     }
   }
 }
