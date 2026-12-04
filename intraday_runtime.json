@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 13:30:05",
+  "updated_at": "2026-12-04 13:40:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "13:30:05",
-    "ts_bj": "2026-12-04 13:30:05",
+    "time": "13:40:04",
+    "ts_bj": "2026-12-04 13:40:04",
     "date": "2026-12-04",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,18 +16,18 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 30,
-    "dt": 16,
+    "zt": 31,
+    "dt": 14,
     "zab": 30,
-    "zb": 50.0,
-    "fb": 50.0,
-    "jj": 33.3,
+    "zb": 49.2,
+    "fb": 50.8,
+    "jj": 32.3,
     "lianban": 10,
     "max_lb": 3,
-    "amount": "14937.5亿",
+    "amount": "15637.8亿",
     "bf": 0,
-    "heat": 40,
-    "risk": 65,
+    "heat": 41,
+    "risk": 62,
     "headline": "走弱",
     "concepts": [
       {
@@ -63,16 +63,16 @@
       },
       {
         "level": "warn",
-        "text": "跌停偏多（16）→ 控制追高"
+        "text": "跌停偏多（14）→ 控制追高"
       },
       {
         "level": "danger",
-        "text": "炸板率高（50.0%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（49.2%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 38,
+    "shift_score": 40,
     "shift_label": "走弱",
-    "note": "情绪略有回落，注意午后分歧。"
+    "note": "情绪边际修复，但仍需确认持续性。"
   },
   "snapshots": [
     {
@@ -1053,40 +1053,111 @@
       "shift_score": 38,
       "shift_label": "走弱",
       "note": "情绪略有回落，注意午后分歧。"
+    },
+    {
+      "time": "13:40:04",
+      "ts_bj": "2026-12-04 13:40:04",
+      "date": "2026-12-04",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 31,
+      "dt": 14,
+      "zab": 30,
+      "zb": 49.2,
+      "fb": 50.8,
+      "jj": 32.3,
+      "lianban": 10,
+      "max_lb": 3,
+      "amount": "15637.8亿",
+      "bf": 0,
+      "heat": 41,
+      "risk": 62,
+      "headline": "走弱",
+      "concepts": [
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "神州信息",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "格尔软件",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "电科网安",
+          "chg_pct": null
+        },
+        {
+          "name": "半导体",
+          "lead": "上海贝岭",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "大唐电信",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "跌停偏多（14）→ 控制追高"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（49.2%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 40,
+      "shift_label": "走弱",
+      "note": "情绪边际修复，但仍需确认持续性。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3617.737,
-      "chg": -1.263202367017004,
-      "cje": 680590710400.0,
-      "t": "2026-12-04 13:30:00"
+      "val": 3610.743,
+      "chg": -1.4540855524572662,
+      "cje": 714521154600.0,
+      "t": "2026-12-04 13:40:00"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10761.468,
-      "chg": -2.480570363719592,
-      "cje": 813159687600.0,
-      "t": "2026-12-04 13:30:00"
+      "val": 10727.731,
+      "chg": -2.786291943492843,
+      "cje": 849261079100.0,
+      "t": "2026-12-04 13:39:57"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2380.06,
-      "chg": -3.426487904675416,
-      "cje": 390476576900.0,
-      "t": "2026-12-04 13:30:00"
+      "val": 2369.897,
+      "chg": -3.838862636163188,
+      "cje": 408027118000.0,
+      "t": "2026-12-04 13:39:57"
     }
   ],
   "asOf": {
-    "indices": "13:30:00"
+    "indices": "13:39:57"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-04 13:30:05",
+    "last_valid_at": "2026-12-04 13:40:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -1104,8 +1175,8 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-04",
       "expected_count": 26,
-      "due_count": 17,
-      "observed_count": 15,
+      "due_count": 18,
+      "observed_count": 16,
       "observed_slots": [
         "09:30",
         "09:40",
@@ -1121,7 +1192,8 @@
         "13:00",
         "13:10",
         "13:20",
-        "13:30"
+        "13:30",
+        "13:40"
       ],
       "missing_slots": [
         "11:20",
@@ -1131,18 +1203,18 @@
       "out_of_session": [],
       "monotonic": true,
       "morning_coverage": 11,
-      "afternoon_coverage": 4
+      "afternoon_coverage": 5
     }
   },
   "live": {
     "market": {
-      "zt": 30,
-      "dt": 16,
+      "zt": 31,
+      "dt": 14,
       "zab": 30,
-      "zab_rate": 50.0,
+      "zab_rate": 49.2,
       "lianban": 10,
       "max_lianban": 3,
-      "amount": "14937.5亿"
+      "amount": "15637.8亿"
     },
     "alerts": [
       {
@@ -1151,11 +1223,11 @@
       },
       {
         "level": "warn",
-        "text": "跌停偏多（16）→ 控制追高"
+        "text": "跌停偏多（14）→ 控制追高"
       },
       {
         "level": "danger",
-        "text": "炸板率高（50.0%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（49.2%）→ 分歧偏强，谨慎接力"
       }
     ],
     "concepts": [
