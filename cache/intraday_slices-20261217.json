@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-17",
-  "count": 7,
+  "count": 8,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -474,11 +474,78 @@
       "shift_score": 50,
       "shift_label": "分歧",
       "note": "情绪略有回落，注意午后分歧。"
+    },
+    {
+      "time": "11:30:06",
+      "ts_bj": "2026-12-17 11:30:06",
+      "date": "2026-12-17",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 36,
+      "dt": 7,
+      "zab": 24,
+      "zb": 40.0,
+      "fb": 60.0,
+      "jj": 22.2,
+      "lianban": 8,
+      "max_lb": 4,
+      "amount": "8953.6亿",
+      "bf": 0,
+      "heat": 45,
+      "risk": 43,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "襄阳轴承",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "电科数字",
+          "chg_pct": null
+        },
+        {
+          "name": "电网设备",
+          "lead": "百利电气",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（40.0%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 50,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "11:20:05",
-    "ts_bj": "2026-12-17 11:20:05",
+    "time": "11:30:06",
+    "ts_bj": "2026-12-17 11:30:06",
     "date": "2026-12-17",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -490,17 +557,17 @@
     },
     "pool_errors": {},
     "zt": 36,
-    "dt": 6,
+    "dt": 7,
     "zab": 24,
     "zb": 40.0,
     "fb": 60.0,
     "jj": 22.2,
     "lianban": 8,
     "max_lb": 4,
-    "amount": "8572.7亿",
+    "amount": "8953.6亿",
     "bf": 0,
     "heat": 45,
-    "risk": 42,
+    "risk": 43,
     "headline": "分歧",
     "concepts": [
       {
@@ -519,13 +586,13 @@
         "chg_pct": null
       },
       {
-        "name": "医疗器械",
-        "lead": "九安医疗",
+        "name": "IT服务Ⅱ",
+        "lead": "电科数字",
         "chg_pct": null
       },
       {
-        "name": "IT服务Ⅱ",
-        "lead": "电科数字",
+        "name": "电网设备",
+        "lead": "百利电气",
         "chg_pct": null
       }
     ],
@@ -541,13 +608,13 @@
     ],
     "shift_score": 50,
     "shift_label": "分歧",
-    "note": "情绪略有回落，注意午后分歧。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-17 11:20:05",
-  "snapshot_sig": "2026-12-17|2026-12-17 11:20:05|7",
+  "updated_at": "2026-12-17 11:30:06",
+  "snapshot_sig": "2026-12-17|2026-12-17 11:30:06|8",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-17 11:20:05",
+    "last_valid_at": "2026-12-17 11:30:06",
     "rejected_reason": "",
     "source": {
       "status": "valid",
