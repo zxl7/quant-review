@@ -1,12 +1,12 @@
 {
   "schema": "intraday_runtime_v1",
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04 15:00:04",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17 10:21:27",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "15:00:04",
-    "ts_bj": "2026-12-04 15:00:04",
-    "date": "2026-12-04",
+    "time": "10:21:27",
+    "ts_bj": "2026-12-17 10:21:27",
+    "date": "2026-12-17",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
     "data_quality": "valid",
@@ -16,43 +16,43 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 37,
-    "dt": 58,
-    "zab": 27,
-    "zb": 42.2,
-    "fb": 57.8,
-    "jj": 27.0,
-    "lianban": 10,
+    "zt": 31,
+    "dt": 7,
+    "zab": 17,
+    "zb": 35.4,
+    "fb": 64.6,
+    "jj": 22.6,
+    "lianban": 7,
     "max_lb": 3,
-    "amount": "20036.8亿",
+    "amount": "5912.3亿",
     "bf": 0,
-    "heat": 43,
-    "risk": 65,
-    "headline": "走弱",
+    "heat": 44,
+    "risk": 38,
+    "headline": "分歧",
     "concepts": [
       {
-        "name": "计算机设",
-        "lead": "三未信安",
+        "name": "通信设备",
+        "lead": "汇源通信",
         "chg_pct": null
       },
       {
-        "name": "IT服务Ⅱ",
-        "lead": "神州信息",
+        "name": "消费电子",
+        "lead": "国光电器",
         "chg_pct": null
       },
       {
-        "name": "软件开发",
-        "lead": "格尔软件",
-        "chg_pct": null
-      },
-      {
-        "name": "纺织制造",
-        "lead": "华升股份",
+        "name": "汽车零部",
+        "lead": "北特科技",
         "chg_pct": null
       },
       {
         "name": "半导体",
-        "lead": "上海贝岭",
+        "lead": "电科芯片",
+        "chg_pct": null
+      },
+      {
+        "name": "软件开发",
+        "lead": "思特奇",
         "chg_pct": null
       }
     ],
@@ -63,205 +63,18 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（58）→ 亏钱扩散风险上升"
-      },
-      {
-        "level": "danger",
-        "text": "炸板率高（42.2%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（35.4%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 40,
-    "shift_label": "走弱",
-    "note": "情绪边际修复，但仍需确认持续性。"
+    "shift_score": 52,
+    "shift_label": "分歧",
+    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
   },
   "snapshots": [
     {
-      "time": "09:31:38",
-      "ts_bj": "2026-12-04 09:31:38",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)",
-      "data_quality": "partial",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "failed"
-      },
-      "pool_errors": {
-        "dtgc": "HTTP Error 429: Too Many Requests"
-      },
-      "zt": 15,
-      "dt": null,
-      "zab": 1,
-      "zb": 6.2,
-      "fb": 93.8,
-      "jj": 73.3,
-      "lianban": 11,
-      "max_lb": 3,
-      "amount": "",
-      "bf": 0,
-      "heat": 66,
-      "risk": null,
-      "headline": "数据部分可用",
-      "concepts": [
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "化学制品",
-          "lead": "北化股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "盘中三池响应不完整，保留最近有效数据"
-        }
-      ],
-      "shift_score": null,
-      "shift_label": "数据部分可用",
-      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
-    },
-    {
-      "time": "09:40:04",
-      "ts_bj": "2026-12-04 09:40:04",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "unknown",
-      "data_quality": "partial",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "failed",
-        "dtgc": "valid"
-      },
-      "pool_errors": {
-        "zbgc": "HTTP Error 429: Too Many Requests"
-      },
-      "zt": 16,
-      "dt": 3,
-      "zab": null,
-      "zb": null,
-      "fb": null,
-      "jj": 68.8,
-      "lianban": 11,
-      "max_lb": 3,
-      "amount": "",
-      "bf": 0,
-      "heat": null,
-      "risk": null,
-      "headline": "数据部分可用",
-      "concepts": [],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "盘中三池响应不完整，保留最近有效数据"
-        },
-        {
-          "level": "warn",
-          "text": "板块数据获取失败或为空（稍后重试）"
-        }
-      ],
-      "shift_score": null,
-      "shift_label": "数据部分可用",
-      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
-    },
-    {
-      "time": "09:50:04",
-      "ts_bj": "2026-12-04 09:50:04",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 23,
-      "dt": 2,
-      "zab": 11,
-      "zb": 32.4,
-      "fb": 67.6,
-      "jj": 47.8,
-      "lianban": 11,
-      "max_lb": 3,
-      "amount": "4465.2亿",
-      "bf": 0,
-      "heat": 50,
-      "risk": 26,
-      "headline": "修复",
-      "concepts": [
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "塑料",
-          "lead": "博菲电气",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "炸板率偏高（32.4%）→ 注意回封质量"
-        }
-      ],
-      "shift_score": 60,
-      "shift_label": "修复",
-      "note": "承接增强、分歧收敛，情绪明显回暖。"
-    },
-    {
-      "time": "10:00:05",
-      "ts_bj": "2026-12-04 10:00:05",
-      "date": "2026-12-04",
+      "time": "10:21:27",
+      "ts_bj": "2026-12-17 10:21:27",
+      "date": "2026-12-17",
       "source": "intraday_live",
       "provider": "必盈(实时)+必盈(实时)",
       "data_quality": "valid",
@@ -272,227 +85,42 @@
       },
       "pool_errors": {},
       "zt": 31,
-      "dt": 2,
-      "zab": 13,
-      "zb": 29.5,
-      "fb": 70.5,
-      "jj": 41.9,
-      "lianban": 13,
+      "dt": 7,
+      "zab": 17,
+      "zb": 35.4,
+      "fb": 64.6,
+      "jj": 22.6,
+      "lianban": 7,
       "max_lb": 3,
-      "amount": "5694.6亿",
+      "amount": "5912.3亿",
       "bf": 0,
-      "heat": 51,
-      "risk": 25,
-      "headline": "修复",
-      "concepts": [
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "光洋股份",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "国芯科技",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "炸板率偏高（29.5%）→ 注意回封质量"
-        }
-      ],
-      "shift_score": 61,
-      "shift_label": "修复",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "10:10:05",
-      "ts_bj": "2026-12-04 10:10:05",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)",
-      "data_quality": "partial",
-      "pool_status": {
-        "ztgc": "failed",
-        "zbgc": "valid",
-        "dtgc": "failed"
-      },
-      "pool_errors": {
-        "ztgc": "HTTP Error 429: Too Many Requests",
-        "dtgc": "HTTP Error 429: Too Many Requests"
-      },
-      "zt": null,
-      "dt": null,
-      "zab": 16,
-      "zb": null,
-      "fb": null,
-      "jj": null,
-      "lianban": null,
-      "max_lb": null,
-      "amount": "",
-      "bf": 0,
-      "heat": null,
-      "risk": null,
-      "headline": "数据部分可用",
-      "concepts": [
-        {
-          "name": "汽车零部",
-          "lead": "光洋股份",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "国芯科技",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "专用设备",
-          "lead": "兰石重装",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "盘中三池响应不完整，保留最近有效数据"
-        }
-      ],
-      "shift_score": null,
-      "shift_label": "数据部分可用",
-      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
-    },
-    {
-      "time": "10:20:04",
-      "ts_bj": "2026-12-04 10:20:04",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "unknown",
-      "data_quality": "partial",
-      "pool_status": {
-        "ztgc": "failed",
-        "zbgc": "failed",
-        "dtgc": "valid"
-      },
-      "pool_errors": {
-        "ztgc": "HTTP Error 429: Too Many Requests",
-        "zbgc": "HTTP Error 429: Too Many Requests"
-      },
-      "zt": null,
-      "dt": 3,
-      "zab": null,
-      "zb": null,
-      "fb": null,
-      "jj": null,
-      "lianban": null,
-      "max_lb": null,
-      "amount": "",
-      "bf": 0,
-      "heat": null,
-      "risk": null,
-      "headline": "数据部分可用",
-      "concepts": [],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "盘中三池响应不完整，保留最近有效数据"
-        },
-        {
-          "level": "warn",
-          "text": "板块数据获取失败或为空（稍后重试）"
-        }
-      ],
-      "shift_score": null,
-      "shift_label": "数据部分可用",
-      "note": "本槽位仅部分三池成功；节点已保留，缺失指标不参与判断。"
-    },
-    {
-      "time": "10:30:04",
-      "ts_bj": "2026-12-04 10:30:04",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 32,
-      "dt": 6,
-      "zab": 23,
-      "zb": 41.8,
-      "fb": 58.2,
-      "jj": 40.6,
-      "lianban": 13,
-      "max_lb": 3,
-      "amount": "8136.8亿",
-      "bf": 0,
-      "heat": 46,
-      "risk": 42,
+      "heat": 44,
+      "risk": 38,
       "headline": "分歧",
       "concepts": [
         {
           "name": "通信设备",
-          "lead": "大唐电信",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "北特科技",
           "chg_pct": null
         },
         {
           "name": "半导体",
-          "lead": "上海贝岭",
+          "lead": "电科芯片",
           "chg_pct": null
         },
         {
           "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
+          "lead": "思特奇",
           "chg_pct": null
         }
       ],
@@ -503,1229 +131,46 @@
         },
         {
           "level": "danger",
-          "text": "炸板率高（41.8%）→ 分歧偏强，谨慎接力"
+          "text": "炸板率高（35.4%）→ 分歧偏强，谨慎接力"
         }
       ],
-      "shift_score": 51,
+      "shift_score": 52,
       "shift_label": "分歧",
-      "note": "承接增强、分歧收敛，情绪明显回暖。"
-    },
-    {
-      "time": "10:40:06",
-      "ts_bj": "2026-12-04 10:40:06",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 30,
-      "dt": 8,
-      "zab": 26,
-      "zb": 46.4,
-      "fb": 53.6,
-      "jj": 40.0,
-      "lianban": 12,
-      "max_lb": 3,
-      "amount": "9184.9亿",
-      "bf": 0,
-      "heat": 43,
-      "risk": 49,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（46.4%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 46,
-      "shift_label": "走弱",
-      "note": "炸板/跌停抬升，情绪明显走弱。"
-    },
-    {
-      "time": "10:50:04",
-      "ts_bj": "2026-12-04 10:50:04",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 23,
-      "dt": 8,
-      "zab": 33,
-      "zb": 58.9,
-      "fb": 41.1,
-      "jj": 43.5,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "10157.3亿",
-      "bf": 0,
-      "heat": 38,
-      "risk": 59,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "专用设备",
-          "lead": "兰石重装",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（58.9%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 39,
-      "shift_label": "走弱",
-      "note": "炸板/跌停抬升，情绪明显走弱。"
-    },
-    {
-      "time": "11:00:06",
-      "ts_bj": "2026-12-04 11:00:06",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 24,
-      "dt": 5,
-      "zab": 33,
-      "zb": 57.9,
-      "fb": 42.1,
-      "jj": 37.5,
-      "lianban": 9,
-      "max_lb": 3,
-      "amount": "10876.7亿",
-      "bf": 0,
-      "heat": 37,
-      "risk": 54,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（57.9%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 41,
-      "shift_label": "走弱",
-      "note": "情绪边际修复，但仍需确认持续性。"
-    },
-    {
-      "time": "11:10:06",
-      "ts_bj": "2026-12-04 11:10:06",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 24,
-      "dt": 5,
-      "zab": 33,
-      "zb": 57.9,
-      "fb": 42.1,
-      "jj": 37.5,
-      "lianban": 9,
-      "max_lb": 3,
-      "amount": "11518.9亿",
-      "bf": 0,
-      "heat": 37,
-      "risk": 54,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（57.9%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 41,
-      "shift_label": "走弱",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "13:01:22",
-      "ts_bj": "2026-12-04 13:01:22",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 27,
-      "dt": 8,
-      "zab": 30,
-      "zb": 52.6,
-      "fb": 47.4,
-      "jj": 37.0,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "13216.8亿",
-      "bf": 0,
-      "heat": 40,
-      "risk": 54,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（52.6%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 43,
-      "shift_label": "走弱",
-      "note": "情绪边际修复，但仍需确认持续性。"
-    },
-    {
-      "time": "13:10:07",
-      "ts_bj": "2026-12-04 13:10:07",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 29,
-      "dt": 8,
-      "zab": 29,
-      "zb": 50.0,
-      "fb": 50.0,
-      "jj": 34.5,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "13798.7亿",
-      "bf": 0,
-      "heat": 40,
-      "risk": 53,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（50.0%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 43,
-      "shift_label": "走弱",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "13:20:05",
-      "ts_bj": "2026-12-04 13:20:05",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 30,
-      "dt": 12,
-      "zab": 30,
-      "zb": 50.0,
-      "fb": 50.0,
-      "jj": 33.3,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "14383.2亿",
-      "bf": 0,
-      "heat": 40,
-      "risk": 59,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "跌停偏多（12）→ 控制追高"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（50.0%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 40,
-      "shift_label": "走弱",
-      "note": "情绪略有回落，注意午后分歧。"
-    },
-    {
-      "time": "13:30:05",
-      "ts_bj": "2026-12-04 13:30:05",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 30,
-      "dt": 16,
-      "zab": 30,
-      "zb": 50.0,
-      "fb": 50.0,
-      "jj": 33.3,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "14937.5亿",
-      "bf": 0,
-      "heat": 40,
-      "risk": 65,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "跌停偏多（16）→ 控制追高"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（50.0%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 38,
-      "shift_label": "走弱",
-      "note": "情绪略有回落，注意午后分歧。"
-    },
-    {
-      "time": "13:40:04",
-      "ts_bj": "2026-12-04 13:40:04",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 31,
-      "dt": 14,
-      "zab": 30,
-      "zb": 49.2,
-      "fb": 50.8,
-      "jj": 32.3,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "15637.8亿",
-      "bf": 0,
-      "heat": 41,
-      "risk": 62,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "跌停偏多（14）→ 控制追高"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（49.2%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 40,
-      "shift_label": "走弱",
-      "note": "情绪边际修复，但仍需确认持续性。"
-    },
-    {
-      "time": "13:50:06",
-      "ts_bj": "2026-12-04 13:50:06",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 30,
-      "dt": 20,
-      "zab": 32,
-      "zb": 51.6,
-      "fb": 48.4,
-      "jj": 33.3,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "16205.4亿",
-      "bf": 0,
-      "heat": 40,
-      "risk": 73,
-      "headline": "退潮",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "跌停偏多（20）→ 亏钱扩散风险上升"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（51.6%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 35,
-      "shift_label": "退潮",
-      "note": "炸板/跌停抬升，情绪明显走弱。"
-    },
-    {
-      "time": "14:00:05",
-      "ts_bj": "2026-12-04 14:00:05",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 31,
-      "dt": 20,
-      "zab": 32,
-      "zb": 50.8,
-      "fb": 49.2,
-      "jj": 29.0,
-      "lianban": 9,
-      "max_lb": 3,
-      "amount": "16656.8亿",
-      "bf": 0,
-      "heat": 39,
-      "risk": 72,
-      "headline": "退潮",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        },
-        {
-          "name": "专用设备",
-          "lead": "兰石重装",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "跌停偏多（20）→ 亏钱扩散风险上升"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（50.8%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 34,
-      "shift_label": "退潮",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "14:10:07",
-      "ts_bj": "2026-12-04 14:10:07",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 31,
-      "dt": 23,
-      "zab": 32,
-      "zb": 50.8,
-      "fb": 49.2,
-      "jj": 29.0,
-      "lianban": 9,
-      "max_lb": 3,
-      "amount": "17198.9亿",
-      "bf": 0,
-      "heat": 39,
-      "risk": 72,
-      "headline": "退潮",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "通信设备",
-          "lead": "大唐电信",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "跌停偏多（23）→ 亏钱扩散风险上升"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（50.8%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 34,
-      "shift_label": "退潮",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "14:20:07",
-      "ts_bj": "2026-12-04 14:20:07",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 36,
-      "dt": 20,
-      "zab": 28,
-      "zb": 43.8,
-      "fb": 56.2,
-      "jj": 27.8,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "17635.9亿",
-      "bf": 0,
-      "heat": 43,
-      "risk": 67,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "光学光电",
-          "lead": "华映科技",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "跌停偏多（20）→ 亏钱扩散风险上升"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（43.8%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 39,
-      "shift_label": "走弱",
-      "note": "承接增强、分歧收敛，情绪明显回暖。"
-    },
-    {
-      "time": "14:30:11",
-      "ts_bj": "2026-12-04 14:30:11",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 37,
-      "dt": 32,
-      "zab": 27,
-      "zb": 42.2,
-      "fb": 57.8,
-      "jj": 29.7,
-      "lianban": 11,
-      "max_lb": 3,
-      "amount": "18005.5亿",
-      "bf": 0,
-      "heat": 44,
-      "risk": 65,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "荣联科技",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "纺织制造",
-          "lead": "华升股份",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "跌停偏多（32）→ 亏钱扩散风险上升"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（42.2%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 40,
-      "shift_label": "走弱",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "14:40:05",
-      "ts_bj": "2026-12-04 14:40:05",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 35,
-      "dt": 37,
-      "zab": 29,
-      "zb": 45.3,
-      "fb": 54.7,
-      "jj": 25.7,
-      "lianban": 9,
-      "max_lb": 3,
-      "amount": "18452.2亿",
-      "bf": 0,
-      "heat": 41,
-      "risk": 68,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        },
-        {
-          "name": "纺织制造",
-          "lead": "华升股份",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "跌停偏多（37）→ 亏钱扩散风险上升"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（45.3%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 37,
-      "shift_label": "走弱",
-      "note": "情绪略有回落，注意午后分歧。"
-    },
-    {
-      "time": "14:50:18",
-      "ts_bj": "2026-12-04 14:50:18",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 35,
-      "dt": 45,
-      "zab": 29,
-      "zb": 45.3,
-      "fb": 54.7,
-      "jj": 25.7,
-      "lianban": 9,
-      "max_lb": 3,
-      "amount": "19249.1亿",
-      "bf": 0,
-      "heat": 41,
-      "risk": 68,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "电科网安",
-          "chg_pct": null
-        },
-        {
-          "name": "纺织制造",
-          "lead": "华升股份",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "跌停偏多（45）→ 亏钱扩散风险上升"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（45.3%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 37,
-      "shift_label": "走弱",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "15:00:04",
-      "ts_bj": "2026-12-04 15:00:04",
-      "date": "2026-12-04",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 37,
-      "dt": 58,
-      "zab": 27,
-      "zb": 42.2,
-      "fb": 57.8,
-      "jj": 27.0,
-      "lianban": 10,
-      "max_lb": 3,
-      "amount": "20036.8亿",
-      "bf": 0,
-      "heat": 43,
-      "risk": 65,
-      "headline": "走弱",
-      "concepts": [
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "神州信息",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "格尔软件",
-          "chg_pct": null
-        },
-        {
-          "name": "纺织制造",
-          "lead": "华升股份",
-          "chg_pct": null
-        },
-        {
-          "name": "半导体",
-          "lead": "上海贝岭",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "danger",
-          "text": "跌停偏多（58）→ 亏钱扩散风险上升"
-        },
-        {
-          "level": "danger",
-          "text": "炸板率高（42.2%）→ 分歧偏强，谨慎接力"
-        }
-      ],
-      "shift_score": 40,
-      "shift_label": "走弱",
-      "note": "情绪边际修复，但仍需确认持续性。"
+      "note": "盘中实时切片已接入，可逐点观察情绪变化。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3619.979,
-      "chg": -1.2020127613897509,
-      "cje": 924815519600.0,
-      "t": "2026-12-04 14:59:57"
+      "val": 3625.825,
+      "chg": 0.10176307424976495,
+      "cje": 269511848700.0,
+      "t": "2026-12-17 10:21:24"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10710.936,
-      "chg": -2.938486683164172,
-      "cje": 1078863722200.0,
-      "t": "2026-12-04 14:59:15"
+      "val": 10914.931,
+      "chg": 1.006265666943558,
+      "cje": 320958409100.0,
+      "t": "2026-12-17 10:21:15"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2357.0,
-      "chg": -4.362172378561865,
-      "cje": 518896403400.0,
-      "t": "2026-12-04 14:58:30"
+      "val": 2396.125,
+      "chg": 1.5645895474465341,
+      "cje": 152378487600.0,
+      "t": "2026-12-17 10:21:24"
     }
   ],
   "asOf": {
-    "indices": "14:58:30"
+    "indices": "10:21:24"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-04 15:00:04",
+    "last_valid_at": "2026-12-17 10:21:27",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -1741,56 +186,36 @@
       "ok": false,
       "status": "degraded",
       "message": "intraday_coverage_incomplete",
-      "date": "2026-12-04",
+      "date": "2026-12-17",
       "expected_count": 26,
-      "due_count": 26,
-      "observed_count": 24,
+      "due_count": 6,
+      "observed_count": 1,
       "observed_slots": [
+        "10:20"
+      ],
+      "missing_slots": [
         "09:30",
         "09:40",
         "09:50",
         "10:00",
-        "10:10",
-        "10:20",
-        "10:30",
-        "10:40",
-        "10:50",
-        "11:00",
-        "11:10",
-        "13:00",
-        "13:10",
-        "13:20",
-        "13:30",
-        "13:40",
-        "13:50",
-        "14:00",
-        "14:10",
-        "14:20",
-        "14:30",
-        "14:40",
-        "14:50",
-        "15:00"
-      ],
-      "missing_slots": [
-        "11:20",
-        "11:30"
+        "10:10"
       ],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 11,
-      "afternoon_coverage": 13
+      "morning_coverage": 1,
+      "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 37,
-      "dt": 58,
-      "zab": 27,
-      "zab_rate": 42.2,
-      "lianban": 10,
+      "zt": 31,
+      "dt": 7,
+      "zab": 17,
+      "zab_rate": 35.4,
+      "lianban": 7,
       "max_lianban": 3,
-      "amount": "20036.8亿"
+      "amount": "5912.3亿"
     },
     "alerts": [
       {
@@ -1799,37 +224,33 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（58）→ 亏钱扩散风险上升"
-      },
-      {
-        "level": "danger",
-        "text": "炸板率高（42.2%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（35.4%）→ 分歧偏强，谨慎接力"
       }
     ],
     "concepts": [
       {
-        "name": "计算机设",
-        "lead": "三未信安",
+        "name": "通信设备",
+        "lead": "汇源通信",
         "chg_pct": null
       },
       {
-        "name": "IT服务Ⅱ",
-        "lead": "神州信息",
+        "name": "消费电子",
+        "lead": "国光电器",
         "chg_pct": null
       },
       {
-        "name": "软件开发",
-        "lead": "格尔软件",
-        "chg_pct": null
-      },
-      {
-        "name": "纺织制造",
-        "lead": "华升股份",
+        "name": "汽车零部",
+        "lead": "北特科技",
         "chg_pct": null
       },
       {
         "name": "半导体",
-        "lead": "上海贝岭",
+        "lead": "电科芯片",
+        "chg_pct": null
+      },
+      {
+        "name": "软件开发",
+        "lead": "思特奇",
         "chg_pct": null
       }
     ]
