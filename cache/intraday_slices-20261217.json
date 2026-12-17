@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-17",
-  "count": 4,
+  "count": 5,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -273,11 +273,78 @@
       "shift_score": 51,
       "shift_label": "分歧",
       "note": "情绪略有回落，注意午后分歧。"
+    },
+    {
+      "time": "11:00:05",
+      "ts_bj": "2026-12-17 11:00:05",
+      "date": "2026-12-17",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 36,
+      "dt": 6,
+      "zab": 20,
+      "zb": 35.7,
+      "fb": 64.3,
+      "jj": 22.2,
+      "lianban": 8,
+      "max_lb": 4,
+      "amount": "7863.9亿",
+      "bf": 0,
+      "heat": 47,
+      "risk": 38,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "襄阳轴承",
+          "chg_pct": null
+        },
+        {
+          "name": "房地产开",
+          "lead": "首开股份",
+          "chg_pct": null
+        },
+        {
+          "name": "医疗器械",
+          "lead": "九安医疗",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（35.7%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 53,
+      "shift_label": "分歧",
+      "note": "情绪边际修复，但仍需确认持续性。"
     }
   ],
   "latest": {
-    "time": "10:50:05",
-    "ts_bj": "2026-12-17 10:50:05",
+    "time": "11:00:05",
+    "ts_bj": "2026-12-17 11:00:05",
     "date": "2026-12-17",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -288,28 +355,28 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 33,
+    "zt": 36,
     "dt": 6,
-    "zab": 21,
-    "zb": 38.9,
-    "fb": 61.1,
-    "jj": 24.2,
+    "zab": 20,
+    "zb": 35.7,
+    "fb": 64.3,
+    "jj": 22.2,
     "lianban": 8,
     "max_lb": 4,
-    "amount": "7499.1亿",
+    "amount": "7863.9亿",
     "bf": 0,
-    "heat": 45,
-    "risk": 40,
+    "heat": 47,
+    "risk": 38,
     "headline": "分歧",
     "concepts": [
       {
-        "name": "通信设备",
-        "lead": "汇源通信",
+        "name": "消费电子",
+        "lead": "国光电器",
         "chg_pct": null
       },
       {
-        "name": "消费电子",
-        "lead": "国光电器",
+        "name": "通信设备",
+        "lead": "汇源通信",
         "chg_pct": null
       },
       {
@@ -335,18 +402,18 @@
       },
       {
         "level": "danger",
-        "text": "炸板率高（38.9%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（35.7%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 51,
+    "shift_score": 53,
     "shift_label": "分歧",
-    "note": "情绪略有回落，注意午后分歧。"
+    "note": "情绪边际修复，但仍需确认持续性。"
   },
-  "updated_at": "2026-12-17 10:50:05",
-  "snapshot_sig": "2026-12-17|2026-12-17 10:50:05|4",
+  "updated_at": "2026-12-17 11:00:05",
+  "snapshot_sig": "2026-12-17|2026-12-17 11:00:05|5",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-17 10:50:05",
+    "last_valid_at": "2026-12-17 11:00:05",
     "rejected_reason": "",
     "source": {
       "status": "valid",
