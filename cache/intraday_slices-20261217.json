@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-17",
-  "count": 2,
+  "count": 3,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -139,11 +139,78 @@
       "shift_score": 54,
       "shift_label": "分歧",
       "note": "情绪边际修复，但仍需确认持续性。"
+    },
+    {
+      "time": "10:40:05",
+      "ts_bj": "2026-12-17 10:40:05",
+      "date": "2026-12-17",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 35,
+      "dt": 6,
+      "zab": 17,
+      "zb": 32.7,
+      "fb": 67.3,
+      "jj": 22.9,
+      "lianban": 8,
+      "max_lb": 4,
+      "amount": "6994.3亿",
+      "bf": 0,
+      "heat": 48,
+      "risk": 35,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "思特奇",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "北特科技",
+          "chg_pct": null
+        },
+        {
+          "name": "医疗器械",
+          "lead": "九安医疗",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（32.7%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 55,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "10:30:05",
-    "ts_bj": "2026-12-17 10:30:05",
+    "time": "10:40:05",
+    "ts_bj": "2026-12-17 10:40:05",
     "date": "2026-12-17",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -154,28 +221,33 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 33,
+    "zt": 35,
     "dt": 6,
-    "zab": 16,
+    "zab": 17,
     "zb": 32.7,
     "fb": 67.3,
-    "jj": 21.2,
-    "lianban": 7,
-    "max_lb": 3,
-    "amount": "6454.7亿",
+    "jj": 22.9,
+    "lianban": 8,
+    "max_lb": 4,
+    "amount": "6994.3亿",
     "bf": 0,
-    "heat": 45,
-    "risk": 34,
+    "heat": 48,
+    "risk": 35,
     "headline": "分歧",
     "concepts": [
+      {
+        "name": "消费电子",
+        "lead": "国光电器",
+        "chg_pct": null
+      },
       {
         "name": "通信设备",
         "lead": "汇源通信",
         "chg_pct": null
       },
       {
-        "name": "消费电子",
-        "lead": "国光电器",
+        "name": "软件开发",
+        "lead": "思特奇",
         "chg_pct": null
       },
       {
@@ -184,13 +256,8 @@
         "chg_pct": null
       },
       {
-        "name": "半导体",
-        "lead": "电科芯片",
-        "chg_pct": null
-      },
-      {
-        "name": "软件开发",
-        "lead": "思特奇",
+        "name": "医疗器械",
+        "lead": "九安医疗",
         "chg_pct": null
       }
     ],
@@ -204,15 +271,15 @@
         "text": "炸板率偏高（32.7%）→ 注意回封质量"
       }
     ],
-    "shift_score": 54,
+    "shift_score": 55,
     "shift_label": "分歧",
-    "note": "情绪边际修复，但仍需确认持续性。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-17 10:30:05",
-  "snapshot_sig": "2026-12-17|2026-12-17 10:30:05|2",
+  "updated_at": "2026-12-17 10:40:05",
+  "snapshot_sig": "2026-12-17|2026-12-17 10:40:05|3",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-17 10:30:05",
+    "last_valid_at": "2026-12-17 10:40:05",
     "rejected_reason": "",
     "source": {
       "status": "valid",
