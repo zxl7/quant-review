@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-17",
-  "updated_at": "2026-12-17 11:10:05",
+  "updated_at": "2026-12-17 11:20:05",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "11:10:05",
-    "ts_bj": "2026-12-17 11:10:05",
+    "time": "11:20:05",
+    "ts_bj": "2026-12-17 11:20:05",
     "date": "2026-12-17",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,18 +16,18 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 37,
+    "zt": 36,
     "dt": 6,
-    "zab": 22,
-    "zb": 37.3,
-    "fb": 62.7,
-    "jj": 21.6,
+    "zab": 24,
+    "zb": 40.0,
+    "fb": 60.0,
+    "jj": 22.2,
     "lianban": 8,
     "max_lb": 4,
-    "amount": "8269.1亿",
+    "amount": "8572.7亿",
     "bf": 0,
-    "heat": 46,
-    "risk": 39,
+    "heat": 45,
+    "risk": 42,
     "headline": "分歧",
     "concepts": [
       {
@@ -46,8 +46,8 @@
         "chg_pct": null
       },
       {
-        "name": "房地产开",
-        "lead": "首开股份",
+        "name": "医疗器械",
+        "lead": "九安医疗",
         "chg_pct": null
       },
       {
@@ -63,12 +63,12 @@
       },
       {
         "level": "danger",
-        "text": "炸板率高（37.3%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（40.0%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 52,
+    "shift_score": 50,
     "shift_label": "分歧",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "note": "情绪略有回落，注意午后分歧。"
   },
   "snapshots": [
     {
@@ -472,40 +472,107 @@
       "shift_score": 52,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "11:20:05",
+      "ts_bj": "2026-12-17 11:20:05",
+      "date": "2026-12-17",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 36,
+      "dt": 6,
+      "zab": 24,
+      "zb": 40.0,
+      "fb": 60.0,
+      "jj": 22.2,
+      "lianban": 8,
+      "max_lb": 4,
+      "amount": "8572.7亿",
+      "bf": 0,
+      "heat": 45,
+      "risk": 42,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "襄阳轴承",
+          "chg_pct": null
+        },
+        {
+          "name": "医疗器械",
+          "lead": "九安医疗",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "电科数字",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（40.0%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 50,
+      "shift_label": "分歧",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3617.374,
-      "chg": -0.131552102224689,
-      "cje": 375798794800.0,
-      "t": "2026-12-17 11:10:00"
+      "val": 3619.246,
+      "chg": -0.07986993320797542,
+      "cje": 390145853700.0,
+      "t": "2026-12-17 11:20:03"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10833.147,
-      "chg": 0.24944032088271012,
-      "cje": 450817170600.0,
-      "t": "2026-12-17 11:09:51"
+      "val": 10840.319,
+      "chg": 0.31580967652620284,
+      "cje": 466720172300.0,
+      "t": "2026-12-17 11:19:57"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2367.953,
-      "chg": 0.37046252288368114,
-      "cje": 216118169100.0,
-      "t": "2026-12-17 11:09:57"
+      "val": 2367.641,
+      "chg": 0.357237773783032,
+      "cje": 223734758600.0,
+      "t": "2026-12-17 11:20:03"
     }
   ],
   "asOf": {
-    "indices": "11:09:57"
+    "indices": "11:20:03"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-17 11:10:05",
+    "last_valid_at": "2026-12-17 11:20:05",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -523,15 +590,16 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-17",
       "expected_count": 26,
-      "due_count": 11,
-      "observed_count": 6,
+      "due_count": 12,
+      "observed_count": 7,
       "observed_slots": [
         "10:20",
         "10:30",
         "10:40",
         "10:50",
         "11:00",
-        "11:10"
+        "11:10",
+        "11:20"
       ],
       "missing_slots": [
         "09:30",
@@ -543,19 +611,19 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 6,
+      "morning_coverage": 7,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 37,
+      "zt": 36,
       "dt": 6,
-      "zab": 22,
-      "zab_rate": 37.3,
+      "zab": 24,
+      "zab_rate": 40.0,
       "lianban": 8,
       "max_lianban": 4,
-      "amount": "8269.1亿"
+      "amount": "8572.7亿"
     },
     "alerts": [
       {
@@ -564,7 +632,7 @@
       },
       {
         "level": "danger",
-        "text": "炸板率高（37.3%）→ 分歧偏强，谨慎接力"
+        "text": "炸板率高（40.0%）→ 分歧偏强，谨慎接力"
       }
     ],
     "concepts": [
@@ -584,8 +652,8 @@
         "chg_pct": null
       },
       {
-        "name": "房地产开",
-        "lead": "首开股份",
+        "name": "医疗器械",
+        "lead": "九安医疗",
         "chg_pct": null
       },
       {
