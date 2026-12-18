@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-18",
-  "count": 8,
+  "count": 9,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -517,11 +517,78 @@
       "shift_score": 58,
       "shift_label": "分歧",
       "note": "情绪略有回落，注意午后分歧。"
+    },
+    {
+      "time": "10:50:04",
+      "ts_bj": "2026-12-18 10:50:04",
+      "date": "2026-12-18",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 37,
+      "dt": 7,
+      "zab": 14,
+      "zb": 27.5,
+      "fb": 72.5,
+      "jj": 27.0,
+      "lianban": 10,
+      "max_lb": 3,
+      "amount": "7169.9亿",
+      "bf": 0,
+      "heat": 49,
+      "risk": 32,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "通信设备",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "物流",
+          "lead": "三羊马",
+          "chg_pct": null
+        },
+        {
+          "name": "一般零售",
+          "lead": "新华百货",
+          "chg_pct": null
+        },
+        {
+          "name": "旅游及景",
+          "lead": "峨眉山Ａ",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（27.5%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 57,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "10:40:04",
-    "ts_bj": "2026-12-18 10:40:04",
+    "time": "10:50:04",
+    "ts_bj": "2026-12-18 10:50:04",
     "date": "2026-12-18",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -533,17 +600,17 @@
     },
     "pool_errors": {},
     "zt": 37,
-    "dt": 6,
+    "dt": 7,
     "zab": 14,
     "zb": 27.5,
     "fb": 72.5,
-    "jj": 29.7,
-    "lianban": 11,
+    "jj": 27.0,
+    "lianban": 10,
     "max_lb": 3,
-    "amount": "6762.5亿",
+    "amount": "7169.9亿",
     "bf": 0,
-    "heat": 50,
-    "risk": 30,
+    "heat": 49,
+    "risk": 32,
     "headline": "分歧",
     "concepts": [
       {
@@ -557,11 +624,6 @@
         "chg_pct": null
       },
       {
-        "name": "专用设备",
-        "lead": "兰石重装",
-        "chg_pct": null
-      },
-      {
         "name": "物流",
         "lead": "三羊马",
         "chg_pct": null
@@ -569,6 +631,11 @@
       {
         "name": "一般零售",
         "lead": "新华百货",
+        "chg_pct": null
+      },
+      {
+        "name": "旅游及景",
+        "lead": "峨眉山Ａ",
         "chg_pct": null
       }
     ],
@@ -582,15 +649,15 @@
         "text": "炸板率偏高（27.5%）→ 注意回封质量"
       }
     ],
-    "shift_score": 58,
+    "shift_score": 57,
     "shift_label": "分歧",
-    "note": "情绪略有回落，注意午后分歧。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-18 10:40:04",
-  "snapshot_sig": "2026-12-18|2026-12-18 10:40:04|8",
+  "updated_at": "2026-12-18 10:50:04",
+  "snapshot_sig": "2026-12-18|2026-12-18 10:50:04|9",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-18 10:40:04",
+    "last_valid_at": "2026-12-18 10:50:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
