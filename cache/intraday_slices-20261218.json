@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-18",
-  "count": 1,
+  "count": 2,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -68,11 +68,74 @@
       "shift_score": 75,
       "shift_label": "走强",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    },
+    {
+      "time": "09:40:03",
+      "ts_bj": "2026-12-18 09:40:03",
+      "date": "2026-12-18",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 18,
+      "dt": 4,
+      "zab": 2,
+      "zb": 10.0,
+      "fb": 90.0,
+      "jj": 50.0,
+      "lianban": 9,
+      "max_lb": 5,
+      "amount": "2269.3亿",
+      "bf": 0,
+      "heat": 63,
+      "risk": 12,
+      "headline": "走强",
+      "concepts": [
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "房地产开",
+          "lead": "首开股份",
+          "chg_pct": null
+        },
+        {
+          "name": "一般零售",
+          "lead": "新华百货",
+          "chg_pct": null
+        },
+        {
+          "name": "旅游及景",
+          "lead": "峨眉山Ａ",
+          "chg_pct": null
+        },
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        }
+      ],
+      "shift_score": 74,
+      "shift_label": "走强",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "09:31:17",
-    "ts_bj": "2026-12-18 09:31:17",
+    "time": "09:40:03",
+    "ts_bj": "2026-12-18 09:40:03",
     "date": "2026-12-18",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -83,25 +146,20 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 8,
+    "zt": 18,
     "dt": 4,
-    "zab": 1,
-    "zb": 11.1,
-    "fb": 88.9,
-    "jj": 87.5,
-    "lianban": 7,
-    "max_lb": 3,
-    "amount": "783.4亿",
+    "zab": 2,
+    "zb": 10.0,
+    "fb": 90.0,
+    "jj": 50.0,
+    "lianban": 9,
+    "max_lb": 5,
+    "amount": "2269.3亿",
     "bf": 0,
-    "heat": 66,
-    "risk": 13,
+    "heat": 63,
+    "risk": 12,
     "headline": "走强",
     "concepts": [
-      {
-        "name": "通信设备",
-        "lead": "汇源通信",
-        "chg_pct": null
-      },
       {
         "name": "消费电子",
         "lead": "国光电器",
@@ -109,17 +167,22 @@
       },
       {
         "name": "房地产开",
-        "lead": "粤宏远Ａ",
+        "lead": "首开股份",
         "chg_pct": null
       },
       {
-        "name": "化学制品",
-        "lead": "中广核技",
+        "name": "一般零售",
+        "lead": "新华百货",
         "chg_pct": null
       },
       {
-        "name": "汽车零部",
-        "lead": "天龙股份",
+        "name": "旅游及景",
+        "lead": "峨眉山Ａ",
+        "chg_pct": null
+      },
+      {
+        "name": "专用设备",
+        "lead": "兰石重装",
         "chg_pct": null
       }
     ],
@@ -129,15 +192,15 @@
         "text": "盘中模式：强制实时拉取"
       }
     ],
-    "shift_score": 75,
+    "shift_score": 74,
     "shift_label": "走强",
-    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-18 09:31:17",
-  "snapshot_sig": "2026-12-18|2026-12-18 09:31:17|1",
+  "updated_at": "2026-12-18 09:40:03",
+  "snapshot_sig": "2026-12-18|2026-12-18 09:40:03|2",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-18 09:31:17",
+    "last_valid_at": "2026-12-18 09:40:03",
     "rejected_reason": "",
     "source": {
       "status": "valid",
