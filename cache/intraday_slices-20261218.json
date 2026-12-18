@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-18",
-  "count": 10,
+  "count": 11,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -651,11 +651,78 @@
       "shift_score": 57,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "11:10:04",
+      "ts_bj": "2026-12-18 11:10:04",
+      "date": "2026-12-18",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 40,
+      "dt": 8,
+      "zab": 15,
+      "zb": 27.3,
+      "fb": 72.7,
+      "jj": 27.5,
+      "lianban": 11,
+      "max_lb": 3,
+      "amount": "7769.2亿",
+      "bf": 0,
+      "heat": 50,
+      "risk": 34,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "通信设备",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "化学制药",
+          "lead": "康芝药业",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "太极股份",
+          "chg_pct": null
+        },
+        {
+          "name": "物流",
+          "lead": "三羊马",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（27.3%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 57,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "11:00:04",
-    "ts_bj": "2026-12-18 11:00:04",
+    "time": "11:10:04",
+    "ts_bj": "2026-12-18 11:10:04",
     "date": "2026-12-18",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -666,15 +733,15 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 38,
+    "zt": 40,
     "dt": 8,
     "zab": 15,
-    "zb": 28.3,
-    "fb": 71.7,
-    "jj": 28.9,
+    "zb": 27.3,
+    "fb": 72.7,
+    "jj": 27.5,
     "lianban": 11,
     "max_lb": 3,
-    "amount": "7465.4亿",
+    "amount": "7769.2亿",
     "bf": 0,
     "heat": 50,
     "risk": 34,
@@ -683,6 +750,11 @@
       {
         "name": "通信设备",
         "lead": "汇源通信",
+        "chg_pct": null
+      },
+      {
+        "name": "化学制药",
+        "lead": "康芝药业",
         "chg_pct": null
       },
       {
@@ -699,11 +771,6 @@
         "name": "物流",
         "lead": "三羊马",
         "chg_pct": null
-      },
-      {
-        "name": "一般零售",
-        "lead": "新华百货",
-        "chg_pct": null
       }
     ],
     "alerts": [
@@ -713,18 +780,18 @@
       },
       {
         "level": "warn",
-        "text": "炸板率偏高（28.3%）→ 注意回封质量"
+        "text": "炸板率偏高（27.3%）→ 注意回封质量"
       }
     ],
     "shift_score": 57,
     "shift_label": "分歧",
     "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-18 11:00:04",
-  "snapshot_sig": "2026-12-18|2026-12-18 11:00:04|10",
+  "updated_at": "2026-12-18 11:10:04",
+  "snapshot_sig": "2026-12-18|2026-12-18 11:10:04|11",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-18 11:00:04",
+    "last_valid_at": "2026-12-18 11:10:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
