@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-18",
-  "count": 12,
+  "count": 13,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -785,11 +785,78 @@
       "shift_score": 58,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "11:30:05",
+      "ts_bj": "2026-12-18 11:30:05",
+      "date": "2026-12-18",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 44,
+      "dt": 6,
+      "zab": 15,
+      "zb": 25.4,
+      "fb": 74.6,
+      "jj": 25.0,
+      "lianban": 11,
+      "max_lb": 3,
+      "amount": "8338.0亿",
+      "bf": 0,
+      "heat": 51,
+      "risk": 30,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "太极股份",
+          "chg_pct": null
+        },
+        {
+          "name": "电力",
+          "lead": "华电辽能",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "化学制药",
+          "lead": "康芝药业",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（25.4%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 59,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "11:20:05",
-    "ts_bj": "2026-12-18 11:20:05",
+    "time": "11:30:05",
+    "ts_bj": "2026-12-18 11:30:05",
     "date": "2026-12-18",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -800,25 +867,20 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 42,
-    "dt": 7,
+    "zt": 44,
+    "dt": 6,
     "zab": 15,
-    "zb": 26.3,
-    "fb": 73.7,
-    "jj": 26.2,
+    "zb": 25.4,
+    "fb": 74.6,
+    "jj": 25.0,
     "lianban": 11,
     "max_lb": 3,
-    "amount": "8069.5亿",
+    "amount": "8338.0亿",
     "bf": 0,
-    "heat": 50,
-    "risk": 32,
+    "heat": 51,
+    "risk": 30,
     "headline": "分歧",
     "concepts": [
-      {
-        "name": "通信设备",
-        "lead": "汇源通信",
-        "chg_pct": null
-      },
       {
         "name": "IT服务Ⅱ",
         "lead": "太极股份",
@@ -827,6 +889,11 @@
       {
         "name": "电力",
         "lead": "华电辽能",
+        "chg_pct": null
+      },
+      {
+        "name": "通信设备",
+        "lead": "汇源通信",
         "chg_pct": null
       },
       {
@@ -847,18 +914,18 @@
       },
       {
         "level": "warn",
-        "text": "炸板率偏高（26.3%）→ 注意回封质量"
+        "text": "炸板率偏高（25.4%）→ 注意回封质量"
       }
     ],
-    "shift_score": 58,
+    "shift_score": 59,
     "shift_label": "分歧",
     "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-18 11:20:05",
-  "snapshot_sig": "2026-12-18|2026-12-18 11:20:05|12",
+  "updated_at": "2026-12-18 11:30:05",
+  "snapshot_sig": "2026-12-18|2026-12-18 11:30:05|13",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-18 11:20:05",
+    "last_valid_at": "2026-12-18 11:30:05",
     "rejected_reason": "",
     "source": {
       "status": "valid",
