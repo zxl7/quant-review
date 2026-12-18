@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-18",
-  "updated_at": "2026-12-18 09:40:03",
+  "updated_at": "2026-12-18 09:50:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "09:40:03",
-    "ts_bj": "2026-12-18 09:40:03",
+    "time": "09:50:04",
+    "ts_bj": "2026-12-18 09:50:04",
     "date": "2026-12-18",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,28 +16,33 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 18,
+    "zt": 25,
     "dt": 4,
-    "zab": 2,
-    "zb": 10.0,
-    "fb": 90.0,
-    "jj": 50.0,
-    "lianban": 9,
+    "zab": 7,
+    "zb": 21.9,
+    "fb": 78.1,
+    "jj": 44.0,
+    "lianban": 11,
     "max_lb": 5,
-    "amount": "2269.3亿",
+    "amount": "3486.5亿",
     "bf": 0,
-    "heat": 63,
-    "risk": 12,
-    "headline": "走强",
+    "heat": 58,
+    "risk": 21,
+    "headline": "修复",
     "concepts": [
+      {
+        "name": "房地产开",
+        "lead": "首开股份",
+        "chg_pct": null
+      },
       {
         "name": "消费电子",
         "lead": "国光电器",
         "chg_pct": null
       },
       {
-        "name": "房地产开",
-        "lead": "首开股份",
+        "name": "化学制品",
+        "lead": "鹿山新材",
         "chg_pct": null
       },
       {
@@ -49,11 +54,6 @@
         "name": "旅游及景",
         "lead": "峨眉山Ａ",
         "chg_pct": null
-      },
-      {
-        "name": "专用设备",
-        "lead": "兰石重装",
-        "chg_pct": null
       }
     ],
     "alerts": [
@@ -62,9 +62,9 @@
         "text": "盘中模式：强制实时拉取"
       }
     ],
-    "shift_score": 74,
-    "shift_label": "走强",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "shift_score": 67,
+    "shift_label": "修复",
+    "note": "炸板/跌停抬升，情绪明显走弱。"
   },
   "snapshots": [
     {
@@ -192,40 +192,103 @@
       "shift_score": 74,
       "shift_label": "走强",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "09:50:04",
+      "ts_bj": "2026-12-18 09:50:04",
+      "date": "2026-12-18",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 25,
+      "dt": 4,
+      "zab": 7,
+      "zb": 21.9,
+      "fb": 78.1,
+      "jj": 44.0,
+      "lianban": 11,
+      "max_lb": 5,
+      "amount": "3486.5亿",
+      "bf": 0,
+      "heat": 58,
+      "risk": 21,
+      "headline": "修复",
+      "concepts": [
+        {
+          "name": "房地产开",
+          "lead": "首开股份",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "化学制品",
+          "lead": "鹿山新材",
+          "chg_pct": null
+        },
+        {
+          "name": "一般零售",
+          "lead": "新华百货",
+          "chg_pct": null
+        },
+        {
+          "name": "旅游及景",
+          "lead": "峨眉山Ａ",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        }
+      ],
+      "shift_score": 67,
+      "shift_label": "修复",
+      "note": "炸板/跌停抬升，情绪明显走弱。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3630.554,
-      "chg": 0.40132277224656604,
-      "cje": 99570650000.0,
-      "t": "2026-12-18 09:40:03"
+      "val": 3636.8,
+      "chg": 0.5740530668615096,
+      "cje": 153124219800.0,
+      "t": "2026-12-18 09:50:00"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10876.083,
-      "chg": 0.5812787818771729,
-      "cje": 126706863000.0,
-      "t": "2026-12-18 09:39:54"
+      "val": 10895.757,
+      "chg": 0.7632226010586335,
+      "cje": 194706344400.0,
+      "t": "2026-12-18 09:50:00"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2381.488,
-      "chg": 0.6345735908024998,
-      "cje": 60338209000.0,
-      "t": "2026-12-18 09:39:54"
+      "val": 2386.764,
+      "chg": 0.8575216007295302,
+      "cje": 92833222000.0,
+      "t": "2026-12-18 09:50:00"
     }
   ],
   "asOf": {
-    "indices": "09:39:54"
+    "indices": "09:50:00"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-18 09:40:03",
+    "last_valid_at": "2026-12-18 09:50:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -243,29 +306,30 @@
       "message": "intraday_coverage_collecting",
       "date": "2026-12-18",
       "expected_count": 26,
-      "due_count": 2,
-      "observed_count": 2,
+      "due_count": 3,
+      "observed_count": 3,
       "observed_slots": [
         "09:30",
-        "09:40"
+        "09:40",
+        "09:50"
       ],
       "missing_slots": [],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 2,
+      "morning_coverage": 3,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 18,
+      "zt": 25,
       "dt": 4,
-      "zab": 2,
-      "zab_rate": 10.0,
-      "lianban": 9,
+      "zab": 7,
+      "zab_rate": 21.9,
+      "lianban": 11,
       "max_lianban": 5,
-      "amount": "2269.3亿"
+      "amount": "3486.5亿"
     },
     "alerts": [
       {
@@ -275,13 +339,18 @@
     ],
     "concepts": [
       {
+        "name": "房地产开",
+        "lead": "首开股份",
+        "chg_pct": null
+      },
+      {
         "name": "消费电子",
         "lead": "国光电器",
         "chg_pct": null
       },
       {
-        "name": "房地产开",
-        "lead": "首开股份",
+        "name": "化学制品",
+        "lead": "鹿山新材",
         "chg_pct": null
       },
       {
@@ -292,11 +361,6 @@
       {
         "name": "旅游及景",
         "lead": "峨眉山Ａ",
-        "chg_pct": null
-      },
-      {
-        "name": "专用设备",
-        "lead": "兰石重装",
         "chg_pct": null
       }
     ]
