@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-18",
-  "updated_at": "2026-12-18 10:20:04",
+  "updated_at": "2026-12-18 10:30:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:20:04",
-    "ts_bj": "2026-12-18 10:20:04",
+    "time": "10:30:04",
+    "ts_bj": "2026-12-18 10:30:04",
     "date": "2026-12-18",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -17,17 +17,17 @@
     },
     "pool_errors": {},
     "zt": 36,
-    "dt": 5,
-    "zab": 11,
-    "zb": 23.4,
-    "fb": 76.6,
+    "dt": 4,
+    "zab": 13,
+    "zb": 26.5,
+    "fb": 73.5,
     "jj": 30.6,
     "lianban": 11,
     "max_lb": 3,
-    "amount": "5728.3亿",
+    "amount": "6223.2亿",
     "bf": 0,
-    "heat": 52,
-    "risk": 25,
+    "heat": 50,
+    "risk": 26,
     "headline": "修复",
     "concepts": [
       {
@@ -51,8 +51,8 @@
         "chg_pct": null
       },
       {
-        "name": "一般零售",
-        "lead": "新华百货",
+        "name": "物流",
+        "lead": "三羊马",
         "chg_pct": null
       }
     ],
@@ -60,11 +60,15 @@
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
+      },
+      {
+        "level": "warn",
+        "text": "炸板率偏高（26.5%）→ 注意回封质量"
       }
     ],
-    "shift_score": 62,
+    "shift_score": 60,
     "shift_label": "修复",
-    "note": "炸板/跌停抬升，情绪明显走弱。"
+    "note": "情绪略有回落，注意午后分歧。"
   },
   "snapshots": [
     {
@@ -444,40 +448,107 @@
       "shift_score": 62,
       "shift_label": "修复",
       "note": "炸板/跌停抬升，情绪明显走弱。"
+    },
+    {
+      "time": "10:30:04",
+      "ts_bj": "2026-12-18 10:30:04",
+      "date": "2026-12-18",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 36,
+      "dt": 4,
+      "zab": 13,
+      "zb": 26.5,
+      "fb": 73.5,
+      "jj": 30.6,
+      "lianban": 11,
+      "max_lb": 3,
+      "amount": "6223.2亿",
+      "bf": 0,
+      "heat": 50,
+      "risk": 26,
+      "headline": "修复",
+      "concepts": [
+        {
+          "name": "化学制药",
+          "lead": "康芝药业",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "汇源通信",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        },
+        {
+          "name": "物流",
+          "lead": "三羊马",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（26.5%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 60,
+      "shift_label": "修复",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3630.658,
-      "chg": 0.4041988450355385,
-      "cje": 252649302300.0,
-      "t": "2026-12-18 10:20:00"
+      "val": 3632.49,
+      "chg": 0.45486197339521683,
+      "cje": 274827606700.0,
+      "t": "2026-12-18 10:30:06"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10833.389,
-      "chg": 0.1864475621895706,
-      "cje": 319781884100.0,
-      "t": "2026-12-18 10:19:54"
+      "val": 10841.743,
+      "chg": 0.2637047882464075,
+      "cje": 346944709400.0,
+      "t": "2026-12-18 10:29:57"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2373.392,
-      "chg": 0.2924607992238156,
-      "cje": 152756512800.0,
-      "t": "2026-12-18 10:20:00"
+      "val": 2374.919,
+      "chg": 0.35698726077775156,
+      "cje": 164672200200.0,
+      "t": "2026-12-18 10:29:57"
     }
   ],
   "asOf": {
-    "indices": "10:20:00"
+    "indices": "10:29:57"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-18 10:20:04",
+    "last_valid_at": "2026-12-18 10:30:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -495,38 +566,43 @@
       "message": "intraday_coverage_collecting",
       "date": "2026-12-18",
       "expected_count": 26,
-      "due_count": 6,
-      "observed_count": 6,
+      "due_count": 7,
+      "observed_count": 7,
       "observed_slots": [
         "09:30",
         "09:40",
         "09:50",
         "10:00",
         "10:10",
-        "10:20"
+        "10:20",
+        "10:30"
       ],
       "missing_slots": [],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 6,
+      "morning_coverage": 7,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
       "zt": 36,
-      "dt": 5,
-      "zab": 11,
-      "zab_rate": 23.4,
+      "dt": 4,
+      "zab": 13,
+      "zab_rate": 26.5,
       "lianban": 11,
       "max_lianban": 3,
-      "amount": "5728.3亿"
+      "amount": "6223.2亿"
     },
     "alerts": [
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
+      },
+      {
+        "level": "warn",
+        "text": "炸板率偏高（26.5%）→ 注意回封质量"
       }
     ],
     "concepts": [
@@ -551,8 +627,8 @@
         "chg_pct": null
       },
       {
-        "name": "一般零售",
-        "lead": "新华百货",
+        "name": "物流",
+        "lead": "三羊马",
         "chg_pct": null
       }
     ]
