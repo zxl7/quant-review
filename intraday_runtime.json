@@ -1,12 +1,12 @@
 {
   "schema": "intraday_runtime_v1",
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21 11:30:04",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22 11:21:19",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "11:30:04",
-    "ts_bj": "2026-12-21 11:30:04",
-    "date": "2026-12-21",
+    "time": "11:21:19",
+    "ts_bj": "2026-12-22 11:21:19",
+    "date": "2026-12-22",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
     "data_quality": "valid",
@@ -16,23 +16,28 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 78,
-    "dt": 9,
-    "zab": 21,
-    "zb": 21.2,
-    "fb": 78.8,
-    "jj": 10.3,
-    "lianban": 8,
+    "zt": 24,
+    "dt": 18,
+    "zab": 25,
+    "zb": 51.0,
+    "fb": 49.0,
+    "jj": 41.7,
+    "lianban": 10,
     "max_lb": 4,
-    "amount": "8998.0亿",
+    "amount": "8340.8亿",
     "bf": 0,
-    "heat": 57,
-    "risk": 35,
-    "headline": "修复",
+    "heat": 43,
+    "risk": 66,
+    "headline": "走弱",
     "concepts": [
       {
-        "name": "软件开发",
-        "lead": "拓尔思",
+        "name": "汽车零部",
+        "lead": "圣龙股份",
+        "chg_pct": null
+      },
+      {
+        "name": "休闲食品",
+        "lead": "来伊份",
         "chg_pct": null
       },
       {
@@ -41,18 +46,13 @@
         "chg_pct": null
       },
       {
-        "name": "汽车零部",
-        "lead": "浙江荣泰",
+        "name": "房地产开",
+        "lead": "粤宏远Ａ",
         "chg_pct": null
       },
       {
-        "name": "专用设备",
-        "lead": "慈星股份",
-        "chg_pct": null
-      },
-      {
-        "name": "计算机设",
-        "lead": "三未信安",
+        "name": "旅游及景",
+        "lead": "凯撒旅业",
         "chg_pct": null
       }
     ],
@@ -60,17 +60,25 @@
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
+      },
+      {
+        "level": "warn",
+        "text": "跌停偏多（18）→ 控制追高"
+      },
+      {
+        "level": "danger",
+        "text": "炸板率高（51.0%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 60,
-    "shift_label": "修复",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "shift_score": 39,
+    "shift_label": "走弱",
+    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
   },
   "snapshots": [
     {
-      "time": "09:31:20",
-      "ts_bj": "2026-12-21 09:31:20",
-      "date": "2026-12-21",
+      "time": "11:21:19",
+      "ts_bj": "2026-12-22 11:21:19",
+      "date": "2026-12-22",
       "source": "intraday_live",
       "provider": "必盈(实时)+必盈(实时)",
       "data_quality": "valid",
@@ -80,28 +88,33 @@
         "dtgc": "valid"
       },
       "pool_errors": {},
-      "zt": 8,
-      "dt": 8,
-      "zab": 1,
-      "zb": 11.1,
-      "fb": 88.9,
-      "jj": 75.0,
-      "lianban": 6,
-      "max_lb": 3,
-      "amount": "641.7亿",
+      "zt": 24,
+      "dt": 18,
+      "zab": 25,
+      "zb": 51.0,
+      "fb": 49.0,
+      "jj": 41.7,
+      "lianban": 10,
+      "max_lb": 4,
+      "amount": "8340.8亿",
       "bf": 0,
-      "heat": 63,
-      "risk": 19,
-      "headline": "修复",
+      "heat": 43,
+      "risk": 66,
+      "headline": "走弱",
       "concepts": [
         {
-          "name": "铁路公路",
-          "lead": "海汽集团",
+          "name": "汽车零部",
+          "lead": "圣龙股份",
           "chg_pct": null
         },
         {
-          "name": "通信设备",
-          "lead": "海能达",
+          "name": "休闲食品",
+          "lead": "来伊份",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "太极股份",
           "chg_pct": null
         },
         {
@@ -110,13 +123,8 @@
           "chg_pct": null
         },
         {
-          "name": "半导体",
-          "lead": "康强电子",
-          "chg_pct": null
-        },
-        {
-          "name": "物流",
-          "lead": "龙洲股份",
+          "name": "旅游及景",
+          "lead": "凯撒旅业",
           "chg_pct": null
         }
       ],
@@ -124,817 +132,53 @@
         {
           "level": "info",
           "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "跌停偏多（18）→ 控制追高"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（51.0%）→ 分歧偏强，谨慎接力"
         }
       ],
-      "shift_score": 71,
-      "shift_label": "修复",
+      "shift_score": 39,
+      "shift_label": "走弱",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
-    },
-    {
-      "time": "09:40:04",
-      "ts_bj": "2026-12-21 09:40:04",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 19,
-      "dt": 9,
-      "zab": 5,
-      "zb": 20.8,
-      "fb": 79.2,
-      "jj": 31.6,
-      "lianban": 6,
-      "max_lb": 4,
-      "amount": "2099.7亿",
-      "bf": 0,
-      "heat": 53,
-      "risk": 27,
-      "headline": "修复",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "三六零",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "铁路公路",
-          "lead": "大众交通",
-          "chg_pct": null
-        },
-        {
-          "name": "装修装饰",
-          "lead": "广田集团",
-          "chg_pct": null
-        },
-        {
-          "name": "消费电子",
-          "lead": "国光电器",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        }
-      ],
-      "shift_score": 61,
-      "shift_label": "修复",
-      "note": "炸板/跌停抬升，情绪明显走弱。"
-    },
-    {
-      "time": "09:50:04",
-      "ts_bj": "2026-12-21 09:50:04",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 29,
-      "dt": 9,
-      "zab": 8,
-      "zb": 21.6,
-      "fb": 78.4,
-      "jj": 17.2,
-      "lianban": 5,
-      "max_lb": 3,
-      "amount": "3296.7亿",
-      "bf": 0,
-      "heat": 48,
-      "risk": 29,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "三六零",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "旅游及景",
-          "lead": "峨眉山Ａ",
-          "chg_pct": null
-        },
-        {
-          "name": "专用设备",
-          "lead": "慈星股份",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        }
-      ],
-      "shift_score": 58,
-      "shift_label": "分歧",
-      "note": "情绪略有回落，注意午后分歧。"
-    },
-    {
-      "time": "10:00:04",
-      "ts_bj": "2026-12-21 10:00:04",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 36,
-      "dt": 9,
-      "zab": 10,
-      "zb": 21.7,
-      "fb": 78.3,
-      "jj": 16.7,
-      "lianban": 6,
-      "max_lb": 4,
-      "amount": "4233.7亿",
-      "bf": 0,
-      "heat": 51,
-      "risk": 30,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "启明星辰",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "旅游及景",
-          "lead": "峨眉山Ａ",
-          "chg_pct": null
-        },
-        {
-          "name": "照明设备",
-          "lead": "星光股份",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        }
-      ],
-      "shift_score": 59,
-      "shift_label": "分歧",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "10:10:04",
-      "ts_bj": "2026-12-21 10:10:04",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 44,
-      "dt": 9,
-      "zab": 11,
-      "zb": 20.0,
-      "fb": 80.0,
-      "jj": 15.9,
-      "lianban": 7,
-      "max_lb": 4,
-      "amount": "5036.9亿",
-      "bf": 0,
-      "heat": 53,
-      "risk": 29,
-      "headline": "修复",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "启明星辰",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "装修装饰",
-          "lead": "罗曼股份",
-          "chg_pct": null
-        },
-        {
-          "name": "照明设备",
-          "lead": "海洋王",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        }
-      ],
-      "shift_score": 61,
-      "shift_label": "修复",
-      "note": "情绪边际修复，但仍需确认持续性。"
-    },
-    {
-      "time": "10:20:04",
-      "ts_bj": "2026-12-21 10:20:04",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 49,
-      "dt": 9,
-      "zab": 16,
-      "zb": 24.6,
-      "fb": 75.4,
-      "jj": 14.3,
-      "lianban": 7,
-      "max_lb": 4,
-      "amount": "5701.0亿",
-      "bf": 0,
-      "heat": 52,
-      "risk": 34,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "软件开发",
-          "lead": "启明星辰",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "浙江荣泰",
-          "chg_pct": null
-        },
-        {
-          "name": "装修装饰",
-          "lead": "罗曼股份",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        }
-      ],
-      "shift_score": 58,
-      "shift_label": "分歧",
-      "note": "情绪略有回落，注意午后分歧。"
-    },
-    {
-      "time": "10:30:04",
-      "ts_bj": "2026-12-21 10:30:04",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 53,
-      "dt": 9,
-      "zab": 18,
-      "zb": 25.4,
-      "fb": 74.6,
-      "jj": 15.1,
-      "lianban": 8,
-      "max_lb": 4,
-      "amount": "6219.7亿",
-      "bf": 0,
-      "heat": 52,
-      "risk": 36,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "天融信",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "照明设备",
-          "lead": "海洋王",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "浙江荣泰",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "炸板率偏高（25.4%）→ 注意回封质量"
-        }
-      ],
-      "shift_score": 57,
-      "shift_label": "分歧",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "10:40:10",
-      "ts_bj": "2026-12-21 10:40:10",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 53,
-      "dt": 9,
-      "zab": 21,
-      "zb": 28.4,
-      "fb": 71.6,
-      "jj": 13.2,
-      "lianban": 7,
-      "max_lb": 4,
-      "amount": "6722.3亿",
-      "bf": 0,
-      "heat": 50,
-      "risk": 39,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "天融信",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "浙江荣泰",
-          "chg_pct": null
-        },
-        {
-          "name": "装修装饰",
-          "lead": "罗曼股份",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "炸板率偏高（28.4%）→ 注意回封质量"
-        }
-      ],
-      "shift_score": 55,
-      "shift_label": "分歧",
-      "note": "情绪略有回落，注意午后分歧。"
-    },
-    {
-      "time": "10:50:06",
-      "ts_bj": "2026-12-21 10:50:06",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 54,
-      "dt": 9,
-      "zab": 23,
-      "zb": 29.9,
-      "fb": 70.1,
-      "jj": 13.0,
-      "lianban": 7,
-      "max_lb": 4,
-      "amount": "7140.8亿",
-      "bf": 0,
-      "heat": 50,
-      "risk": 40,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "天融信",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "浙江荣泰",
-          "chg_pct": null
-        },
-        {
-          "name": "装修装饰",
-          "lead": "罗曼股份",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "炸板率偏高（29.9%）→ 注意回封质量"
-        }
-      ],
-      "shift_score": 54,
-      "shift_label": "分歧",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "11:00:04",
-      "ts_bj": "2026-12-21 11:00:04",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 58,
-      "dt": 9,
-      "zab": 22,
-      "zb": 27.5,
-      "fb": 72.5,
-      "jj": 13.8,
-      "lianban": 8,
-      "max_lb": 4,
-      "amount": "7582.6亿",
-      "bf": 0,
-      "heat": 52,
-      "risk": 39,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "拓尔思",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "照明设备",
-          "lead": "海洋王",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "浙江荣泰",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        },
-        {
-          "level": "warn",
-          "text": "炸板率偏高（27.5%）→ 注意回封质量"
-        }
-      ],
-      "shift_score": 56,
-      "shift_label": "分歧",
-      "note": "情绪边际修复，但仍需确认持续性。"
-    },
-    {
-      "time": "11:10:05",
-      "ts_bj": "2026-12-21 11:10:05",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 64,
-      "dt": 9,
-      "zab": 20,
-      "zb": 23.8,
-      "fb": 76.2,
-      "jj": 12.5,
-      "lianban": 8,
-      "max_lb": 4,
-      "amount": "8043.3亿",
-      "bf": 0,
-      "heat": 54,
-      "risk": 36,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "拓尔思",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "浙江荣泰",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "照明设备",
-          "lead": "海洋王",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        }
-      ],
-      "shift_score": 58,
-      "shift_label": "分歧",
-      "note": "情绪边际修复，但仍需确认持续性。"
-    },
-    {
-      "time": "11:20:05",
-      "ts_bj": "2026-12-21 11:20:05",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 65,
-      "dt": 9,
-      "zab": 20,
-      "zb": 23.5,
-      "fb": 76.5,
-      "jj": 12.3,
-      "lianban": 8,
-      "max_lb": 4,
-      "amount": "8460.4亿",
-      "bf": 0,
-      "heat": 54,
-      "risk": 35,
-      "headline": "分歧",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "拓尔思",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "浙江荣泰",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        },
-        {
-          "name": "照明设备",
-          "lead": "海洋王",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        }
-      ],
-      "shift_score": 59,
-      "shift_label": "分歧",
-      "note": "情绪整体平稳，维持当前节奏。"
-    },
-    {
-      "time": "11:30:04",
-      "ts_bj": "2026-12-21 11:30:04",
-      "date": "2026-12-21",
-      "source": "intraday_live",
-      "provider": "必盈(实时)+必盈(实时)",
-      "data_quality": "valid",
-      "pool_status": {
-        "ztgc": "valid",
-        "zbgc": "valid",
-        "dtgc": "valid"
-      },
-      "pool_errors": {},
-      "zt": 78,
-      "dt": 9,
-      "zab": 21,
-      "zb": 21.2,
-      "fb": 78.8,
-      "jj": 10.3,
-      "lianban": 8,
-      "max_lb": 4,
-      "amount": "8998.0亿",
-      "bf": 0,
-      "heat": 57,
-      "risk": 35,
-      "headline": "修复",
-      "concepts": [
-        {
-          "name": "软件开发",
-          "lead": "拓尔思",
-          "chg_pct": null
-        },
-        {
-          "name": "IT服务Ⅱ",
-          "lead": "太极股份",
-          "chg_pct": null
-        },
-        {
-          "name": "汽车零部",
-          "lead": "浙江荣泰",
-          "chg_pct": null
-        },
-        {
-          "name": "专用设备",
-          "lead": "慈星股份",
-          "chg_pct": null
-        },
-        {
-          "name": "计算机设",
-          "lead": "三未信安",
-          "chg_pct": null
-        }
-      ],
-      "alerts": [
-        {
-          "level": "info",
-          "text": "盘中模式：强制实时拉取"
-        }
-      ],
-      "shift_score": 60,
-      "shift_label": "修复",
-      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3632.433,
-      "chg": 0.3506605446800105,
-      "cje": 403643900900.0,
-      "t": "2026-12-21 11:30:00"
+      "val": 3605.7,
+      "chg": -0.5121319904940662,
+      "cje": 363903297800.0,
+      "t": "2026-12-22 11:21:15"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10862.849,
-      "chg": 1.3084669800498863,
-      "cje": 496118651600.0,
-      "t": "2026-12-21 11:29:57"
+      "val": 10692.542,
+      "chg": -1.2968850647011743,
+      "cje": 469852832000.0,
+      "t": "2026-12-22 11:21:06"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2377.165,
-      "chg": 1.6582356485597491,
-      "cje": 235374219500.0,
-      "t": "2026-12-21 11:29:57"
+      "val": 2316.456,
+      "chg": -2.0658515549693077,
+      "cje": 216535177100.0,
+      "t": "2026-12-22 11:21:15"
     }
   ],
   "asOf": {
-    "indices": "11:29:57"
+    "indices": "11:21:15"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-21 11:30:04",
+    "last_valid_at": "2026-12-22 11:21:19",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -947,14 +191,17 @@
     },
     "indices_status": "valid",
     "coverage": {
-      "ok": true,
-      "status": "collecting",
-      "message": "intraday_coverage_collecting",
-      "date": "2026-12-21",
+      "ok": false,
+      "status": "degraded",
+      "message": "intraday_coverage_incomplete",
+      "date": "2026-12-22",
       "expected_count": 26,
-      "due_count": 13,
-      "observed_count": 13,
+      "due_count": 12,
+      "observed_count": 1,
       "observed_slots": [
+        "11:20"
+      ],
+      "missing_slots": [
         "09:30",
         "09:40",
         "09:50",
@@ -965,38 +212,48 @@
         "10:40",
         "10:50",
         "11:00",
-        "11:10",
-        "11:20",
-        "11:30"
+        "11:10"
       ],
-      "missing_slots": [],
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 13,
+      "morning_coverage": 1,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 78,
-      "dt": 9,
-      "zab": 21,
-      "zab_rate": 21.2,
-      "lianban": 8,
+      "zt": 24,
+      "dt": 18,
+      "zab": 25,
+      "zab_rate": 51.0,
+      "lianban": 10,
       "max_lianban": 4,
-      "amount": "8998.0亿"
+      "amount": "8340.8亿"
     },
     "alerts": [
       {
         "level": "info",
         "text": "盘中模式：强制实时拉取"
+      },
+      {
+        "level": "warn",
+        "text": "跌停偏多（18）→ 控制追高"
+      },
+      {
+        "level": "danger",
+        "text": "炸板率高（51.0%）→ 分歧偏强，谨慎接力"
       }
     ],
     "concepts": [
       {
-        "name": "软件开发",
-        "lead": "拓尔思",
+        "name": "汽车零部",
+        "lead": "圣龙股份",
+        "chg_pct": null
+      },
+      {
+        "name": "休闲食品",
+        "lead": "来伊份",
         "chg_pct": null
       },
       {
@@ -1005,18 +262,13 @@
         "chg_pct": null
       },
       {
-        "name": "汽车零部",
-        "lead": "浙江荣泰",
+        "name": "房地产开",
+        "lead": "粤宏远Ａ",
         "chg_pct": null
       },
       {
-        "name": "专用设备",
-        "lead": "慈星股份",
-        "chg_pct": null
-      },
-      {
-        "name": "计算机设",
-        "lead": "三未信安",
+        "name": "旅游及景",
+        "lead": "凯撒旅业",
         "chg_pct": null
       }
     ]
