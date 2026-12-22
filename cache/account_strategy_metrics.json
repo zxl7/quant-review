@@ -1,6 +1,6 @@
 {
   "schema": "account_strategy_metrics_v1",
-  "generated_at_bj": "2026-12-16 18:09:46",
+  "generated_at_bj": "2026-12-22 23:14:08",
   "records": [
     {
       "recommendation_date": "2026-06-04",
@@ -26860,24 +26860,100 @@
           "key": "hold_3d",
           "label": "3日收益",
           "tradable": {
-            "covered": 0,
+            "covered": 5,
             "eligible": 5,
-            "coverage": 0.0,
-            "pending": 5,
+            "coverage": 100.0,
+            "pending": 0,
             "missing": 0,
             "skipped": 0,
-            "win_count": 0,
+            "win_count": 2,
             "flat_count": 0,
-            "loss_count": 0,
-            "win_rate": 0.0,
-            "avg_return": 0.0,
-            "avg_win_return": 0.0,
-            "avg_loss_return": 0.0,
+            "loss_count": 3,
+            "win_rate": 40.0,
+            "avg_return": 0.03,
+            "avg_win_return": 8.2,
+            "avg_loss_return": -5.41,
             "by_open_status": {
               "super": {
+                "covered": 3,
+                "win_rate": 66.7,
+                "avg_return": 4.45
+              },
+              "expected": {
+                "covered": 2,
+                "win_rate": 0.0,
+                "avg_return": -6.6
+              },
+              "reject": {
                 "covered": 0,
                 "win_rate": 0.0,
                 "avg_return": 0.0
+              }
+            }
+          },
+          "all": {
+            "covered": 5,
+            "eligible": 11,
+            "coverage": 45.5,
+            "pending": 0,
+            "missing": 0,
+            "skipped": 6,
+            "win_count": 2,
+            "flat_count": 0,
+            "loss_count": 3,
+            "win_rate": 40.0,
+            "avg_return": 0.03,
+            "avg_win_return": 8.2,
+            "avg_loss_return": -5.41,
+            "by_open_status": {
+              "super": {
+                "covered": 3,
+                "win_rate": 66.7,
+                "avg_return": 4.45
+              },
+              "expected": {
+                "covered": 2,
+                "win_rate": 0.0,
+                "avg_return": -6.6
+              },
+              "reject": {
+                "covered": 0,
+                "win_rate": 0.0,
+                "avg_return": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "recommendation_date": "2026-12-16",
+      "trade_date": "2026-12-22",
+      "sample_count": 8,
+      "tradable_count": 5,
+      "metrics": {
+        "next_day": {
+          "key": "next_day",
+          "label": "隔日收益",
+          "tradable": {
+            "covered": 5,
+            "eligible": 5,
+            "coverage": 100.0,
+            "pending": 0,
+            "missing": 0,
+            "skipped": 0,
+            "win_count": 1,
+            "flat_count": 0,
+            "loss_count": 4,
+            "win_rate": 20.0,
+            "avg_return": -1.24,
+            "avg_win_return": 5.52,
+            "avg_loss_return": -2.92,
+            "by_open_status": {
+              "super": {
+                "covered": 5,
+                "win_rate": 20.0,
+                "avg_return": -1.24
               },
               "expected": {
                 "covered": 0,
@@ -26892,24 +26968,160 @@
             }
           },
           "all": {
-            "covered": 0,
-            "eligible": 11,
-            "coverage": 0.0,
-            "pending": 5,
+            "covered": 5,
+            "eligible": 8,
+            "coverage": 62.5,
+            "pending": 0,
             "missing": 0,
-            "skipped": 6,
-            "win_count": 0,
+            "skipped": 3,
+            "win_count": 1,
             "flat_count": 0,
-            "loss_count": 0,
-            "win_rate": 0.0,
-            "avg_return": 0.0,
-            "avg_win_return": 0.0,
-            "avg_loss_return": 0.0,
+            "loss_count": 4,
+            "win_rate": 20.0,
+            "avg_return": -1.24,
+            "avg_win_return": 5.52,
+            "avg_loss_return": -2.92,
             "by_open_status": {
               "super": {
+                "covered": 5,
+                "win_rate": 20.0,
+                "avg_return": -1.24
+              },
+              "expected": {
                 "covered": 0,
                 "win_rate": 0.0,
                 "avg_return": 0.0
+              },
+              "reject": {
+                "covered": 0,
+                "win_rate": 0.0,
+                "avg_return": 0.0
+              }
+            }
+          }
+        },
+        "hold_2d": {
+          "key": "hold_2d",
+          "label": "2日收益",
+          "tradable": {
+            "covered": 5,
+            "eligible": 5,
+            "coverage": 100.0,
+            "pending": 0,
+            "missing": 0,
+            "skipped": 0,
+            "win_count": 2,
+            "flat_count": 0,
+            "loss_count": 3,
+            "win_rate": 40.0,
+            "avg_return": -0.45,
+            "avg_win_return": 8.9,
+            "avg_loss_return": -6.68,
+            "by_open_status": {
+              "super": {
+                "covered": 5,
+                "win_rate": 40.0,
+                "avg_return": -0.45
+              },
+              "expected": {
+                "covered": 0,
+                "win_rate": 0.0,
+                "avg_return": 0.0
+              },
+              "reject": {
+                "covered": 0,
+                "win_rate": 0.0,
+                "avg_return": 0.0
+              }
+            }
+          },
+          "all": {
+            "covered": 5,
+            "eligible": 8,
+            "coverage": 62.5,
+            "pending": 0,
+            "missing": 0,
+            "skipped": 3,
+            "win_count": 2,
+            "flat_count": 0,
+            "loss_count": 3,
+            "win_rate": 40.0,
+            "avg_return": -0.45,
+            "avg_win_return": 8.9,
+            "avg_loss_return": -6.68,
+            "by_open_status": {
+              "super": {
+                "covered": 5,
+                "win_rate": 40.0,
+                "avg_return": -0.45
+              },
+              "expected": {
+                "covered": 0,
+                "win_rate": 0.0,
+                "avg_return": 0.0
+              },
+              "reject": {
+                "covered": 0,
+                "win_rate": 0.0,
+                "avg_return": 0.0
+              }
+            }
+          }
+        },
+        "hold_3d": {
+          "key": "hold_3d",
+          "label": "3日收益",
+          "tradable": {
+            "covered": 5,
+            "eligible": 5,
+            "coverage": 100.0,
+            "pending": 0,
+            "missing": 0,
+            "skipped": 0,
+            "win_count": 1,
+            "flat_count": 0,
+            "loss_count": 4,
+            "win_rate": 20.0,
+            "avg_return": 3.53,
+            "avg_win_return": 27.67,
+            "avg_loss_return": -2.51,
+            "by_open_status": {
+              "super": {
+                "covered": 5,
+                "win_rate": 20.0,
+                "avg_return": 3.53
+              },
+              "expected": {
+                "covered": 0,
+                "win_rate": 0.0,
+                "avg_return": 0.0
+              },
+              "reject": {
+                "covered": 0,
+                "win_rate": 0.0,
+                "avg_return": 0.0
+              }
+            }
+          },
+          "all": {
+            "covered": 5,
+            "eligible": 8,
+            "coverage": 62.5,
+            "pending": 0,
+            "missing": 0,
+            "skipped": 3,
+            "win_count": 1,
+            "flat_count": 0,
+            "loss_count": 4,
+            "win_rate": 20.0,
+            "avg_return": 3.53,
+            "avg_win_return": 27.67,
+            "avg_loss_return": -2.51,
+            "by_open_status": {
+              "super": {
+                "covered": 5,
+                "win_rate": 20.0,
+                "avg_return": 3.53
               },
               "expected": {
                 "covered": 0,
@@ -26927,6 +27139,6 @@
       }
     }
   ],
-  "latest_recommendation_date": "2026-12-14",
-  "latest_trade_date": "2026-12-16"
+  "latest_recommendation_date": "2026-12-16",
+  "latest_trade_date": "2026-12-22"
 }
