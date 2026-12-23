@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-23",
-  "updated_at": "2026-12-23 10:40:04",
+  "updated_at": "2026-12-23 10:50:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:40:04",
-    "ts_bj": "2026-12-23 10:40:04",
+    "time": "10:50:04",
+    "ts_bj": "2026-12-23 10:50:04",
     "date": "2026-12-23",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -24,7 +24,7 @@
     "jj": 18.5,
     "lianban": 5,
     "max_lb": 5,
-    "amount": "5821.7亿",
+    "amount": "6178.2亿",
     "bf": 0,
     "heat": 48,
     "risk": 31,
@@ -271,40 +271,107 @@
       "shift_score": 57,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "10:50:04",
+      "ts_bj": "2026-12-23 10:50:04",
+      "date": "2026-12-23",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 27,
+      "dt": 5,
+      "zab": 13,
+      "zb": 32.5,
+      "fb": 67.5,
+      "jj": 18.5,
+      "lianban": 5,
+      "max_lb": 5,
+      "amount": "6178.2亿",
+      "bf": 0,
+      "heat": 48,
+      "risk": 31,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "家居用品",
+          "lead": "蒙娜丽莎",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "广东鸿图",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "东信和平",
+          "chg_pct": null
+        },
+        {
+          "name": "军工电子",
+          "lead": "奥普光电",
+          "chg_pct": null
+        },
+        {
+          "name": "包装印刷",
+          "lead": "劲嘉股份",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（32.5%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 57,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3605.413,
-      "chg": 0.06538891835461448,
-      "cje": 254792545200.0,
-      "t": "2026-12-23 10:40:03"
+      "val": 3601.229,
+      "chg": -0.050734695565459405,
+      "cje": 271646105500.0,
+      "t": "2026-12-23 10:50:00"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10619.803,
-      "chg": -0.014762689298766625,
-      "cje": 327043584700.0,
-      "t": "2026-12-23 10:39:54"
+      "val": 10596.679,
+      "chg": -0.23247469653398886,
+      "cje": 346171580500.0,
+      "t": "2026-12-23 10:49:57"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2282.139,
-      "chg": -0.11830139677054144,
-      "cje": 145965491000.0,
-      "t": "2026-12-23 10:39:54"
+      "val": 2275.558,
+      "chg": -0.4063300657113317,
+      "cje": 154847266000.0,
+      "t": "2026-12-23 10:49:57"
     }
   ],
   "asOf": {
-    "indices": "10:39:54"
+    "indices": "10:49:57"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-23 10:40:04",
+    "last_valid_at": "2026-12-23 10:50:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -322,12 +389,13 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-23",
       "expected_count": 26,
-      "due_count": 8,
-      "observed_count": 3,
+      "due_count": 9,
+      "observed_count": 4,
       "observed_slots": [
         "10:20",
         "10:30",
-        "10:40"
+        "10:40",
+        "10:50"
       ],
       "missing_slots": [
         "09:30",
@@ -339,7 +407,7 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 3,
+      "morning_coverage": 4,
       "afternoon_coverage": 0
     }
   },
@@ -351,7 +419,7 @@
       "zab_rate": 32.5,
       "lianban": 5,
       "max_lianban": 5,
-      "amount": "5821.7亿"
+      "amount": "6178.2亿"
     },
     "alerts": [
       {
