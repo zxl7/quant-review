@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-23",
-  "updated_at": "2026-12-23 10:30:03",
+  "updated_at": "2026-12-23 10:40:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:30:03",
-    "ts_bj": "2026-12-23 10:30:03",
+    "time": "10:40:04",
+    "ts_bj": "2026-12-23 10:40:04",
     "date": "2026-12-23",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,18 +16,18 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 26,
+    "zt": 27,
     "dt": 5,
     "zab": 13,
-    "zb": 33.3,
-    "fb": 66.7,
-    "jj": 15.4,
-    "lianban": 4,
+    "zb": 32.5,
+    "fb": 67.5,
+    "jj": 18.5,
+    "lianban": 5,
     "max_lb": 5,
-    "amount": "5424.9亿",
+    "amount": "5821.7亿",
     "bf": 0,
-    "heat": 47,
-    "risk": 32,
+    "heat": 48,
+    "risk": 31,
     "headline": "分歧",
     "concepts": [
       {
@@ -63,10 +63,10 @@
       },
       {
         "level": "warn",
-        "text": "炸板率偏高（33.3%）→ 注意回封质量"
+        "text": "炸板率偏高（32.5%）→ 注意回封质量"
       }
     ],
-    "shift_score": 56,
+    "shift_score": 57,
     "shift_label": "分歧",
     "note": "情绪整体平稳，维持当前节奏。"
   },
@@ -204,40 +204,107 @@
       "shift_score": 56,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "10:40:04",
+      "ts_bj": "2026-12-23 10:40:04",
+      "date": "2026-12-23",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 27,
+      "dt": 5,
+      "zab": 13,
+      "zb": 32.5,
+      "fb": 67.5,
+      "jj": 18.5,
+      "lianban": 5,
+      "max_lb": 5,
+      "amount": "5821.7亿",
+      "bf": 0,
+      "heat": 48,
+      "risk": 31,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "家居用品",
+          "lead": "蒙娜丽莎",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "广东鸿图",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "东信和平",
+          "chg_pct": null
+        },
+        {
+          "name": "军工电子",
+          "lead": "奥普光电",
+          "chg_pct": null
+        },
+        {
+          "name": "包装印刷",
+          "lead": "劲嘉股份",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（32.5%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 57,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3602.037,
-      "chg": -0.028309294024490367,
-      "cje": 236067815100.0,
-      "t": "2026-12-23 10:30:00"
+      "val": 3605.413,
+      "chg": 0.06538891835461448,
+      "cje": 254792545200.0,
+      "t": "2026-12-23 10:40:03"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10592.155,
-      "chg": -0.27506806795467864,
-      "cje": 306226200200.0,
-      "t": "2026-12-23 10:29:57"
+      "val": 10619.803,
+      "chg": -0.014762689298766625,
+      "cje": 327043584700.0,
+      "t": "2026-12-23 10:39:54"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2272.81,
-      "chg": -0.5266009640929287,
-      "cje": 136277797500.0,
-      "t": "2026-12-23 10:29:57"
+      "val": 2282.139,
+      "chg": -0.11830139677054144,
+      "cje": 145965491000.0,
+      "t": "2026-12-23 10:39:54"
     }
   ],
   "asOf": {
-    "indices": "10:29:57"
+    "indices": "10:39:54"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-23 10:30:03",
+    "last_valid_at": "2026-12-23 10:40:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -255,11 +322,12 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-23",
       "expected_count": 26,
-      "due_count": 7,
-      "observed_count": 2,
+      "due_count": 8,
+      "observed_count": 3,
       "observed_slots": [
         "10:20",
-        "10:30"
+        "10:30",
+        "10:40"
       ],
       "missing_slots": [
         "09:30",
@@ -271,19 +339,19 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 2,
+      "morning_coverage": 3,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 26,
+      "zt": 27,
       "dt": 5,
       "zab": 13,
-      "zab_rate": 33.3,
-      "lianban": 4,
+      "zab_rate": 32.5,
+      "lianban": 5,
       "max_lianban": 5,
-      "amount": "5424.9亿"
+      "amount": "5821.7亿"
     },
     "alerts": [
       {
@@ -292,7 +360,7 @@
       },
       {
         "level": "warn",
-        "text": "炸板率偏高（33.3%）→ 注意回封质量"
+        "text": "炸板率偏高（32.5%）→ 注意回封质量"
       }
     ],
     "concepts": [
