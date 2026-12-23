@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-23",
-  "updated_at": "2026-12-23 10:50:04",
+  "updated_at": "2026-12-23 11:00:03",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:50:04",
-    "ts_bj": "2026-12-23 10:50:04",
+    "time": "11:00:03",
+    "ts_bj": "2026-12-23 11:00:03",
     "date": "2026-12-23",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,18 +16,18 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 27,
+    "zt": 26,
     "dt": 5,
-    "zab": 13,
-    "zb": 32.5,
-    "fb": 67.5,
-    "jj": 18.5,
+    "zab": 14,
+    "zb": 35.0,
+    "fb": 65.0,
+    "jj": 19.2,
     "lianban": 5,
     "max_lb": 5,
-    "amount": "6178.2亿",
+    "amount": "6467.3亿",
     "bf": 0,
-    "heat": 48,
-    "risk": 31,
+    "heat": 47,
+    "risk": 33,
     "headline": "分歧",
     "concepts": [
       {
@@ -41,11 +41,6 @@
         "chg_pct": null
       },
       {
-        "name": "通信设备",
-        "lead": "东信和平",
-        "chg_pct": null
-      },
-      {
         "name": "军工电子",
         "lead": "奥普光电",
         "chg_pct": null
@@ -53,6 +48,11 @@
       {
         "name": "包装印刷",
         "lead": "劲嘉股份",
+        "chg_pct": null
+      },
+      {
+        "name": "房地产开",
+        "lead": "粤宏远Ａ",
         "chg_pct": null
       }
     ],
@@ -62,13 +62,13 @@
         "text": "盘中模式：强制实时拉取"
       },
       {
-        "level": "warn",
-        "text": "炸板率偏高（32.5%）→ 注意回封质量"
+        "level": "danger",
+        "text": "炸板率高（35.0%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 57,
+    "shift_score": 55,
     "shift_label": "分歧",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "note": "情绪略有回落，注意午后分歧。"
   },
   "snapshots": [
     {
@@ -338,40 +338,107 @@
       "shift_score": 57,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "11:00:03",
+      "ts_bj": "2026-12-23 11:00:03",
+      "date": "2026-12-23",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 26,
+      "dt": 5,
+      "zab": 14,
+      "zb": 35.0,
+      "fb": 65.0,
+      "jj": 19.2,
+      "lianban": 5,
+      "max_lb": 5,
+      "amount": "6467.3亿",
+      "bf": 0,
+      "heat": 47,
+      "risk": 33,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "家居用品",
+          "lead": "蒙娜丽莎",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "广东鸿图",
+          "chg_pct": null
+        },
+        {
+          "name": "军工电子",
+          "lead": "奥普光电",
+          "chg_pct": null
+        },
+        {
+          "name": "包装印刷",
+          "lead": "劲嘉股份",
+          "chg_pct": null
+        },
+        {
+          "name": "房地产开",
+          "lead": "粤宏远Ａ",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（35.0%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 55,
+      "shift_label": "分歧",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3601.229,
-      "chg": -0.050734695565459405,
-      "cje": 271646105500.0,
-      "t": "2026-12-23 10:50:00"
+      "val": 3600.354,
+      "chg": -0.0750196291649001,
+      "cje": 285101830200.0,
+      "t": "2026-12-23 11:00:03"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10596.679,
-      "chg": -0.23247469653398886,
-      "cje": 346171580500.0,
-      "t": "2026-12-23 10:49:57"
+      "val": 10599.052,
+      "chg": -0.21013294799701004,
+      "cje": 361629824600.0,
+      "t": "2026-12-23 10:59:54"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2275.558,
-      "chg": -0.4063300657113317,
-      "cje": 154847266000.0,
-      "t": "2026-12-23 10:49:57"
+      "val": 2276.03,
+      "chg": -0.38567218214650717,
+      "cje": 161811199700.0,
+      "t": "2026-12-23 10:59:54"
     }
   ],
   "asOf": {
-    "indices": "10:49:57"
+    "indices": "10:59:54"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-23 10:50:04",
+    "last_valid_at": "2026-12-23 11:00:03",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -389,13 +456,14 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-23",
       "expected_count": 26,
-      "due_count": 9,
-      "observed_count": 4,
+      "due_count": 10,
+      "observed_count": 5,
       "observed_slots": [
         "10:20",
         "10:30",
         "10:40",
-        "10:50"
+        "10:50",
+        "11:00"
       ],
       "missing_slots": [
         "09:30",
@@ -407,19 +475,19 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 4,
+      "morning_coverage": 5,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 27,
+      "zt": 26,
       "dt": 5,
-      "zab": 13,
-      "zab_rate": 32.5,
+      "zab": 14,
+      "zab_rate": 35.0,
       "lianban": 5,
       "max_lianban": 5,
-      "amount": "6178.2亿"
+      "amount": "6467.3亿"
     },
     "alerts": [
       {
@@ -427,8 +495,8 @@
         "text": "盘中模式：强制实时拉取"
       },
       {
-        "level": "warn",
-        "text": "炸板率偏高（32.5%）→ 注意回封质量"
+        "level": "danger",
+        "text": "炸板率高（35.0%）→ 分歧偏强，谨慎接力"
       }
     ],
     "concepts": [
@@ -443,11 +511,6 @@
         "chg_pct": null
       },
       {
-        "name": "通信设备",
-        "lead": "东信和平",
-        "chg_pct": null
-      },
-      {
         "name": "军工电子",
         "lead": "奥普光电",
         "chg_pct": null
@@ -455,6 +518,11 @@
       {
         "name": "包装印刷",
         "lead": "劲嘉股份",
+        "chg_pct": null
+      },
+      {
+        "name": "房地产开",
+        "lead": "粤宏远Ａ",
         "chg_pct": null
       }
     ]
