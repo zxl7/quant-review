@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-23",
-  "count": 1,
+  "count": 2,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -72,11 +72,78 @@
       "shift_score": 57,
       "shift_label": "分歧",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    },
+    {
+      "time": "10:30:03",
+      "ts_bj": "2026-12-23 10:30:03",
+      "date": "2026-12-23",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 26,
+      "dt": 5,
+      "zab": 13,
+      "zb": 33.3,
+      "fb": 66.7,
+      "jj": 15.4,
+      "lianban": 4,
+      "max_lb": 5,
+      "amount": "5424.9亿",
+      "bf": 0,
+      "heat": 47,
+      "risk": 32,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "家居用品",
+          "lead": "蒙娜丽莎",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "广东鸿图",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "东信和平",
+          "chg_pct": null
+        },
+        {
+          "name": "军工电子",
+          "lead": "奥普光电",
+          "chg_pct": null
+        },
+        {
+          "name": "包装印刷",
+          "lead": "劲嘉股份",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（33.3%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 56,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "10:21:37",
-    "ts_bj": "2026-12-23 10:21:37",
+    "time": "10:30:03",
+    "ts_bj": "2026-12-23 10:30:03",
     "date": "2026-12-23",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -89,16 +156,16 @@
     "pool_errors": {},
     "zt": 26,
     "dt": 5,
-    "zab": 12,
-    "zb": 31.6,
-    "fb": 68.4,
+    "zab": 13,
+    "zb": 33.3,
+    "fb": 66.7,
     "jj": 15.4,
     "lianban": 4,
     "max_lb": 5,
-    "amount": "4990.1亿",
+    "amount": "5424.9亿",
     "bf": 0,
     "heat": 47,
-    "risk": 30,
+    "risk": 32,
     "headline": "分歧",
     "concepts": [
       {
@@ -134,18 +201,18 @@
       },
       {
         "level": "warn",
-        "text": "炸板率偏高（31.6%）→ 注意回封质量"
+        "text": "炸板率偏高（33.3%）→ 注意回封质量"
       }
     ],
-    "shift_score": 57,
+    "shift_score": 56,
     "shift_label": "分歧",
-    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-23 10:21:37",
-  "snapshot_sig": "2026-12-23|2026-12-23 10:21:37|1",
+  "updated_at": "2026-12-23 10:30:03",
+  "snapshot_sig": "2026-12-23|2026-12-23 10:30:03|2",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-23 10:21:37",
+    "last_valid_at": "2026-12-23 10:30:03",
     "rejected_reason": "",
     "source": {
       "status": "valid",
