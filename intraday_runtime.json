@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-25",
-  "updated_at": "2026-12-25 10:50:03",
+  "updated_at": "2026-12-25 11:00:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:50:03",
-    "ts_bj": "2026-12-25 10:50:03",
+    "time": "11:00:04",
+    "ts_bj": "2026-12-25 11:00:04",
     "date": "2026-12-25",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,23 +16,28 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 19,
-    "dt": 27,
-    "zab": 13,
-    "zb": 40.6,
-    "fb": 59.4,
-    "jj": 31.6,
+    "zt": 23,
+    "dt": 24,
+    "zab": 12,
+    "zb": 34.3,
+    "fb": 65.7,
+    "jj": 26.1,
     "lianban": 6,
     "max_lb": 4,
-    "amount": "6536.0亿",
+    "amount": "6891.2亿",
     "bf": 0,
-    "heat": 44,
-    "risk": 58,
+    "heat": 46,
+    "risk": 54,
     "headline": "走弱",
     "concepts": [
       {
         "name": "软件开发",
         "lead": "天融信",
+        "chg_pct": null
+      },
+      {
+        "name": "电池",
+        "lead": "龙蟠科技",
         "chg_pct": null
       },
       {
@@ -49,11 +54,6 @@
         "name": "通信设备",
         "lead": "恒宝股份",
         "chg_pct": null
-      },
-      {
-        "name": "家居用品",
-        "lead": "爱丽家居",
-        "chg_pct": null
       }
     ],
     "alerts": [
@@ -63,16 +63,16 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（27）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（24）→ 亏钱扩散风险上升"
       },
       {
-        "level": "danger",
-        "text": "炸板率高（40.6%）→ 分歧偏强，谨慎接力"
+        "level": "warn",
+        "text": "炸板率偏高（34.3%）→ 注意回封质量"
       }
     ],
-    "shift_score": 43,
+    "shift_score": 46,
     "shift_label": "走弱",
-    "note": "情绪略有回落，注意午后分歧。"
+    "note": "情绪边际修复，但仍需确认持续性。"
   },
   "snapshots": [
     {
@@ -287,40 +287,111 @@
       "shift_score": 43,
       "shift_label": "走弱",
       "note": "情绪略有回落，注意午后分歧。"
+    },
+    {
+      "time": "11:00:04",
+      "ts_bj": "2026-12-25 11:00:04",
+      "date": "2026-12-25",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 23,
+      "dt": 24,
+      "zab": 12,
+      "zb": 34.3,
+      "fb": 65.7,
+      "jj": 26.1,
+      "lianban": 6,
+      "max_lb": 4,
+      "amount": "6891.2亿",
+      "bf": 0,
+      "heat": 46,
+      "risk": 54,
+      "headline": "走弱",
+      "concepts": [
+        {
+          "name": "软件开发",
+          "lead": "天融信",
+          "chg_pct": null
+        },
+        {
+          "name": "电池",
+          "lead": "龙蟠科技",
+          "chg_pct": null
+        },
+        {
+          "name": "造纸",
+          "lead": "安妮股份",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "广东鸿图",
+          "chg_pct": null
+        },
+        {
+          "name": "通信设备",
+          "lead": "恒宝股份",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（24）→ 亏钱扩散风险上升"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（34.3%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 46,
+      "shift_label": "走弱",
+      "note": "情绪边际修复，但仍需确认持续性。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3577.006,
-      "chg": -0.18745863241701374,
-      "cje": 286014992000.0,
-      "t": "2026-12-25 10:50:00"
+      "val": 3573.067,
+      "chg": -0.2973722306740182,
+      "cje": 302831341800.0,
+      "t": "2026-12-25 10:59:57"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10386.291,
-      "chg": -0.8757921435243331,
-      "cje": 367585384400.0,
-      "t": "2026-12-25 10:50:00"
+      "val": 10374.364,
+      "chg": -0.9896204992967792,
+      "cje": 386119372100.0,
+      "t": "2026-12-25 10:59:57"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2215.318,
-      "chg": -1.0153960402011895,
-      "cje": 164598216100.0,
-      "t": "2026-12-25 10:50:00"
+      "val": 2210.787,
+      "chg": -1.2178497017260308,
+      "cje": 173452638400.0,
+      "t": "2026-12-25 10:59:57"
     }
   ],
   "asOf": {
-    "indices": "10:50:00"
+    "indices": "10:59:57"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-25 10:50:03",
+    "last_valid_at": "2026-12-25 11:00:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -338,12 +409,13 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-25",
       "expected_count": 26,
-      "due_count": 9,
-      "observed_count": 3,
+      "due_count": 10,
+      "observed_count": 4,
       "observed_slots": [
         "10:30",
         "10:40",
-        "10:50"
+        "10:50",
+        "11:00"
       ],
       "missing_slots": [
         "09:30",
@@ -356,19 +428,19 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 3,
+      "morning_coverage": 4,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 19,
-      "dt": 27,
-      "zab": 13,
-      "zab_rate": 40.6,
+      "zt": 23,
+      "dt": 24,
+      "zab": 12,
+      "zab_rate": 34.3,
       "lianban": 6,
       "max_lianban": 4,
-      "amount": "6536.0亿"
+      "amount": "6891.2亿"
     },
     "alerts": [
       {
@@ -377,17 +449,22 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（27）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（24）→ 亏钱扩散风险上升"
       },
       {
-        "level": "danger",
-        "text": "炸板率高（40.6%）→ 分歧偏强，谨慎接力"
+        "level": "warn",
+        "text": "炸板率偏高（34.3%）→ 注意回封质量"
       }
     ],
     "concepts": [
       {
         "name": "软件开发",
         "lead": "天融信",
+        "chg_pct": null
+      },
+      {
+        "name": "电池",
+        "lead": "龙蟠科技",
         "chg_pct": null
       },
       {
@@ -403,11 +480,6 @@
       {
         "name": "通信设备",
         "lead": "恒宝股份",
-        "chg_pct": null
-      },
-      {
-        "name": "家居用品",
-        "lead": "爱丽家居",
         "chg_pct": null
       }
     ]
