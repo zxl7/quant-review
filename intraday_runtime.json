@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-28",
-  "updated_at": "2026-12-28 11:00:05",
+  "updated_at": "2026-12-28 11:10:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "11:00:05",
-    "ts_bj": "2026-12-28 11:00:05",
+    "time": "11:10:04",
+    "ts_bj": "2026-12-28 11:10:04",
     "date": "2026-12-28",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,23 +16,28 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 34,
+    "zt": 37,
     "dt": 29,
-    "zab": 14,
-    "zb": 29.2,
-    "fb": 70.8,
-    "jj": 11.8,
+    "zab": 12,
+    "zb": 24.5,
+    "fb": 75.5,
+    "jj": 10.8,
     "lianban": 4,
     "max_lb": 3,
-    "amount": "6849.9亿",
+    "amount": "7118.0亿",
     "bf": 0,
-    "heat": 44,
-    "risk": 52,
-    "headline": "走弱",
+    "heat": 47,
+    "risk": 49,
+    "headline": "分歧",
     "concepts": [
       {
         "name": "专用设备",
         "lead": "兰石重装",
+        "chg_pct": null
+      },
+      {
+        "name": "通用设备",
+        "lead": "秦川机床",
         "chg_pct": null
       },
       {
@@ -49,11 +54,6 @@
         "name": "消费电子",
         "lead": "国光电器",
         "chg_pct": null
-      },
-      {
-        "name": "电子化学",
-        "lead": "宏和科技",
-        "chg_pct": null
       }
     ],
     "alerts": [
@@ -64,15 +64,11 @@
       {
         "level": "danger",
         "text": "跌停偏多（29）→ 亏钱扩散风险上升"
-      },
-      {
-        "level": "warn",
-        "text": "炸板率偏高（29.2%）→ 注意回封质量"
       }
     ],
-    "shift_score": 46,
-    "shift_label": "走弱",
-    "note": "情绪略有回落，注意午后分歧。"
+    "shift_score": 49,
+    "shift_label": "分歧",
+    "note": "情绪边际修复，但仍需确认持续性。"
   },
   "snapshots": [
     {
@@ -488,40 +484,107 @@
       "shift_score": 46,
       "shift_label": "走弱",
       "note": "情绪略有回落，注意午后分歧。"
+    },
+    {
+      "time": "11:10:04",
+      "ts_bj": "2026-12-28 11:10:04",
+      "date": "2026-12-28",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 37,
+      "dt": 29,
+      "zab": 12,
+      "zb": 24.5,
+      "fb": 75.5,
+      "jj": 10.8,
+      "lianban": 4,
+      "max_lb": 3,
+      "amount": "7118.0亿",
+      "bf": 0,
+      "heat": 47,
+      "risk": 49,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        },
+        {
+          "name": "通用设备",
+          "lead": "秦川机床",
+          "chg_pct": null
+        },
+        {
+          "name": "电池",
+          "lead": "石大胜华",
+          "chg_pct": null
+        },
+        {
+          "name": "电力",
+          "lead": "梅雁吉祥",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（29）→ 亏钱扩散风险上升"
+        }
+      ],
+      "shift_score": 49,
+      "shift_label": "分歧",
+      "note": "情绪边际修复，但仍需确认持续性。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3552.393,
-      "chg": -0.15020784279445196,
-      "cje": 308481615500.0,
-      "t": "2026-12-28 10:59:57"
+      "val": 3555.635,
+      "chg": -0.05908250103928036,
+      "cje": 321425089200.0,
+      "t": "2026-12-28 11:09:57"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10258.956,
-      "chg": -0.4956036598453932,
-      "cje": 376387350600.0,
-      "t": "2026-12-28 10:59:57"
+      "val": 10281.553,
+      "chg": -0.2764292288313164,
+      "cje": 390142059900.0,
+      "t": "2026-12-28 11:09:57"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2186.95,
-      "chg": -0.10889156245689395,
-      "cje": 169107783700.0,
-      "t": "2026-12-28 10:59:57"
+      "val": 2193.086,
+      "chg": 0.17137631809490708,
+      "cje": 175408762100.0,
+      "t": "2026-12-28 11:09:57"
     }
   ],
   "asOf": {
-    "indices": "10:59:57"
+    "indices": "11:09:57"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-28 11:00:05",
+    "last_valid_at": "2026-12-28 11:10:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -539,15 +602,16 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-28",
       "expected_count": 26,
-      "due_count": 10,
-      "observed_count": 6,
+      "due_count": 11,
+      "observed_count": 7,
       "observed_slots": [
         "10:10",
         "10:20",
         "10:30",
         "10:40",
         "10:50",
-        "11:00"
+        "11:00",
+        "11:10"
       ],
       "missing_slots": [
         "09:30",
@@ -558,19 +622,19 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 6,
+      "morning_coverage": 7,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 34,
+      "zt": 37,
       "dt": 29,
-      "zab": 14,
-      "zab_rate": 29.2,
+      "zab": 12,
+      "zab_rate": 24.5,
       "lianban": 4,
       "max_lianban": 3,
-      "amount": "6849.9亿"
+      "amount": "7118.0亿"
     },
     "alerts": [
       {
@@ -580,16 +644,17 @@
       {
         "level": "danger",
         "text": "跌停偏多（29）→ 亏钱扩散风险上升"
-      },
-      {
-        "level": "warn",
-        "text": "炸板率偏高（29.2%）→ 注意回封质量"
       }
     ],
     "concepts": [
       {
         "name": "专用设备",
         "lead": "兰石重装",
+        "chg_pct": null
+      },
+      {
+        "name": "通用设备",
+        "lead": "秦川机床",
         "chg_pct": null
       },
       {
@@ -605,11 +670,6 @@
       {
         "name": "消费电子",
         "lead": "国光电器",
-        "chg_pct": null
-      },
-      {
-        "name": "电子化学",
-        "lead": "宏和科技",
         "chg_pct": null
       }
     ]
