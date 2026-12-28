@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-28",
-  "updated_at": "2026-12-28 10:50:04",
+  "updated_at": "2026-12-28 11:00:05",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:50:04",
-    "ts_bj": "2026-12-28 10:50:04",
+    "time": "11:00:05",
+    "ts_bj": "2026-12-28 11:00:05",
     "date": "2026-12-28",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,19 +16,19 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 37,
-    "dt": 26,
-    "zab": 11,
-    "zb": 22.9,
-    "fb": 77.1,
-    "jj": 13.5,
-    "lianban": 5,
+    "zt": 34,
+    "dt": 29,
+    "zab": 14,
+    "zb": 29.2,
+    "fb": 70.8,
+    "jj": 11.8,
+    "lianban": 4,
     "max_lb": 3,
-    "amount": "6573.6亿",
+    "amount": "6849.9亿",
     "bf": 0,
-    "heat": 48,
-    "risk": 48,
-    "headline": "分歧",
+    "heat": 44,
+    "risk": 52,
+    "headline": "走弱",
     "concepts": [
       {
         "name": "专用设备",
@@ -37,12 +37,7 @@
       },
       {
         "name": "电池",
-        "lead": "龙蟠科技",
-        "chg_pct": null
-      },
-      {
-        "name": "通用设备",
-        "lead": "秦川机床",
+        "lead": "石大胜华",
         "chg_pct": null
       },
       {
@@ -54,6 +49,11 @@
         "name": "消费电子",
         "lead": "国光电器",
         "chg_pct": null
+      },
+      {
+        "name": "电子化学",
+        "lead": "宏和科技",
+        "chg_pct": null
       }
     ],
     "alerts": [
@@ -63,12 +63,16 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（26）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（29）→ 亏钱扩散风险上升"
+      },
+      {
+        "level": "warn",
+        "text": "炸板率偏高（29.2%）→ 注意回封质量"
       }
     ],
-    "shift_score": 50,
-    "shift_label": "分歧",
-    "note": "情绪边际修复，但仍需确认持续性。"
+    "shift_score": 46,
+    "shift_label": "走弱",
+    "note": "情绪略有回落，注意午后分歧。"
   },
   "snapshots": [
     {
@@ -413,40 +417,111 @@
       "shift_score": 50,
       "shift_label": "分歧",
       "note": "情绪边际修复，但仍需确认持续性。"
+    },
+    {
+      "time": "11:00:05",
+      "ts_bj": "2026-12-28 11:00:05",
+      "date": "2026-12-28",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 34,
+      "dt": 29,
+      "zab": 14,
+      "zb": 29.2,
+      "fb": 70.8,
+      "jj": 11.8,
+      "lianban": 4,
+      "max_lb": 3,
+      "amount": "6849.9亿",
+      "bf": 0,
+      "heat": 44,
+      "risk": 52,
+      "headline": "走弱",
+      "concepts": [
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        },
+        {
+          "name": "电池",
+          "lead": "石大胜华",
+          "chg_pct": null
+        },
+        {
+          "name": "电力",
+          "lead": "梅雁吉祥",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        },
+        {
+          "name": "电子化学",
+          "lead": "宏和科技",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（29）→ 亏钱扩散风险上升"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（29.2%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 46,
+      "shift_label": "走弱",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3553.491,
-      "chg": -0.11934552778915626,
-      "cje": 295700135000.0,
-      "t": "2026-12-28 10:50:03"
+      "val": 3552.393,
+      "chg": -0.15020784279445196,
+      "cje": 308481615500.0,
+      "t": "2026-12-28 10:59:57"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10266.393,
-      "chg": -0.42347018002720116,
-      "cje": 361495214800.0,
-      "t": "2026-12-28 10:49:54"
+      "val": 10258.956,
+      "chg": -0.4956036598453932,
+      "cje": 376387350600.0,
+      "t": "2026-12-28 10:59:57"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2188.077,
-      "chg": -0.05741472064105372,
-      "cje": 162549256200.0,
-      "t": "2026-12-28 10:49:54"
+      "val": 2186.95,
+      "chg": -0.10889156245689395,
+      "cje": 169107783700.0,
+      "t": "2026-12-28 10:59:57"
     }
   ],
   "asOf": {
-    "indices": "10:49:54"
+    "indices": "10:59:57"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-28 10:50:04",
+    "last_valid_at": "2026-12-28 11:00:05",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -464,14 +539,15 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-28",
       "expected_count": 26,
-      "due_count": 9,
-      "observed_count": 5,
+      "due_count": 10,
+      "observed_count": 6,
       "observed_slots": [
         "10:10",
         "10:20",
         "10:30",
         "10:40",
-        "10:50"
+        "10:50",
+        "11:00"
       ],
       "missing_slots": [
         "09:30",
@@ -482,19 +558,19 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 5,
+      "morning_coverage": 6,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 37,
-      "dt": 26,
-      "zab": 11,
-      "zab_rate": 22.9,
-      "lianban": 5,
+      "zt": 34,
+      "dt": 29,
+      "zab": 14,
+      "zab_rate": 29.2,
+      "lianban": 4,
       "max_lianban": 3,
-      "amount": "6573.6亿"
+      "amount": "6849.9亿"
     },
     "alerts": [
       {
@@ -503,7 +579,11 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（26）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（29）→ 亏钱扩散风险上升"
+      },
+      {
+        "level": "warn",
+        "text": "炸板率偏高（29.2%）→ 注意回封质量"
       }
     ],
     "concepts": [
@@ -514,12 +594,7 @@
       },
       {
         "name": "电池",
-        "lead": "龙蟠科技",
-        "chg_pct": null
-      },
-      {
-        "name": "通用设备",
-        "lead": "秦川机床",
+        "lead": "石大胜华",
         "chg_pct": null
       },
       {
@@ -530,6 +605,11 @@
       {
         "name": "消费电子",
         "lead": "国光电器",
+        "chg_pct": null
+      },
+      {
+        "name": "电子化学",
+        "lead": "宏和科技",
         "chg_pct": null
       }
     ]
