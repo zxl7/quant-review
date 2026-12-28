@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-28",
-  "updated_at": "2026-12-28 10:20:07",
+  "updated_at": "2026-12-28 10:30:06",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:20:07",
-    "ts_bj": "2026-12-28 10:20:07",
+    "time": "10:30:06",
+    "ts_bj": "2026-12-28 10:30:06",
     "date": "2026-12-28",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -16,23 +16,28 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 30,
-    "dt": 22,
-    "zab": 7,
-    "zb": 18.9,
-    "fb": 81.1,
-    "jj": 13.3,
+    "zt": 33,
+    "dt": 23,
+    "zab": 11,
+    "zb": 25.0,
+    "fb": 75.0,
+    "jj": 12.1,
     "lianban": 4,
     "max_lb": 3,
-    "amount": "5111.8亿",
+    "amount": "5768.6亿",
     "bf": 0,
-    "heat": 49,
-    "risk": 44,
+    "heat": 46,
+    "risk": 49,
     "headline": "分歧",
     "concepts": [
       {
         "name": "专用设备",
         "lead": "兰石重装",
+        "chg_pct": null
+      },
+      {
+        "name": "通用设备",
+        "lead": "秦川机床",
         "chg_pct": null
       },
       {
@@ -43,11 +48,6 @@
       {
         "name": "电力",
         "lead": "梅雁吉祥",
-        "chg_pct": null
-      },
-      {
-        "name": "通用设备",
-        "lead": "秦川机床",
         "chg_pct": null
       },
       {
@@ -63,12 +63,16 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（22）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（23）→ 亏钱扩散风险上升"
+      },
+      {
+        "level": "warn",
+        "text": "炸板率偏高（25.0%）→ 注意回封质量"
       }
     ],
-    "shift_score": 52,
+    "shift_score": 48,
     "shift_label": "分歧",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "note": "情绪略有回落，注意午后分歧。"
   },
   "snapshots": [
     {
@@ -204,40 +208,111 @@
       "shift_score": 52,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "10:30:06",
+      "ts_bj": "2026-12-28 10:30:06",
+      "date": "2026-12-28",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 33,
+      "dt": 23,
+      "zab": 11,
+      "zb": 25.0,
+      "fb": 75.0,
+      "jj": 12.1,
+      "lianban": 4,
+      "max_lb": 3,
+      "amount": "5768.6亿",
+      "bf": 0,
+      "heat": 46,
+      "risk": 49,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        },
+        {
+          "name": "通用设备",
+          "lead": "秦川机床",
+          "chg_pct": null
+        },
+        {
+          "name": "电池",
+          "lead": "石大胜华",
+          "chg_pct": null
+        },
+        {
+          "name": "电力",
+          "lead": "梅雁吉祥",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（23）→ 亏钱扩散风险上升"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（25.0%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 48,
+      "shift_label": "分歧",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3554.274,
-      "chg": -0.09733715561325058,
-      "cje": 227909608800.0,
-      "t": "2026-12-28 10:20:03"
+      "val": 3558.75,
+      "chg": 0.028473155829110468,
+      "cje": 257910854000.0,
+      "t": "2026-12-28 10:30:00"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10290.043,
-      "chg": -0.19408241645314742,
-      "cje": 282789276700.0,
-      "t": "2026-12-28 10:19:54"
+      "val": 10311.88,
+      "chg": 0.017720568458758804,
+      "cje": 318725613000.0,
+      "t": "2026-12-28 10:29:57"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2193.723,
-      "chg": 0.20047192433864017,
-      "cje": 123777906500.0,
-      "t": "2026-12-28 10:20:00"
+      "val": 2202.256,
+      "chg": 0.5902251552298565,
+      "cje": 141988126300.0,
+      "t": "2026-12-28 10:29:57"
     }
   ],
   "asOf": {
-    "indices": "10:20:00"
+    "indices": "10:29:57"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-28 10:20:07",
+    "last_valid_at": "2026-12-28 10:30:06",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -255,11 +330,12 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-28",
       "expected_count": 26,
-      "due_count": 6,
-      "observed_count": 2,
+      "due_count": 7,
+      "observed_count": 3,
       "observed_slots": [
         "10:10",
-        "10:20"
+        "10:20",
+        "10:30"
       ],
       "missing_slots": [
         "09:30",
@@ -270,19 +346,19 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 2,
+      "morning_coverage": 3,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
-      "zt": 30,
-      "dt": 22,
-      "zab": 7,
-      "zab_rate": 18.9,
+      "zt": 33,
+      "dt": 23,
+      "zab": 11,
+      "zab_rate": 25.0,
       "lianban": 4,
       "max_lianban": 3,
-      "amount": "5111.8亿"
+      "amount": "5768.6亿"
     },
     "alerts": [
       {
@@ -291,13 +367,22 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（22）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（23）→ 亏钱扩散风险上升"
+      },
+      {
+        "level": "warn",
+        "text": "炸板率偏高（25.0%）→ 注意回封质量"
       }
     ],
     "concepts": [
       {
         "name": "专用设备",
         "lead": "兰石重装",
+        "chg_pct": null
+      },
+      {
+        "name": "通用设备",
+        "lead": "秦川机床",
         "chg_pct": null
       },
       {
@@ -308,11 +393,6 @@
       {
         "name": "电力",
         "lead": "梅雁吉祥",
-        "chg_pct": null
-      },
-      {
-        "name": "通用设备",
-        "lead": "秦川机床",
         "chg_pct": null
       },
       {

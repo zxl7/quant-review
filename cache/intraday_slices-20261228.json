@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-28",
-  "count": 2,
+  "count": 3,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -139,11 +139,82 @@
       "shift_score": 52,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "10:30:06",
+      "ts_bj": "2026-12-28 10:30:06",
+      "date": "2026-12-28",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 33,
+      "dt": 23,
+      "zab": 11,
+      "zb": 25.0,
+      "fb": 75.0,
+      "jj": 12.1,
+      "lianban": 4,
+      "max_lb": 3,
+      "amount": "5768.6亿",
+      "bf": 0,
+      "heat": 46,
+      "risk": 49,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        },
+        {
+          "name": "通用设备",
+          "lead": "秦川机床",
+          "chg_pct": null
+        },
+        {
+          "name": "电池",
+          "lead": "石大胜华",
+          "chg_pct": null
+        },
+        {
+          "name": "电力",
+          "lead": "梅雁吉祥",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（23）→ 亏钱扩散风险上升"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（25.0%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 48,
+      "shift_label": "分歧",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "latest": {
-    "time": "10:20:07",
-    "ts_bj": "2026-12-28 10:20:07",
+    "time": "10:30:06",
+    "ts_bj": "2026-12-28 10:30:06",
     "date": "2026-12-28",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -154,23 +225,28 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 30,
-    "dt": 22,
-    "zab": 7,
-    "zb": 18.9,
-    "fb": 81.1,
-    "jj": 13.3,
+    "zt": 33,
+    "dt": 23,
+    "zab": 11,
+    "zb": 25.0,
+    "fb": 75.0,
+    "jj": 12.1,
     "lianban": 4,
     "max_lb": 3,
-    "amount": "5111.8亿",
+    "amount": "5768.6亿",
     "bf": 0,
-    "heat": 49,
-    "risk": 44,
+    "heat": 46,
+    "risk": 49,
     "headline": "分歧",
     "concepts": [
       {
         "name": "专用设备",
         "lead": "兰石重装",
+        "chg_pct": null
+      },
+      {
+        "name": "通用设备",
+        "lead": "秦川机床",
         "chg_pct": null
       },
       {
@@ -181,11 +257,6 @@
       {
         "name": "电力",
         "lead": "梅雁吉祥",
-        "chg_pct": null
-      },
-      {
-        "name": "通用设备",
-        "lead": "秦川机床",
         "chg_pct": null
       },
       {
@@ -201,18 +272,22 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（22）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（23）→ 亏钱扩散风险上升"
+      },
+      {
+        "level": "warn",
+        "text": "炸板率偏高（25.0%）→ 注意回封质量"
       }
     ],
-    "shift_score": 52,
+    "shift_score": 48,
     "shift_label": "分歧",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "note": "情绪略有回落，注意午后分歧。"
   },
-  "updated_at": "2026-12-28 10:20:07",
-  "snapshot_sig": "2026-12-28|2026-12-28 10:20:07|2",
+  "updated_at": "2026-12-28 10:30:06",
+  "snapshot_sig": "2026-12-28|2026-12-28 10:30:06|3",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-28 10:20:07",
+    "last_valid_at": "2026-12-28 10:30:06",
     "rejected_reason": "",
     "source": {
       "status": "valid",
