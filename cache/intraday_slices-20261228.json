@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-28",
-  "count": 4,
+  "count": 5,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -281,11 +281,78 @@
       "shift_score": 48,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "10:50:04",
+      "ts_bj": "2026-12-28 10:50:04",
+      "date": "2026-12-28",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 37,
+      "dt": 26,
+      "zab": 11,
+      "zb": 22.9,
+      "fb": 77.1,
+      "jj": 13.5,
+      "lianban": 5,
+      "max_lb": 3,
+      "amount": "6573.6亿",
+      "bf": 0,
+      "heat": 48,
+      "risk": 48,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        },
+        {
+          "name": "电池",
+          "lead": "龙蟠科技",
+          "chg_pct": null
+        },
+        {
+          "name": "通用设备",
+          "lead": "秦川机床",
+          "chg_pct": null
+        },
+        {
+          "name": "电力",
+          "lead": "梅雁吉祥",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "国光电器",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（26）→ 亏钱扩散风险上升"
+        }
+      ],
+      "shift_score": 50,
+      "shift_label": "分歧",
+      "note": "情绪边际修复，但仍需确认持续性。"
     }
   ],
   "latest": {
-    "time": "10:40:06",
-    "ts_bj": "2026-12-28 10:40:06",
+    "time": "10:50:04",
+    "ts_bj": "2026-12-28 10:50:04",
     "date": "2026-12-28",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -296,18 +363,18 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 35,
-    "dt": 23,
-    "zab": 12,
-    "zb": 25.5,
-    "fb": 74.5,
-    "jj": 11.4,
-    "lianban": 4,
+    "zt": 37,
+    "dt": 26,
+    "zab": 11,
+    "zb": 22.9,
+    "fb": 77.1,
+    "jj": 13.5,
+    "lianban": 5,
     "max_lb": 3,
-    "amount": "6233.4亿",
+    "amount": "6573.6亿",
     "bf": 0,
-    "heat": 46,
-    "risk": 49,
+    "heat": 48,
+    "risk": 48,
     "headline": "分歧",
     "concepts": [
       {
@@ -316,13 +383,13 @@
         "chg_pct": null
       },
       {
-        "name": "通信设备",
-        "lead": "长飞光纤",
+        "name": "电池",
+        "lead": "龙蟠科技",
         "chg_pct": null
       },
       {
-        "name": "电池",
-        "lead": "石大胜华",
+        "name": "通用设备",
+        "lead": "秦川机床",
         "chg_pct": null
       },
       {
@@ -343,22 +410,18 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（23）→ 亏钱扩散风险上升"
-      },
-      {
-        "level": "warn",
-        "text": "炸板率偏高（25.5%）→ 注意回封质量"
+        "text": "跌停偏多（26）→ 亏钱扩散风险上升"
       }
     ],
-    "shift_score": 48,
+    "shift_score": 50,
     "shift_label": "分歧",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "note": "情绪边际修复，但仍需确认持续性。"
   },
-  "updated_at": "2026-12-28 10:40:06",
-  "snapshot_sig": "2026-12-28|2026-12-28 10:40:06|4",
+  "updated_at": "2026-12-28 10:50:04",
+  "snapshot_sig": "2026-12-28|2026-12-28 10:50:04|5",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-28 10:40:06",
+    "last_valid_at": "2026-12-28 10:50:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
