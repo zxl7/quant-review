@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-30",
-  "count": 5,
+  "count": 6,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -360,11 +360,82 @@
       "shift_score": 47,
       "shift_label": "走弱",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "11:30:03",
+      "ts_bj": "2026-12-30 11:30:03",
+      "date": "2026-12-30",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 29,
+      "dt": 25,
+      "zab": 17,
+      "zb": 37.0,
+      "fb": 63.0,
+      "jj": 24.1,
+      "lianban": 7,
+      "max_lb": 3,
+      "amount": "7654.0亿",
+      "bf": 0,
+      "heat": 43,
+      "risk": 58,
+      "headline": "走弱",
+      "concepts": [
+        {
+          "name": "电池",
+          "lead": "龙蟠科技",
+          "chg_pct": null
+        },
+        {
+          "name": "房地产开",
+          "lead": "天地源",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "榕基软件",
+          "chg_pct": null
+        },
+        {
+          "name": "专业工程",
+          "lead": "中国海诚",
+          "chg_pct": null
+        },
+        {
+          "name": "酒店餐饮",
+          "lead": "西安饮食",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（25）→ 亏钱扩散风险上升"
+        },
+        {
+          "level": "danger",
+          "text": "炸板率高（37.0%）→ 分歧偏强，谨慎接力"
+        }
+      ],
+      "shift_score": 43,
+      "shift_label": "走弱",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "latest": {
-    "time": "11:20:03",
-    "ts_bj": "2026-12-30 11:20:03",
+    "time": "11:30:03",
+    "ts_bj": "2026-12-30 11:30:03",
     "date": "2026-12-30",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -375,18 +446,18 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 31,
-    "dt": 23,
-    "zab": 14,
-    "zb": 31.1,
-    "fb": 68.9,
-    "jj": 25.8,
-    "lianban": 8,
+    "zt": 29,
+    "dt": 25,
+    "zab": 17,
+    "zb": 37.0,
+    "fb": 63.0,
+    "jj": 24.1,
+    "lianban": 7,
     "max_lb": 3,
-    "amount": "7362.2亿",
+    "amount": "7654.0亿",
     "bf": 0,
-    "heat": 47,
-    "risk": 53,
+    "heat": 43,
+    "risk": 58,
     "headline": "走弱",
     "concepts": [
       {
@@ -400,18 +471,18 @@
         "chg_pct": null
       },
       {
-        "name": "软件开发",
-        "lead": "启明星辰",
-        "chg_pct": null
-      },
-      {
         "name": "IT服务Ⅱ",
         "lead": "榕基软件",
         "chg_pct": null
       },
       {
-        "name": "专用设备",
-        "lead": "远信工业",
+        "name": "专业工程",
+        "lead": "中国海诚",
+        "chg_pct": null
+      },
+      {
+        "name": "酒店餐饮",
+        "lead": "西安饮食",
         "chg_pct": null
       }
     ],
@@ -422,22 +493,22 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（23）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（25）→ 亏钱扩散风险上升"
       },
       {
-        "level": "warn",
-        "text": "炸板率偏高（31.1%）→ 注意回封质量"
+        "level": "danger",
+        "text": "炸板率高（37.0%）→ 分歧偏强，谨慎接力"
       }
     ],
-    "shift_score": 47,
+    "shift_score": 43,
     "shift_label": "走弱",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "note": "情绪略有回落，注意午后分歧。"
   },
-  "updated_at": "2026-12-30 11:20:03",
-  "snapshot_sig": "2026-12-30|2026-12-30 11:20:03|5",
+  "updated_at": "2026-12-30 11:30:03",
+  "snapshot_sig": "2026-12-30|2026-12-30 11:30:03|6",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-30 11:20:03",
+    "last_valid_at": "2026-12-30 11:30:03",
     "rejected_reason": "",
     "source": {
       "status": "valid",
