@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-30",
-  "updated_at": "2026-12-30 10:41:20",
+  "updated_at": "2026-12-30 10:50:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "10:41:20",
-    "ts_bj": "2026-12-30 10:41:20",
+    "time": "10:50:04",
+    "ts_bj": "2026-12-30 10:50:04",
     "date": "2026-12-30",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -17,14 +17,14 @@
     },
     "pool_errors": {},
     "zt": 28,
-    "dt": 20,
+    "dt": 21,
     "zab": 12,
     "zb": 30.0,
     "fb": 70.0,
     "jj": 32.1,
     "lianban": 9,
     "max_lb": 3,
-    "amount": "6089.3亿",
+    "amount": "6412.2亿",
     "bf": 0,
     "heat": 48,
     "risk": 52,
@@ -63,7 +63,7 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（20）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（21）→ 亏钱扩散风险上升"
       },
       {
         "level": "warn",
@@ -72,7 +72,7 @@
     ],
     "shift_score": 48,
     "shift_label": "分歧",
-    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
   "snapshots": [
     {
@@ -145,40 +145,111 @@
       "shift_score": 48,
       "shift_label": "分歧",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    },
+    {
+      "time": "10:50:04",
+      "ts_bj": "2026-12-30 10:50:04",
+      "date": "2026-12-30",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 28,
+      "dt": 21,
+      "zab": 12,
+      "zb": 30.0,
+      "fb": 70.0,
+      "jj": 32.1,
+      "lianban": 9,
+      "max_lb": 3,
+      "amount": "6412.2亿",
+      "bf": 0,
+      "heat": 48,
+      "risk": 52,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "专用设备",
+          "lead": "兰石重装",
+          "chg_pct": null
+        },
+        {
+          "name": "房地产开",
+          "lead": "天地源",
+          "chg_pct": null
+        },
+        {
+          "name": "软件开发",
+          "lead": "启明星辰",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "榕基软件",
+          "chg_pct": null
+        },
+        {
+          "name": "专业工程",
+          "lead": "中国海诚",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "danger",
+          "text": "跌停偏多（21）→ 亏钱扩散风险上升"
+        },
+        {
+          "level": "warn",
+          "text": "炸板率偏高（30.0%）→ 注意回封质量"
+        }
+      ],
+      "shift_score": 48,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3562.169,
-      "chg": -0.009347363173412497,
-      "cje": 265729451500.0,
-      "t": "2026-12-30 10:41:15"
+      "val": 3558.927,
+      "chg": -0.10035082085567441,
+      "cje": 281121331000.0,
+      "t": "2026-12-30 10:50:03"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10254.606,
-      "chg": -0.6125333234604404,
-      "cje": 343001269200.0,
-      "t": "2026-12-30 10:41:12"
+      "val": 10238.319,
+      "chg": -0.7703866500300643,
+      "cje": 359989193300.0,
+      "t": "2026-12-30 10:49:54"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2181.625,
-      "chg": -0.8119631695433985,
-      "cje": 143407134300.0,
-      "t": "2026-12-30 10:41:12"
+      "val": 2178.04,
+      "chg": -0.9749559442123681,
+      "cje": 150778006000.0,
+      "t": "2026-12-30 10:49:54"
     }
   ],
   "asOf": {
-    "indices": "10:41:12"
+    "indices": "10:49:54"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-30 10:41:20",
+    "last_valid_at": "2026-12-30 10:50:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -196,10 +267,11 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-30",
       "expected_count": 26,
-      "due_count": 8,
-      "observed_count": 1,
+      "due_count": 9,
+      "observed_count": 2,
       "observed_slots": [
-        "10:40"
+        "10:40",
+        "10:50"
       ],
       "missing_slots": [
         "09:30",
@@ -213,19 +285,19 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 1,
+      "morning_coverage": 2,
       "afternoon_coverage": 0
     }
   },
   "live": {
     "market": {
       "zt": 28,
-      "dt": 20,
+      "dt": 21,
       "zab": 12,
       "zab_rate": 30.0,
       "lianban": 9,
       "max_lianban": 3,
-      "amount": "6089.3亿"
+      "amount": "6412.2亿"
     },
     "alerts": [
       {
@@ -234,7 +306,7 @@
       },
       {
         "level": "danger",
-        "text": "跌停偏多（20）→ 亏钱扩散风险上升"
+        "text": "跌停偏多（21）→ 亏钱扩散风险上升"
       },
       {
         "level": "warn",
