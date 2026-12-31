@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-31",
-  "count": 5,
+  "count": 6,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -340,11 +340,78 @@
       "shift_score": 59,
       "shift_label": "分歧",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "11:30:05",
+      "ts_bj": "2026-12-31 11:30:05",
+      "date": "2026-12-31",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 48,
+      "dt": 12,
+      "zab": 9,
+      "zb": 15.8,
+      "fb": 84.2,
+      "jj": 14.6,
+      "lianban": 7,
+      "max_lb": 3,
+      "amount": "7851.9亿",
+      "bf": 0,
+      "heat": 53,
+      "risk": 31,
+      "headline": "修复",
+      "concepts": [
+        {
+          "name": "软件开发",
+          "lead": "吉大正元",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "电科数字",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "中新赛克",
+          "chg_pct": null
+        },
+        {
+          "name": "军工电子",
+          "lead": "航天发展",
+          "chg_pct": null
+        },
+        {
+          "name": "工业金属",
+          "lead": "西部矿业",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "跌停偏多（12）→ 控制追高"
+        }
+      ],
+      "shift_score": 60,
+      "shift_label": "修复",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "11:20:04",
-    "ts_bj": "2026-12-31 11:20:04",
+    "time": "11:30:05",
+    "ts_bj": "2026-12-31 11:30:05",
     "date": "2026-12-31",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -355,19 +422,19 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 46,
-    "dt": 11,
-    "zab": 10,
-    "zb": 17.9,
-    "fb": 82.1,
-    "jj": 13.0,
-    "lianban": 6,
+    "zt": 48,
+    "dt": 12,
+    "zab": 9,
+    "zb": 15.8,
+    "fb": 84.2,
+    "jj": 14.6,
+    "lianban": 7,
     "max_lb": 3,
-    "amount": "7541.4亿",
+    "amount": "7851.9亿",
     "bf": 0,
-    "heat": 51,
+    "heat": 53,
     "risk": 31,
-    "headline": "分歧",
+    "headline": "修复",
     "concepts": [
       {
         "name": "软件开发",
@@ -390,8 +457,8 @@
         "chg_pct": null
       },
       {
-        "name": "消费电子",
-        "lead": "科森科技",
+        "name": "工业金属",
+        "lead": "西部矿业",
         "chg_pct": null
       }
     ],
@@ -402,18 +469,18 @@
       },
       {
         "level": "warn",
-        "text": "跌停偏多（11）→ 控制追高"
+        "text": "跌停偏多（12）→ 控制追高"
       }
     ],
-    "shift_score": 59,
-    "shift_label": "分歧",
+    "shift_score": 60,
+    "shift_label": "修复",
     "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-31 11:20:04",
-  "snapshot_sig": "2026-12-31|2026-12-31 11:20:04|5",
+  "updated_at": "2026-12-31 11:30:05",
+  "snapshot_sig": "2026-12-31|2026-12-31 11:30:05|6",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-31 11:20:04",
+    "last_valid_at": "2026-12-31 11:30:05",
     "rejected_reason": "",
     "source": {
       "status": "valid",
