@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-31",
-  "count": 1,
+  "count": 2,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -72,11 +72,78 @@
       "shift_score": 53,
       "shift_label": "分歧",
       "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    },
+    {
+      "time": "10:50:06",
+      "ts_bj": "2026-12-31 10:50:06",
+      "date": "2026-12-31",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 38,
+      "dt": 13,
+      "zab": 10,
+      "zb": 20.8,
+      "fb": 79.2,
+      "jj": 13.2,
+      "lianban": 5,
+      "max_lb": 3,
+      "amount": "6213.6亿",
+      "bf": 0,
+      "heat": 49,
+      "risk": 35,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "软件开发",
+          "lead": "吉大正元",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "电科数字",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "中新赛克",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "科森科技",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "宁波华翔",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "跌停偏多（13）→ 控制追高"
+        }
+      ],
+      "shift_score": 56,
+      "shift_label": "分歧",
+      "note": "情绪边际修复，但仍需确认持续性。"
     }
   ],
   "latest": {
-    "time": "10:41:26",
-    "ts_bj": "2026-12-31 10:41:26",
+    "time": "10:50:06",
+    "ts_bj": "2026-12-31 10:50:06",
     "date": "2026-12-31",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -87,18 +154,18 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 35,
-    "dt": 15,
+    "zt": 38,
+    "dt": 13,
     "zab": 10,
-    "zb": 22.2,
-    "fb": 77.8,
-    "jj": 14.3,
+    "zb": 20.8,
+    "fb": 79.2,
+    "jj": 13.2,
     "lianban": 5,
     "max_lb": 3,
-    "amount": "5701.2亿",
+    "amount": "6213.6亿",
     "bf": 0,
-    "heat": 48,
-    "risk": 39,
+    "heat": 49,
+    "risk": 35,
     "headline": "分歧",
     "concepts": [
       {
@@ -112,6 +179,11 @@
         "chg_pct": null
       },
       {
+        "name": "计算机设",
+        "lead": "中新赛克",
+        "chg_pct": null
+      },
+      {
         "name": "消费电子",
         "lead": "科森科技",
         "chg_pct": null
@@ -119,11 +191,6 @@
       {
         "name": "汽车零部",
         "lead": "宁波华翔",
-        "chg_pct": null
-      },
-      {
-        "name": "军工电子",
-        "lead": "航天发展",
         "chg_pct": null
       }
     ],
@@ -134,18 +201,18 @@
       },
       {
         "level": "warn",
-        "text": "跌停偏多（15）→ 控制追高"
+        "text": "跌停偏多（13）→ 控制追高"
       }
     ],
-    "shift_score": 53,
+    "shift_score": 56,
     "shift_label": "分歧",
-    "note": "盘中实时切片已接入，可逐点观察情绪变化。"
+    "note": "情绪边际修复，但仍需确认持续性。"
   },
-  "updated_at": "2026-12-31 10:41:26",
-  "snapshot_sig": "2026-12-31|2026-12-31 10:41:26|1",
+  "updated_at": "2026-12-31 10:50:06",
+  "snapshot_sig": "2026-12-31|2026-12-31 10:50:06|2",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-31 10:41:26",
+    "last_valid_at": "2026-12-31 10:50:06",
     "rejected_reason": "",
     "source": {
       "status": "valid",
