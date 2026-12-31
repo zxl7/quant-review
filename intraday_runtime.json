@@ -1,11 +1,11 @@
 {
   "schema": "intraday_runtime_v1",
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 11:10:05",
+  "updated_at": "2026-12-31 11:20:04",
   "source": "必盈(实时)+必盈(实时)",
   "latest": {
-    "time": "11:10:05",
-    "ts_bj": "2026-12-31 11:10:05",
+    "time": "11:20:04",
+    "ts_bj": "2026-12-31 11:20:04",
     "date": "2026-12-31",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -24,7 +24,7 @@
     "jj": 13.0,
     "lianban": 6,
     "max_lb": 3,
-    "amount": "7212.7亿",
+    "amount": "7541.4亿",
     "bf": 0,
     "heat": 51,
     "risk": 31,
@@ -68,7 +68,7 @@
     ],
     "shift_score": 59,
     "shift_label": "分歧",
-    "note": "情绪边际修复，但仍需确认持续性。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
   "snapshots": [
     {
@@ -338,40 +338,107 @@
       "shift_score": 59,
       "shift_label": "分歧",
       "note": "情绪边际修复，但仍需确认持续性。"
+    },
+    {
+      "time": "11:20:04",
+      "ts_bj": "2026-12-31 11:20:04",
+      "date": "2026-12-31",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 46,
+      "dt": 11,
+      "zab": 10,
+      "zb": 17.9,
+      "fb": 82.1,
+      "jj": 13.0,
+      "lianban": 6,
+      "max_lb": 3,
+      "amount": "7541.4亿",
+      "bf": 0,
+      "heat": 51,
+      "risk": 31,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "软件开发",
+          "lead": "吉大正元",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "电科数字",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "中新赛克",
+          "chg_pct": null
+        },
+        {
+          "name": "军工电子",
+          "lead": "航天发展",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "科森科技",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "跌停偏多（11）→ 控制追高"
+        }
+      ],
+      "shift_score": 59,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
-      "val": 3593.056,
-      "chg": 0.26473607735751925,
-      "cje": 321237959000.0,
-      "t": "2026-12-31 11:10:00"
+      "val": 3588.916,
+      "chg": 0.14920879157064387,
+      "cje": 337233683000.0,
+      "t": "2026-12-31 11:20:03"
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
-      "val": 10444.458,
-      "chg": 1.1649930231760717,
-      "cje": 399821517100.0,
-      "t": "2026-12-31 11:10:00"
+      "val": 10416.892,
+      "chg": 0.8979888188720339,
+      "cje": 416766584000.0,
+      "t": "2026-12-31 11:19:54"
     },
     {
       "name": "创业板指",
       "code": "399006.SZ",
-      "val": 2211.031,
-      "chg": 0.7149247313395383,
-      "cje": 174540897900.0,
-      "t": "2026-12-31 11:10:00"
+      "val": 2202.113,
+      "chg": 0.30869989832991596,
+      "cje": 182283806400.0,
+      "t": "2026-12-31 11:20:00"
     }
   ],
   "asOf": {
-    "indices": "11:10:00"
+    "indices": "11:20:00"
   },
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-31 11:10:05",
+    "last_valid_at": "2026-12-31 11:20:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
@@ -389,13 +456,14 @@
       "message": "intraday_coverage_incomplete",
       "date": "2026-12-31",
       "expected_count": 26,
-      "due_count": 11,
-      "observed_count": 4,
+      "due_count": 12,
+      "observed_count": 5,
       "observed_slots": [
         "10:40",
         "10:50",
         "11:00",
-        "11:10"
+        "11:10",
+        "11:20"
       ],
       "missing_slots": [
         "09:30",
@@ -409,7 +477,7 @@
       "duplicate_slots": [],
       "out_of_session": [],
       "monotonic": true,
-      "morning_coverage": 4,
+      "morning_coverage": 5,
       "afternoon_coverage": 0
     }
   },
@@ -421,7 +489,7 @@
       "zab_rate": 17.9,
       "lianban": 6,
       "max_lianban": 3,
-      "amount": "7212.7亿"
+      "amount": "7541.4亿"
     },
     "alerts": [
       {

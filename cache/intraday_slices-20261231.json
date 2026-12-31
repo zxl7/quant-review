@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-31",
-  "count": 4,
+  "count": 5,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -273,11 +273,78 @@
       "shift_score": 59,
       "shift_label": "分歧",
       "note": "情绪边际修复，但仍需确认持续性。"
+    },
+    {
+      "time": "11:20:04",
+      "ts_bj": "2026-12-31 11:20:04",
+      "date": "2026-12-31",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 46,
+      "dt": 11,
+      "zab": 10,
+      "zb": 17.9,
+      "fb": 82.1,
+      "jj": 13.0,
+      "lianban": 6,
+      "max_lb": 3,
+      "amount": "7541.4亿",
+      "bf": 0,
+      "heat": 51,
+      "risk": 31,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "软件开发",
+          "lead": "吉大正元",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "电科数字",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "中新赛克",
+          "chg_pct": null
+        },
+        {
+          "name": "军工电子",
+          "lead": "航天发展",
+          "chg_pct": null
+        },
+        {
+          "name": "消费电子",
+          "lead": "科森科技",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "跌停偏多（11）→ 控制追高"
+        }
+      ],
+      "shift_score": 59,
+      "shift_label": "分歧",
+      "note": "情绪整体平稳，维持当前节奏。"
     }
   ],
   "latest": {
-    "time": "11:10:05",
-    "ts_bj": "2026-12-31 11:10:05",
+    "time": "11:20:04",
+    "ts_bj": "2026-12-31 11:20:04",
     "date": "2026-12-31",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -296,7 +363,7 @@
     "jj": 13.0,
     "lianban": 6,
     "max_lb": 3,
-    "amount": "7212.7亿",
+    "amount": "7541.4亿",
     "bf": 0,
     "heat": 51,
     "risk": 31,
@@ -340,13 +407,13 @@
     ],
     "shift_score": 59,
     "shift_label": "分歧",
-    "note": "情绪边际修复，但仍需确认持续性。"
+    "note": "情绪整体平稳，维持当前节奏。"
   },
-  "updated_at": "2026-12-31 11:10:05",
-  "snapshot_sig": "2026-12-31|2026-12-31 11:10:05|4",
+  "updated_at": "2026-12-31 11:20:04",
+  "snapshot_sig": "2026-12-31|2026-12-31 11:20:04|5",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-31 11:10:05",
+    "last_valid_at": "2026-12-31 11:20:04",
     "rejected_reason": "",
     "source": {
       "status": "valid",
