@@ -2,7 +2,7 @@
   "schema": "intraday_snapshot_v1",
   "render_mode": "snapshot_stream",
   "date": "2026-12-31",
-  "count": 6,
+  "count": 7,
   "interval_min": null,
   "simulated": false,
   "snapshots": [
@@ -407,11 +407,78 @@
       "shift_score": 60,
       "shift_label": "修复",
       "note": "情绪整体平稳，维持当前节奏。"
+    },
+    {
+      "time": "10:41:56",
+      "ts_bj": "2027-01-01 10:41:56",
+      "date": "2026-12-31",
+      "source": "intraday_live",
+      "provider": "必盈(实时)+必盈(实时)",
+      "data_quality": "valid",
+      "pool_status": {
+        "ztgc": "valid",
+        "zbgc": "valid",
+        "dtgc": "valid"
+      },
+      "pool_errors": {},
+      "zt": 77,
+      "dt": 16,
+      "zab": 18,
+      "zb": 18.9,
+      "fb": 81.1,
+      "jj": 9.1,
+      "lianban": 7,
+      "max_lb": 3,
+      "amount": "13093.8亿",
+      "bf": 0,
+      "heat": 55,
+      "risk": 42,
+      "headline": "分歧",
+      "concepts": [
+        {
+          "name": "软件开发",
+          "lead": "吉大正元",
+          "chg_pct": null
+        },
+        {
+          "name": "IT服务Ⅱ",
+          "lead": "电科数字",
+          "chg_pct": null
+        },
+        {
+          "name": "汽车零部",
+          "lead": "天普股份",
+          "chg_pct": null
+        },
+        {
+          "name": "计算机设",
+          "lead": "中新赛克",
+          "chg_pct": null
+        },
+        {
+          "name": "工业金属",
+          "lead": "洛阳钼业",
+          "chg_pct": null
+        }
+      ],
+      "alerts": [
+        {
+          "level": "info",
+          "text": "盘中模式：强制实时拉取"
+        },
+        {
+          "level": "warn",
+          "text": "跌停偏多（16）→ 控制追高"
+        }
+      ],
+      "shift_score": 56,
+      "shift_label": "分歧",
+      "note": "情绪略有回落，注意午后分歧。"
     }
   ],
   "latest": {
-    "time": "11:30:05",
-    "ts_bj": "2026-12-31 11:30:05",
+    "time": "10:41:56",
+    "ts_bj": "2027-01-01 10:41:56",
     "date": "2026-12-31",
     "source": "intraday_live",
     "provider": "必盈(实时)+必盈(实时)",
@@ -422,19 +489,19 @@
       "dtgc": "valid"
     },
     "pool_errors": {},
-    "zt": 48,
-    "dt": 12,
-    "zab": 9,
-    "zb": 15.8,
-    "fb": 84.2,
-    "jj": 14.6,
+    "zt": 77,
+    "dt": 16,
+    "zab": 18,
+    "zb": 18.9,
+    "fb": 81.1,
+    "jj": 9.1,
     "lianban": 7,
     "max_lb": 3,
-    "amount": "7851.9亿",
+    "amount": "13093.8亿",
     "bf": 0,
-    "heat": 53,
-    "risk": 31,
-    "headline": "修复",
+    "heat": 55,
+    "risk": 42,
+    "headline": "分歧",
     "concepts": [
       {
         "name": "软件开发",
@@ -447,18 +514,18 @@
         "chg_pct": null
       },
       {
+        "name": "汽车零部",
+        "lead": "天普股份",
+        "chg_pct": null
+      },
+      {
         "name": "计算机设",
         "lead": "中新赛克",
         "chg_pct": null
       },
       {
-        "name": "军工电子",
-        "lead": "航天发展",
-        "chg_pct": null
-      },
-      {
         "name": "工业金属",
-        "lead": "西部矿业",
+        "lead": "洛阳钼业",
         "chg_pct": null
       }
     ],
@@ -469,18 +536,18 @@
       },
       {
         "level": "warn",
-        "text": "跌停偏多（12）→ 控制追高"
+        "text": "跌停偏多（16）→ 控制追高"
       }
     ],
-    "shift_score": 60,
-    "shift_label": "修复",
-    "note": "情绪整体平稳，维持当前节奏。"
+    "shift_score": 56,
+    "shift_label": "分歧",
+    "note": "情绪略有回落，注意午后分歧。"
   },
-  "updated_at": "2026-12-31 11:30:05",
-  "snapshot_sig": "2026-12-31|2026-12-31 11:30:05|6",
+  "updated_at": "2027-01-01 10:41:56",
+  "snapshot_sig": "2026-12-31|2027-01-01 10:41:56|7",
   "health": {
     "status": "valid",
-    "last_valid_at": "2026-12-31 11:30:05",
+    "last_valid_at": "2027-01-01 10:41:56",
     "rejected_reason": "",
     "source": {
       "status": "valid",
